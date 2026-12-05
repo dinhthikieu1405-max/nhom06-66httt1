@@ -13,12 +13,12 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 
-| 1 | Đinh Thị Kiều | 2451160801 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160801@e.tlu.edu.com |
-| 2 | Nguyễn Phương Linh | 2451160805 | 66HTTT1 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160805@e.tlu.edu.com |
-| 3 | Nguyễn Thị Hồng Hà | 2451165388 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451165388@e.tlu.edu.com |
-| 4 | Hoàng Ngọc Tú | 2451160842 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160842@e.tlu.edu.vn |
-| 5 | Nguyễn Nho Nguyên | 2251172442 | 66HTTT1| Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2251172442@e.tlu.edu.vn |
-| 6 | Trương Quốc Thái | 2151163723 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2151163723@e.tlu.edu.vn |
+| 1 | Đinh Thị Kiều | 2451160801 | 66HTTT1 | Nhóm trưởng (PM) | Quản lý GitHub, danh sách tiến độ và điều phối nhóm | 100% | 2451160801@e.tlu.edu.com |
+| 2 | Nguyễn Phương Linh | 2451160805 | 66HTTT1 | Thành viên (BA) | Tổng quan và mục tiêu | 100% | 2451160805@e.tlu.edu.com |
+| 3 | Nguyễn Thị Hồng Hà | 2451165388 | 66HTTT1 | Thành viên (Dev/QA) | Tuyên bố phạm vi | 100% | 2451165388@e.tlu.edu.com |
+| 4 | Hoàng Ngọc Tú | 2451160842 | 66HTTT1 | Thành viên (Dev/QA) | WBS phân rã công việc | 100% | 2451160842@e.tlu.edu.vn |
+| 5 | Nguyễn Nho Nguyên | 2251172442 | 66HTTT1| Thành viên (Dev/QA) | Raci và kiểm soát phạm vi | 100% | 2251172442@e.tlu.edu.vn |
+| 6 | Trương Quốc Thái | 2151163723 | 66HTTT1 | Thành viên (Dev/QA) |  Kiểm soát thay đổi và rà soát chuyên môn | 100% | 2151163723@e.tlu.edu.vn |
 
 ---
 
