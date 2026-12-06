@@ -1,6 +1,6 @@
 # KIỂM SOÁT THAY ĐỔI PHẠM VI DỰ ÁN (SCOPE CHANGE CONTROL)
 
-> **Trạng thái tài liệu:** **BẢN NHÁP (`v0.2` – Rà soát lần 2)** — Phục vụ Nhóm 6 rà soát nội bộ và hoàn thiện đồng bộ cùng các tài liệu Task 01.  
+> **Trạng thái tài liệu:** **BẢN NHÁP (`v0.3` – Đồng bộ cuối Task 01)** — Đã đồng bộ với `01`–`04`, `danhsachnhom.md` và bộ tài liệu TH1; chờ Nhóm 6 rà soát chốt các tham số `[Đề xuất – cần nhóm xác nhận]` trước khi ban hành `v1.0`.  
 > **Quy ước phân biệt thông tin trong tài liệu:**
 > - **`[Kế thừa TH1 / Đã thống nhất]`**: Nội dung lấy từ bộ tài liệu TH1 (`CareerPath AI`) và phân công Task 01 của Nhóm 6.
 > - **`[Đề xuất – cần nhóm xác nhận]`**: Tham số quy trình (thẩm quyền CCB, tỷ lệ biểu quyết, thời hạn xử lý CR, mốc chốt Baseline) do người soạn đề xuất, **chưa có hiệu lực chính thức cho đến khi Nhóm 6 thống nhất**.
@@ -18,9 +18,9 @@
 | **Nhóm thực hiện** | Nhóm 6 (`nhom06-66httt1`) – Trường Đại học Thủy Lợi |
 | **Giảng viên hướng dẫn** | Đỗ Oanh Cường |
 | **Người soạn thảo (Task 01)** | Trương Quốc Thái (`2151163723`) – Kiểm soát thay đổi phạm vi & Hỗ trợ rà soát chuyên môn |
-| **Phiên bản hiện tại** | `v0.2` (Bản nháp – Draft) |
-| **Ngày cập nhật** | `05/12/2026` |
-| **Trạng thái phê duyệt** | Chờ Nhóm 6 rà soát, điền đủ dữ liệu từ `01`–`04` và thống nhất chốt `v1.0` |
+| **Phiên bản hiện tại** | `v0.3` (Bản nháp – Đồng bộ liên tài liệu) |
+| **Ngày cập nhật** | `07/12/2026` |
+| **Trạng thái phê duyệt** | Đã đồng bộ dữ liệu từ `01`–`04`; chờ Nhóm 6 biểu quyết chốt các tham số đề xuất và xác nhận `v1.0` |
 
 ---
 
@@ -54,15 +54,17 @@ Tài liệu này thiết lập quy trình và bộ tiêu chí kiểm soát mọi
 
 ### 2.1. Cấu trúc Scope Baseline của Nhóm 6
 
-Một **Scope Baseline** hoàn chỉnh của Nhóm 6 bao gồm 3 thành phần:
+Một **Scope Baseline** hoàn chỉnh của Nhóm 6 bao gồm 5 thành phần liên kết chặt chẽ:
 
 | Thành phần Baseline | Tài liệu đại diện | Trạng thái hiện tại |
 | :--- | :--- | :--- |
-| **1. Tuyên bố phạm vi** | [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md) *(Hà phụ trách)* | Chờ hoàn thiện *(hiện file trống)* |
-| **2. WBS & Từ điển WBS** | [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md) *(Tú phụ trách)* | Chờ hoàn thiện *(hiện file trống)* |
-| **3. Cơ sở yêu cầu & 18 hạng mục MoSCoW** | Bộ tài liệu TH1 (`PROJECT_CONTEXT.md`, `PROJECT_BRIEF.md`, `REQUIREMENTS.md`, `USE_CASES.md`, `MOSCOW.md`) | `[Kế thừa TH1]` – Đã hoàn thành tại TH1 |
+| **1. Tổng quan & Mục tiêu SMART (`OBJ-01`–`OBJ-05`)** | [01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md) *(Linh phụ trách)* | Đã hoàn thiện bản nháp Task 01 |
+| **2. Tuyên bố phạm vi, `D01`–`D06` & 18 mã MoSCoW** | [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md) *(Hà phụ trách)* | Đã hoàn thiện bản nháp Task 01 |
+| **3. WBS 3 cấp (26 gói `1.1.1`–`1.5.4`) & Từ điển WBS** | [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md) *(Tú phụ trách)* | Đã hoàn thiện bản nháp `v0.1` |
+| **4. Ma trận RACI & Cơ chế kiểm soát phạm vi** | [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md) *(Nguyên phụ trách)* | Đã hoàn thiện bản dự thảo `v0.2` |
+| **5. Cơ sở yêu cầu nền tảng (`FR-01..14`, `NFR-01..06`, `UC-01..06`)** | Bộ tài liệu TH1 (`PROJECT_CONTEXT.md`, `PROJECT_BRIEF.md`, `REQUIREMENTS.md`, `USE_CASES.md`, `MOSCOW.md`) | `[Kế thừa TH1]` – Đã hoàn thành tại TH1 |
 
-> **Lưu ý về trạng thái Baseline:** Khung kiểm soát hiện tại bám sát phạm vi MVP và 18 hạng mục MoSCoW từ TH1. **Scope Baseline chính thức (`v1.0`) của Task 01 chỉ được chốt** sau khi các tệp `01`–`04` hoàn thiện và Nhóm 6 cùng xác nhận; tài liệu này không tự tạo trước mã SMART hay mã WBS.
+> **Lưu ý về trạng thái Baseline:** Các tài liệu `01`–`05` đã được đồng bộ đầy đủ cấu trúc ở mức bản nháp. **Scope Baseline chính thức (`v1.0`) của Task 01 chỉ được chốt** sau khi Nhóm 6 rà soát chéo các sai lệch nhỏ còn lại và biểu quyết thống nhất các tham số đang gắn nhãn `[Đề xuất – cần nhóm xác nhận]`.
 
 ### 2.2. Luồng nghiệp vụ cốt lõi MVP `[Kế thừa TH1]`
 
@@ -114,13 +116,32 @@ Hồ sơ/CV → Tìm và lọc JD → Đối chiếu yêu cầu → AI tư vấn
 | `W03` | App di động riêng | **Ngoài phạm vi (Từ chối mặc định).** Tập trung nguồn lực cho web MVP. |
 | `W04` | Huấn luyện LLM từ đầu | **Ngoài phạm vi (Từ chối mặc định).** Chi phí hạ tầng và độ phức tạp không khả thi. |
 
-### 2.4. Yêu cầu phi chức năng, tiêu chí nghiệm thu và sản phẩm bàn giao `[Kế thừa TH1]`
+### 2.4. Yêu cầu phi chức năng, tiêu chí nghiệm thu và sản phẩm bàn giao `[Kế thừa TH1 & Đồng bộ file 02]`
 
-* **6 Yêu cầu phi chức năng (`REQUIREMENTS.md`):** `NFR-01` (Minh bạch & căn cứ AI), `NFR-02` (Quyền riêng tư & xóa CV), `NFR-03` (Ngày cập nhật & nguồn JD), `NFR-04` (Kiểm soát chi phí API), `NFR-05` (Không tự động gửi CV), `NFR-06` (Khả năng sử dụng luồng 5 bước).
-* **Tiêu chí nghiệm thu MVP (`PROJECT_CONTEXT.md`):** Người dùng nhập được hồ sơ/CV, tìm vị trí từ bộ JD, xem đối chiếu CV–JD, nhận tư vấn giải thích yêu cầu đã có hoặc còn thiếu minh chứng, xóa được dữ liệu CV và hệ thống không tự động gửi hồ sơ.
-* **Sản phẩm bàn giao dự kiến (`PROJECT_CONTEXT.md`):** Tài liệu yêu cầu và phạm vi; danh sách hạng mục ưu tiên; nguyên mẫu web hoặc MVP (nếu được yêu cầu); bộ dữ liệu JD minh họa; kịch bản kiểm thử và tài liệu hướng dẫn sử dụng.
+* **6 Yêu cầu phi chức năng (`REQUIREMENTS.md`):** `NFR-01` (Minh bạch & căn cứ AI), `NFR-02` (Quyền riêng tư & xóa CV), `NFR-03` (Ngày cập nhật & nguồn JD), `NFR-04` (Kiểm soát chi phí API AI), `NFR-05` (Không tự động gửi CV), `NFR-06` (Khả năng sử dụng luồng 5 bước).
+* **6 Sản phẩm bàn giao (`D01`–`D06` theo `02_tuyen_bo_pham_vi.md`):**
+  * `D01`: Bộ tài liệu khởi tạo, mục tiêu & tuyên bố phạm vi (`01`, `02`).
+  * `D02`: Danh mục hồ sơ quản lý dự án (`03`, `04`, `05`, `danhsachnhom.md`, Gantt, Sổ rủi ro `R01–R04`, Product Backlog).
+  * `D03`: Bộ dữ liệu JD minh họa (có nguồn dữ liệu và ngày thu thập/cập nhật).
+  * `D04`: Nguyên mẫu Web / MVP CareerPath AI *(chỉ triển khai nếu được yêu cầu)*.
+  * `D05`: Kịch bản và báo cáo kiểm thử (`M01–M06` và ca biên/lỗi).
+  * `D06`: Tài liệu hướng dẫn sử dụng (và cấu hình vận hành nếu có `D04`).
+* **Tiêu chí nghiệm thu tổng quát MVP:** Người dùng nhập được hồ sơ/CV (`PDF`/`DOCX`), tìm/lọc vị trí từ bộ JD có nguồn và ngày, xem đối chiếu tách rõ yêu cầu đã đáp ứng và thiếu minh chứng, nhận tư vấn AI có căn cứ CV–JD (báo lỗi an toàn khi API lỗi), xóa được dữ liệu CV và hệ thống không tự động gửi hồ sơ (`W01` / `NFR-05`).
 
-### 2.5. Quy định chốt Baseline `[Đề xuất – cần nhóm xác nhận]`
+### 2.5. Bảng truy vết SMART – MoSCoW – Deliverables – WBS phục vụ đánh giá tác động CR
+
+Bảng dưới đây ánh xạ xuyên suốt giữa [01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md), [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md), [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md) và [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md) để tra cứu nhanh phạm vi bị ảnh hưởng khi phát sinh Change Request:
+
+| Mục tiêu SMART (`01`) | Mã MoSCoW / FR (`02`, TH1) | Deliverable (`02`) | Gói WBS (`03`) | Rủi ro & Trụ cột liên quan (`04`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **`OBJ-01`** *(Hồ sơ phạm vi & QLDA Task 01)* | Toàn bộ khung `M/S/C/W` (18 mã) | `D01`, `D02` | `1.1.1`–`1.1.7`, `1.5.4` | Toàn bộ 3 trụ cột; `R01–R04` |
+| **`OBJ-02`** *(Hồ sơ & trích xuất CV)* | `M01` (`FR-01`), `M02` (`FR-02`) | `D04` *(nếu làm)*, `D05` | `1.2.1`, `1.2.2`, `1.2.4`, `1.3.1`–`1.3.3`, `1.3.8` | Trụ cột Công nghệ, API, UI/UX; `R03` |
+| **`OBJ-03`** *(Tìm/lọc JD & đối chiếu CV–JD)* | `M03` (`FR-03`), `M04` (`FR-04`) | `D03`, `D04` *(nếu làm)*, `D05` | `1.2.1`–`1.2.3`, `1.3.4`, `1.3.5`, `1.3.8` | Trụ cột API, UI/UX; `R01`, `R02` |
+| **`OBJ-04`** *(AI tư vấn có căn cứ & bảo mật/xóa CV)* | `M05` (`FR-05`), `M06` (`FR-06`) | `D04` *(nếu làm)*, `D05` | `1.2.4`, `1.3.6`, `1.3.7`, `1.3.8` | Trụ cột Công nghệ, Hạ tầng/API; `R02`, `R03`, `R04` |
+| **`OBJ-05`** *(Hoàn thiện MVP, kiểm thử & bàn giao)* | `M01–M06` *(bắt buộc)*; `S01–S04`, `C01–C04` *(tùy chọn qua CR)* | `D03`, `D04`, `D05`, `D06` | `1.4.1`–`1.4.3` *(qua CR)*, `1.5.1`–`1.5.4` | Toàn bộ 3 trụ cột; `R01–R04` |
+| *Ngoài phạm vi giai đoạn hiện tại* | `W01–W04` | *Không có* | *Không có gói WBS (Từ chối mặc định)* | Vi phạm `NFR-05`, `R03`, `R04` |
+
+### 2.6. Quy định chốt Baseline `[Đề xuất – cần nhóm xác nhận]`
 
 * Đề xuất chốt **Scope Baseline `v1.0`** ngay sau khi cả 5 tài liệu (`01` đến `05`) hoàn thiện và được Nhóm 6 rà soát thống nhất.
 * Từ mốc `v1.0` trở đi, mọi thay đổi ảnh hưởng đến phạm vi, WBS hoặc trách nhiệm đều phải đi qua quy trình CR tại Mục 4.
@@ -171,14 +192,14 @@ flowchart TD
 
 ### 4.2. Mô tả chi tiết các bước xử lý
 
-| Bước | Tên bước | Đầu vào | Hoạt động chính | Đầu ra |
+| Bước | Tên bước | Đầu vào | Hoạt động chính *(đồng bộ RACI tại file `04`)* | Đầu ra |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | **Đề xuất & Tiếp nhận** | Nhu cầu thay đổi từ phát triển, kiểm thử hoặc góp ý GVHD | Người đề xuất điền Biểu mẫu CR (Mục 5), nêu rõ Hiện trạng (As-Is), Đề xuất (To-Be) và lý do; gửi qua kênh nhóm thống nhất và báo **Thái**. | Phiếu CR (`Đang tiếp nhận`) |
-| **2** | **Sàng lọc sơ bộ** | Phiếu CR mới | **Thái** cấp mã (`CR-001`, ...), kiểm tra tính đầy đủ và đối chiếu nhanh `18 hạng mục MoSCoW` + ranh giới cứng (`W01–W04`, `NFR-01`, `NFR-02`, `NFR-05`). Nếu vi phạm rõ rệt, đề xuất từ chối nhanh kèm căn cứ. | CR được phân mức (Nhỏ/TB/Lớn) hoặc `Từ chối nhanh` |
-| **3** | **Phân tích tác động** | CR đã qua sàng lọc | **Thái** phối hợp **Linh, Hà, Tú, Nguyên** đánh giá 6 chiều: (1) Phạm vi/MoSCoW; (2) Mục tiêu & `FR/NFR`; (3) WBS & Tiến độ; (4) Trách nhiệm (`04`); (5) Ngân sách API (`R04`); (6) Rủi ro `R01–R03`. | Bảng đánh giá tác động hoàn chỉnh |
-| **4** | **Xem xét & Ra quyết định** | CR kèm đánh giá tác động | **Kiều (PM)** / Nhóm 6 *(tham vấn GVHD nếu Mức 3)* chọn 1 trong 4 quyết định: **Phê duyệt**, **Phê duyệt có điều kiện**, **Hoãn lại (Deferred)**, hoặc **Từ chối (Rejected)** kèm lý do. | Quyết định chính thức trên phiếu CR |
-| **5** | **Thực thi & Đồng bộ tài liệu** | CR được phê duyệt | Thành viên phụ trách triển khai thay đổi và cập nhật đồng bộ các tệp liên quan (`01`–`05`, `MOSCOW.md`, `REQUIREMENTS.md`, WBS, RACI) trên nhánh `nhom06-66httt1`. | Sản phẩm & hồ sơ phạm vi đã cập nhật |
-| **6** | **Xác minh, Đóng CR & Cập nhật phiên bản** | Hồ sơ sau cập nhật | **Thái** kiểm tra chéo tính nhất quán và cập nhật Change Log / Lịch sử phiên bản (Mục 7); **Kiều (PM)** xác nhận đóng CR (`Closed`). | CR `Closed` + Phiên bản mới |
+| **1** | **Đề xuất & Tiếp nhận CR** | Nhu cầu thay đổi từ phát triển, kiểm thử hoặc góp ý GVHD | Thành viên phát hiện điền Biểu mẫu CR (Mục 5), nêu rõ Hiện trạng (As-Is), Đề xuất (To-Be), mã `OBJ/MoSCoW/WBS` và gửi **Thái (`A/R`)**; các thành viên liên quan tham vấn (`C`), **Kiều (`PM`)** nắm thông tin (`I`). | Phiếu CR (`Đang tiếp nhận`) |
+| **2** | **Sàng lọc sơ bộ** | Phiếu CR mới | **Thái (`A/R`)** cấp mã (`CR-001`, ...), kiểm tra tính đầy đủ và đối chiếu nhanh `18 hạng mục MoSCoW` + ranh giới cứng (`W01–W04`, `NFR-01`, `NFR-02`, `NFR-05`), tham vấn **Hà (`C`)** về ranh giới phạm vi. Nếu vi phạm rõ rệt, từ chối nhanh có căn cứ. | CR được phân mức (Nhỏ/TB/Lớn) hoặc `Từ chối nhanh` |
+| **3** | **Phân tích tác động 6 chiều** | CR đã qua sàng lọc | Dưới sự điều phối của **Kiều (`PM`, `A`)**, **Thái (`R`)** cùng **Linh, Hà, Tú, Nguyên (`R`)** đánh giá 6 chiều: (1) MoSCoW & `D01–D06`; (2) `OBJ-01..05` & `FR/NFR`; (3) WBS `1.1.1–1.5.4` & Tiến độ; (4) RACI (`04`); (5) Ngân sách API (`R04`); (6) Rủi ro `R01–R03`. | Bảng đánh giá tác động 6 chiều trên `01`–`05` |
+| **4** | **Xem xét & Ra quyết định** | CR kèm đánh giá tác động | **Kiều (`PM`, `A/R`)** chủ trì cùng các thành viên tham vấn (`C`) / CCB nội bộ *(tham vấn GVHD nếu Mức 3)* chọn 1 trong 4 quyết định: **Phê duyệt**, **Phê duyệt có điều kiện**, **Hoãn lại (Deferred)**, hoặc **Từ chối (Rejected)**. | Quyết định chính thức trên phiếu CR |
+| **5** | **Thực thi & Đồng bộ tài liệu** | CR được phê duyệt | Dưới sự điều phối của **Kiều (`A`)**, thành viên phụ trách (`R`) triển khai thay đổi và cập nhật đồng bộ các tệp liên quan (`01`–`05`, WBS, RACI, tài liệu TH1 nếu cần) trên nhánh `nhom06-66httt1`. | Sản phẩm & hồ sơ phạm vi đã cập nhật |
+| **6** | **Xác minh, Đóng CR & Cập nhật Change Log** | Hồ sơ sau cập nhật | **Thái (`R`)** kiểm tra chéo tính nhất quán và cập nhật Change Log / Lịch sử phiên bản (Mục 7); **Kiều (`PM`, `A`)** xác nhận đóng CR (`Closed`). Các thành viên còn lại được thông báo (`I`). | CR `Closed` + Phiên bản mới |
 
 ### 4.3. Khung thời gian xử lý đề xuất `[Đề xuất – cần nhóm xác nhận]`
 
@@ -203,7 +224,7 @@ Sao chép nguyên mẫu dưới đây khi đề xuất thay đổi phạm vi:
 - **Ngày đề xuất:** [DD/MM/YYYY]
 - **Người đề xuất:** [Họ và tên]
 - **Mức độ thay đổi dự kiến:** [ ] Nhỏ (Minor) | [ ] Trung bình (Moderate) | [ ] Lớn (Major)
-- **Hạng mục MoSCoW / FR / UC / WBS liên quan:** [Ví dụ: M03 / FR-03 / ...]
+- **Hạng mục MoSCoW / SMART / Deliverable / WBS liên quan:** [Ví dụ: M03 / OBJ-03 / D03 / WBS 1.2.3, 1.3.4]
 - **Trạng thái hiện tại:** [Đang tiếp nhận / Đang đánh giá / Phê duyệt / Phê duyệt có điều kiện / Hoãn / Từ chối / Đã đóng]
 
 #### B. Mô tả thay đổi và Lý do
@@ -247,7 +268,7 @@ Sao chép nguyên mẫu dưới đây khi đề xuất thay đổi phạm vi:
 | Trường thông tin | Nội dung minh họa |
 | :--- | :--- |
 | **Mã CR & Trạng thái** | `CR-DEMO-01` — **Phê duyệt (Approved)** |
-| **Mức độ & Phạm vi** | **Nhỏ (Minor)** — Nằm trong `M03 (FR-03 / UC-03)` và củng cố `NFR-03` |
+| **Mức độ & Phạm vi** | **Nhỏ (Minor)** — Nằm trong `M03 (FR-03 / UC-03)`, `OBJ-03`, `D03`, WBS `1.2.3` / `1.3.4` và củng cố `NFR-03` |
 | **Hiện trạng (As-Is)** | Giao diện danh sách JD hiện chỉ hiển thị văn bản ghi ngày cập nhật và nguồn JD theo yêu cầu tối thiểu của `M03` và `NFR-03`. |
 | **Đề xuất (To-Be)** | Bổ sung nhãn cảnh báo trực quan (ví dụ: thẻ nhắc kiểm tra lại thời hạn) đối với các JD mẫu có ngày cập nhật đã cũ trên giao diện `UC-03`. |
 | **Đánh giá tác động** | Nằm hoàn toàn trong `M03`; không trễ mốc MVP; không phát sinh chi phí API; giảm trực tiếp rủi ro `R01` (JD lỗi thời). |
@@ -258,7 +279,7 @@ Sao chép nguyên mẫu dưới đây khi đề xuất thay đổi phạm vi:
 | Trường thông tin | Nội dung minh họa |
 | :--- | :--- |
 | **Mã CR & Trạng thái** | `CR-DEMO-02` — **Hoãn lại (Deferred)** |
-| **Mức độ & Phạm vi** | **Trung bình (Moderate)** — Liên quan `C01 (FR-11 – Could Have)` |
+| **Mức độ & Phạm vi** | **Trung bình (Moderate)** — Liên quan `C01 (FR-11 – Could Have)`, `OBJ-05`, WBS `1.4.3` |
 | **Hiện trạng (As-Is)** | Nhóm đang tập trung hoàn thiện luồng lõi `M04 (Đối chiếu CV–JD)` và `M05 (AI tư vấn có căn cứ)`. |
 | **Đề xuất (To-Be)** | Đề xuất làm song song tính năng **Phỏng vấn thử bằng AI (`C01`)** ngay trong giai đoạn MVP để tăng tính hấp dẫn khi demo. |
 | **Đánh giá tác động** | Vi phạm nguyên tắc hoàn thành `Must Have` trước `Should/Could`; phân tán nhân lực khỏi `M04–M05`; tăng tiêu thụ token và rủi ro vượt ngân sách API (`R04` / `NFR-04`). |
@@ -301,14 +322,15 @@ Tuân thủ [README.md](../../../../README.md) của kho lưu trữ:
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Mô tả ngắn gọn thay đổi | Mức độ | Hạng mục MoSCoW / WBS | Quyết định | Phiên bản sau cập nhật | Ghi chú |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| *—* | *—* | *—* | *Chưa có CR chính thức phát sinh* | *—* | *—* | *—* | *—* | *Bản nháp v0.2* |
+| *—* | *—* | *—* | *Chưa có CR chính thức phát sinh* | *—* | *—* | *—* | *—* | *Bản nháp v0.3* |
 
 ### 7.4. Bảng Lịch sử phiên bản tài liệu (Document Version History)
 
 | Phiên bản | Ngày cập nhật | Tác giả | Tóm tắt nội dung thay đổi | Trạng thái |
 | :---: | :---: | :--- | :--- | :--- |
 | **`v0.1`** | `05/12/2026` | Trương Quốc Thái | Khởi tạo bản nháp quy trình và kế hoạch kiểm soát thay đổi phạm vi CareerPath AI, kế thừa khung MVP và 18 hạng mục MoSCoW từ TH1. | Bản nháp |
-| **`v0.2`** | `05/12/2026` | Trương Quốc Thái | Rà soát lần 2: tinh gọn phần trùng lặp với RACI (`04`), tách nhãn rõ `[Kế thừa TH1]` / `[Đề xuất – cần nhóm xác nhận]` / `[Tình huống giả định minh họa]`, làm sạch sơ đồ Mermaid và làm rõ điều kiện chốt `v1.0`. | Bản nháp (Hiện tại) |
+| **`v0.2`** | `05/12/2026` | Trương Quốc Thái | Rà soát lần 2: tinh gọn phần trùng lặp với RACI (`04`), tách nhãn rõ `[Kế thừa TH1]` / `[Đề xuất – cần nhóm xác nhận]` / `[Tình huống giả định minh họa]`, làm sạch sơ đồ Mermaid và làm rõ điều kiện chốt `v1.0`. | Bản nháp |
+| **`v0.3`** | `07/12/2026` | Trương Quốc Thái | Đồng bộ cuối Task 01: cập nhật trạng thái hoàn thiện `01`–`04`, bổ sung bảng truy vết `SMART – MoSCoW – Deliverables – WBS`, đồng bộ RACI 6 bước xử lý CR với `04`, bổ sung mã `OBJ/D/WBS` vào mẫu và ví dụ CR, kiểm tra liên kết tương đối. | Bản nháp (Hiện tại) |
 
 ---
 
@@ -318,12 +340,12 @@ Tuân thủ [README.md](../../../../README.md) của kho lưu trữ:
 
 | STT | Tài liệu | Người phụ trách | Vai trò liên kết với Kiểm soát thay đổi phạm vi | Trạng thái hiện tại |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | [01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md) | Nguyễn Phương Linh | Cung cấp bối cảnh và **mục tiêu SMART** làm cơ sở đối chiếu tác động CR. | Chờ hoàn thiện |
-| 2 | [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md) | Nguyễn Thị Hồng Hà | Xác định **ranh giới In-Scope / Out-of-Scope** và tiêu chí nghiệm thu. | Chờ hoàn thiện |
-| 3 | [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md) | Hoàng Ngọc Tú | Cung cấp **WBS & Từ điển WBS** để đánh giá tác động khối lượng và tiến độ CR. | Chờ hoàn thiện |
-| 4 | [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md) | Nguyễn Nho Nguyên | Quy định **ma trận RACI** tổng thể của dự án để xác định trách nhiệm phối hợp. | Chờ hoàn thiện |
-| 5 | `05_kiem_soat_thay_doi_pham_vi.md` *(Tài liệu này)* | Trương Quốc Thái | Quy định nguyên tắc, khung MoSCoW kiểm soát, quy trình CR, biểu mẫu và nhật ký phiên bản. | Bản nháp (`v0.2`) |
-| 6 | [danhsachnhom.md](../../../danhsachnhom.md) | Đinh Thị Kiều | Hồ sơ thành viên, vai trò trong dự án và danh mục bàn giao. | Đã khởi tạo |
+| 1 | [01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md) | Nguyễn Phương Linh | Cung cấp bối cảnh và **5 mục tiêu SMART (`OBJ-01`–`OBJ-05`)** làm cơ sở đối chiếu tác động CR. | Đã hoàn thiện bản nháp Task 01 |
+| 2 | [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md) | Nguyễn Thị Hồng Hà | Xác định **ranh giới In-Scope / Out-of-Scope**, `D01`–`D06` và tiêu chí nghiệm thu. | Đã hoàn thiện bản nháp Task 01 |
+| 3 | [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md) | Hoàng Ngọc Tú | Cung cấp **WBS 3 cấp (26 gói `1.1.1`–`1.5.4`) & Từ điển WBS** để đánh giá tác động khối lượng và tiến độ CR. | Đã hoàn thiện bản nháp (`v0.1`) |
+| 4 | [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md) | Nguyễn Nho Nguyên | Quy định **ma trận RACI** tổng thể và RACI 6 bước CR để xác định trách nhiệm phối hợp. | Đã hoàn thiện bản dự thảo (`v0.2`) |
+| 5 | `05_kiem_soat_thay_doi_pham_vi.md` *(Tài liệu này)* | Trương Quốc Thái | Quy định nguyên tắc, khung MoSCoW kiểm soát, bảng truy vết, quy trình CR, biểu mẫu và nhật ký phiên bản. | Bản nháp (`v0.3`) |
+| 6 | [danhsachnhom.md](../../../danhsachnhom.md) | Đinh Thị Kiều | Hồ sơ thành viên, vai trò trong dự án và danh mục bàn giao. | Đã hoàn thiện thông tin nhóm |
 | 7 | [README.md](../../../../README.md) | Giảng viên học phần | Quy chuẩn thư mục, nhánh `nhom06-66httt1`, commit và Pull Request. | Tài liệu gốc |
 
 ### 8.2. Tài liệu nền tảng kế thừa từ TH1 (`2 TH1 - Antigravity`)
@@ -338,7 +360,8 @@ Bộ tài liệu TH1 nằm tại thư mục thực hành cục bộ `2 TH1 - Ant
 
 ### 8.3. Checklist cần nhóm xác nhận trước khi nâng lên `v1.0`
 
-- [ ] Thống nhất ranh giới giữa `04_raci_va_kiem_soat_pham_vi.md` (Nguyên) và `05_kiem_soat_thay_doi_pham_vi.md` (Thái).
-- [ ] Điền đồng bộ mã **Mục tiêu SMART** (từ file `01`), **Tiêu chí nghiệm thu chi tiết** (từ file `02`), **Mã gói công việc WBS** (từ file `03`) và dẫn chiếu **RACI** (từ file `04`) sau khi 4 file trên hoàn thành.
+- [x] Rà soát và thống nhất ranh giới phân công giữa `04_raci_va_kiem_soat_pham_vi.md` (Nguyên) và `05_kiem_soat_thay_doi_pham_vi.md` (Thái) ở mức bản nháp.
+- [x] Điền đồng bộ mã **Mục tiêu SMART (`OBJ-01`–`OBJ-05`)**, **Sản phẩm bàn giao (`D01`–`D06`)**, **Mã gói công việc WBS (`1.1.1`–`1.5.4`)** và đồng bộ **RACI 6 bước CR** từ `01`–`04`.
+- [ ] Các thành viên xử lý các điểm rà soát liên tài liệu còn lại (sửa liên kết `danhsachnhom.md` ở `02`, bỏ ghi chú `[CẦN ĐỐI CHIẾU]` ở `03`, cập nhật tham chiếu dòng/bảng sau `v0.3` ở `04`, bổ sung `05` và bỏ `MySQL/MongoDB` ở `danhsachnhom.md` và `01`).
 - [ ] Nhóm 6 biểu quyết chốt các mục đang gắn nhãn `[Đề xuất – cần nhóm xác nhận]`: phân cấp thẩm quyền CCB (`4/6`), khung thời gian xử lý CR (`24h / 48h / 72h`), kênh gửi/duyệt CR chính thức và quy ước phiên bản `vX.Y`.
-- [ ] Xác nhận thời điểm chốt **Scope Baseline `v1.0`** của Task 01.
+- [ ] Kiều (`PM`) & Thái (`QA`) kiểm tra chéo lần cuối và xác nhận thời điểm chốt **Scope Baseline `v1.0`** của Task 01.
