@@ -29,7 +29,7 @@
 
 ### 1.2. Phạm vi công việc (Project / Work Scope)
 Trong phạm vi học phần CSE392, Nhóm 6 thực hiện các nhóm công việc quản lý dự án và kỹ thuật dự kiến sau (làm đầu vào phân rã WBS ở [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md) và phân công RACI ở [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md)):
-1. **Khởi tạo & Xác định phạm vi:** Thống nhất mục tiêu SMART ([01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md)), tuyên bố phạm vi, phân loại 18 hạng mục MoSCoW, lập WBS, ma trận RACI, quy trình kiểm soát thay đổi ([05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md)) và danh sách nhóm ([danhsachnhom.md](./danhsachnhom.md)).
+1. **Khởi tạo & Xác định phạm vi:** Thống nhất mục tiêu SMART ([01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md)), tuyên bố phạm vi, phân loại 18 hạng mục MoSCoW, lập WBS, ma trận RACI, quy trình kiểm soát thay đổi ([05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md)) và danh sách nhóm ([danhsachnhom.md](../../../danhsachnhom.md)).
 2. **Lập kế hoạch & Hồ sơ quản lý dự án:** Thiết lập lịch biểu, quản lý rủi ro, Product Backlog/GitHub Projects và theo dõi thay đổi trong suốt học phần.
 3. **Chuẩn bị dữ liệu & Kịch bản kiểm thử:** Biên soạn bộ dữ liệu JD minh họa (có nguồn và ngày), chuẩn bị dữ liệu CV mẫu (ẩn danh/giả lập) và bộ kịch bản kiểm thử cho `M01–M06`.
 4. **Thiết kế & Xây dựng nguyên mẫu web / MVP (nếu được yêu cầu trong học phần):** Thử nghiệm 3 trụ cột (Công nghệ, Hạ tầng/API, UI/UX), hoàn thiện các chức năng bắt buộc `M01–M06` trước khi xét điều kiện mở rộng sang `Should/Could`.
