@@ -159,8 +159,7 @@ Responsible: [R theo RACI]; Accountable: Kiều.
    - *Ảnh/Link đính kèm:* `[Chèn ảnh 05]`
 6. **Minh chứng 06 – `Priority board`:** Thể hiện phân loại mức độ ưu tiên và các công việc có trạng thái thực tế.
    - *Ảnh/Link đính kèm:* `[Chèn ảnh 06]`
-7. **Minh chứng 07 – Lịch sử cập nhật / liên kết tài liệu:** Minh chứng lịch sử commit trên nhánh `nhom06-66httt1` hoặc liên kết tài liệu thực tế trong Issue đã hoàn thành.
-   - *Ảnh/Link đính kèm:* `[Chèn ảnh 07]`
+
 
 ---
 
@@ -174,7 +173,7 @@ Responsible: [R theo RACI]; Accountable: Kiều.
 - [ ] **Kiểm tra yêu cầu nộp trên Matrix AI EDU:** Kiểm tra đúng định dạng tệp và yêu cầu ở cuối bài TH2 trước khi gửi chính thức (**chỉ nộp tối đa 1 lần** trước `11h24 ngày 12/12/2026`).
 
 ### 5.2. Kết luận và liên kết chính thức
-- **Kết luận:** Nhóm 6 đã ánh xạ đầy đủ phạm vi dự án **CareerPath AI (STT 57)** từ bộ hồ sơ Task 01 (`01`–`05`) vào **GitHub Project #10** với đủ 26 gói công việc WBS 3 cấp, gắn trường theo dõi `WBS ID`, `Phase`, `MoSCoW`, `Priority` và phân công minh bạch cho 6/6 thành viên trên nhánh `nhom06-66httt1`.
+- **Kết luận:** Nhóm 6 đã ánh xạ đầy đủ phạm vi dự án **CareerPath AI (STT 57)** từ bộ hồ sơ Task 01 (`01`–`05`) vào **GitHub Project #10** với đủ 26 gói công việc WBS 3 cấp, gắn trường theo dõi `WBS ID`, `MoSCoW`, `Priority` và phân công minh bạch cho 6/6 thành viên trên nhánh `nhom06-66httt1`.
 - **Link GitHub Project #10:** https://github.com/users/dinhthikieu1405-max/projects/10
 - **Link Repository nhóm:** https://github.com/dinhthikieu1405-max/nhom06-66httt1
 - **Link nhánh làm việc nhóm:** https://github.com/dinhthikieu1405-max/nhom06-66httt1/tree/nhom06-66httt1
