@@ -76,12 +76,12 @@
 | Nhóm kỹ năng cốt lõi CAREERPATH AI | Đinh Thị Kiều (`@dinhthikieu1405-max`) | Nguyễn Phương Linh (`@phuonglinn`) | Nguyễn Thị Hồng Hà (`@hanguyen58`) | Hoàng Ngọc Tú (`@Raph7626`) | Nguyễn Nho Nguyên (`@nho-nguyen11`) | Trương Quốc Thái (`@truongquocthai-tlu`) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1. Quản lý dự án, Git/GitHub Projects & Rủi ro** | `4` | `3` | `3` | `3` | `3` | `4` |
-| **2. Phân tích nghiệp vụ (BA), Phạm vi & Viết NCKH** | `4` | `4` | `4` | `3` | `3` | `3` |
+| **2. Phân tích nghiệp vụ (BA), Phạm vi & Viết NCKH** | `3` | `4` | `4` | `3` | `3` | `3` |
 | **3. Thiết kế kiến trúc, PostgreSQL & Đặc tả REST API** | `2` | `2` | `2` | `4` | `4` | `3` |
 | **4. Backend Python/FastAPI & Trích xuất CV (`PyMuPDF/docx`)** | `2` | `1` | `2` | `4` | `4` | `3` |
 | **5. Tích hợp LLM API (`Gemini/OpenAI`), Prompt & Căn cứ AI** | `2` | `2` | `2` | `4` | `4` | `3` |
 | **6. Frontend Web responsive (`React`) & UI/UX** | `2` | `3` | `3` | `3` | `4` | `4` |
 | **7. Kiểm thử (`QA`), An toàn dữ liệu & Xóa CV (`M06`)** | `3` | `3` | `4` | `3` | `4` | `4` |
-| **Xác nhận cá nhân** | `@dinhthikieu1405-max` tự xác nhận cột 1 | `@phuonglinn` tự xác nhận cột 2 | `@hanguyen58` tự xác nhận cột 3 | `@Raph7626` tự xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
+| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` tự xác nhận cột 2 | `@hanguyen58` tự xác nhận cột 3 | `@Raph7626` tự xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
 
 > **Lưu ý:** Điểm số trên là khung đề xuất ban đầu dựa trên vai trò dự án; từng thành viên kiểm tra lại cột tương ứng của mình và cập nhật điểm thực tế nếu có chênh lệch trước khi nhóm chốt ma trận chính thức.
