@@ -1,0 +1,109 @@
+# 03 – ĐÁNH GIÁ VÀ CÂN BẰNG NGUỒN LỰC DỰ ÁN: CAREERPATH AI
+
+> **Đề tài NCKH (STT 57):** Nghiên cứu và xây dựng AI Agent tư vấn và tìm Job thông minh cho sinh viên mới ra trường  
+> **Nguồn số liệu:** Đối chiếu trực tiếp giữa Quỹ giờ khả dụng tại [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) (`315.00 giờ`) và Tổng giờ công kỳ vọng PERT tại [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) (`230.00 giờ` chưa gồm dự phòng `15%` = `34.50 giờ`).  
+> **Ngưỡng kiểm soát tải:** `< 60%` = Dư tải | `60%–85%` = Tối ưu | `86%–100%` = Cận biên | `> 100%` = **Quá tải (bắt buộc điều chỉnh)**. Mục tiêu sau cân bằng: không ai `> 100%` và chênh lệch Cao nhất – Thấp nhất `<= 20%`.
+
+---
+
+## 1. Đánh Giá Cân Bằng Tải Trước Điều Chỉnh (`Demand vs. Capacity`)
+
+| STT | Thành viên (`Username`) | Vai trò | `Available Hours` (h) | Các gói WBS & Công việc ẩn được giao *(Trước điều chỉnh)* | Tổng `E` được giao (h) | **`Utilization (%)`** | Phân loại trạng thái |
+| :-: | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
+| 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `PM` | `45.00` | `1.1.1 (3.00)`, `1.1.7 (7.00)`, `HT-01 (10.50)` | `20.50` | **`45.56%`** | **Dư tải** *(Under-utilized)* |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` | `54.00` | `1.1.2 (4.00)`, `1.1.3 (5.00)`, `1.1.4 (4.00)`, `1.1.5 (4.00)`, `1.1.6 (4.00)`, `1.5.3 (6.00)`, `1.5.4 (5.00)`, `HT-05 (8.50)` | `40.50` | **`75.00%`** | **Tối ưu** *(Optimal)* |
+| 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `BA / QA` | `54.00` | `1.2.2 (8.00)`, `1.5.1 (6.00)`, `1.5.2 (8.50)`, `HT-02 (6.00)` | `28.50` | **`52.78%`** | **Dư tải** *(Under-utilized)* |
+| 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `Backend / AI` | `54.00` | `1.2.1 (8.00)`, `1.2.4 (6.00)`, `1.3.1 (7.00)`, `1.3.2 (6.50)`, `1.3.3 (7.50)`, `1.3.5 (11.00)`, `1.3.6 (11.00)` | `57.00` | **`105.56%`** | **QUÁ TẢI** *(Over-allocated > 100%)* |
+| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` | `54.00` | `1.3.4 (8.00)`, `1.3.7 (6.50)`, `1.4.1 (8.50)`, `1.4.2 (8.50)`, `1.4.3 (9.50)`, `HT-03 (7.50)` | `48.50` | **`89.81%`** | **Cận biên** *(High Risk 86–100%)* |
+| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` | `54.00` | `1.2.3 (8.00)`, `1.3.8 (17.00)`, `HT-04 (10.00)` | `35.00` | **`64.81%`** | **Tối ưu** *(Optimal)* |
+| | **TOÀN NHÓM** | **6 người** | **`315.00`** | **26 gói WBS (`187.50h`) + 5 Công việc ẩn (`42.50h`)** | **`230.00`** | **`73.02%`** | **Chênh lệch Max – Min: `60.00%`** *(Bắt buộc cân bằng)* |
+
+**Nhận xét trước điều chỉnh:**
+1. **Điểm quá tải nghiêm trọng:** **Hoàng Ngọc Tú (`@Raph7626`)** đạt **`105.56%`** do ôm trọn kiến trúc Backend/DB, chuẩn bị dữ liệu CV mẫu và cả 2 gói bất định cao (`1.3.5`, `1.3.6`, mỗi gói `sigma = 2.00`).
+2. **Điểm cận biên:** **Nguyễn Nho Nguyên (`@nho-nguyen11`)** ở mức **`89.81%`** nếu tính cả 3 gói tùy chọn `1.4.1–1.4.3` (`26.50h`).
+3. **Mất cân đối tải (`60.00% > 20%`):** **Kiều (`45.56%`)** và **Hà (`52.78%`)** đang dư tải rõ rệt, có thể tiếp nhận bớt các việc phù hợp chuyên môn PM, QA và dữ liệu để san tải cho Tú và Nguyên.
+
+---
+
+## 2. Phân Tích Khoảng Trống Kỹ Năng (`Skill Gap`) & Điểm Nghẽn Đơn Điểm (`SPOF`)
+
+| Hạng mục / Gói WBS rủi ro cao | Thành viên bị ảnh hưởng | Phân tích vấn đề (`Skill Gap` / `SPOF`) | Biện pháp khắc phục (`Pair Work` / `Backup` / Quỹ giờ học) |
+| :--- | :--- | :--- | :--- |
+| **Backend FastAPI, Đối chiếu `M04` & AI Grounding `M05`** (`1.3.3`, `1.3.5`, `1.3.6`) | **Hoàng Ngọc Tú (`@Raph7626`)** | **SPOF + Quá tải:** Nếu dồn hết `M01–M05` cho Tú, khi Tú bận lịch thi sẽ tắc toàn bộ luồng cốt lõi; yêu cầu chống AI bịa đặt (`R02`) và xử lý PDF scan (`M02`) đòi hỏi kinh nghiệm xử lý biên. | **Cặp `Pair Work` Backend/AI:** **Tú (`@Raph7626`) & Nguyên (`@nho-nguyen11`)** làm dự phòng chéo; chuyển `1.3.2` (`M01`) sang **Thái (`@truongquocthai-tlu`)** hỗ trợ API cơ bản để Tú tập trung vào `1.3.3`, `1.3.5`, `1.3.6`. |
+| **Frontend React tích hợp toàn luồng & Bug Fixing** (`1.3.8`, `HT-04`) | **Trương Quốc Thái (`@truongquocthai-tlu`)** | **SPOF giao diện + `sigma = 2.33`:** Chỉ có Thái và Nguyên thành thạo React (`4/5`). Tích hợp 5 màn hình kèm trạng thái tải/rỗng/lỗi dễ trễ ở cuối kỳ. | **Cặp `Pair Work` Frontend/QA:** **Thái (`@truongquocthai-tlu`) & Hà (`@hanguyen58`)** rà soát UI/UX từ wireframe `1.2.2`; **Nguyên (`@nho-nguyen11`)** làm `Backup` kỹ thuật React cho `1.3.8`. |
+| **Điều phối Project, Quản trị Git & Hồ sơ NCKH** (`1.1.x`, `1.5.3`, `1.5.4`, `HT-05`) | **Đinh Thị Kiều (`@dinhthikieu1405-max`) & Nguyễn Phương Linh (`@phuonglinn`)** | **Rủi ro lệch đồng bộ tài liệu:** Nếu một bạn phụ trách quá nhiều văn bản phạm vi/báo cáo dễ sai lệch chi tiết kỹ thuật và kiểm thử. | **Cặp `Pair Work` PM/BA:** **Kiều (`@dinhthikieu1405-max`) & Linh (`@phuonglinn`)** chia đôi phần hành chính/đồng bộ (`1.5.4` trả về Kiều làm `A/R`, Linh giữ `1.5.3` và `HT-05`), có **Thái (`QA`)** kiểm tra chéo. |
+| **Mở rộng có điều kiện `Should/Could`** (`1.4.1`–`1.4.3`) | **Nguyễn Nho Nguyên (`@nho-nguyen11`)** | **Skill Gap thời gian & Token AI:** 3 gói đều có `sigma >= 2.17`; nếu mở sớm sẽ rút cạn quỹ giờ và vượt chi phí API của `M05`. | Giữ nguyên rào **Change Request (`05`)**: không triển khai `1.4.x` trước khi `M01–M06` đạt 100% kiểm thử; nếu mở qua CR thì phân chia `C04` (thống kê JD) sang **Hà (`@hanguyen58`)**. |
+
+---
+
+## 3. Đánh Giá Tính Khả Thi Hạ Tầng, Dữ Liệu Và Ngân Sách
+
+### 3.1. Khả thi Dữ liệu CV / JD (`Nguyễn Thị Hồng Hà - @hanguyen58` phụ trách đánh giá)
+- **Bộ dữ liệu JD (`1.2.3`, `D03`):** Quy mô `30–50` JD mẫu CNTT hoàn toàn khả thi để biên soạn/trích xuất hợp pháp từ nguồn công khai được phép sử dụng trong `8.00 giờ` + `6.00 giờ` làm sạch (`HT-02`). Ràng buộc bắt buộc: mọi JD phải có **nguồn** và **ngày thu thập/cập nhật** để triệt tiêu rủi ro `R01`.
+- **Bộ dữ liệu CV kiểm thử (`1.2.4`):** Chỉ cần `10–15` CV giả lập/ẩn danh dạng PDF (có lớp text), DOCX và 4–5 ca tệp lỗi/scan. **Tuyệt đối không dùng CV thật** của sinh viên để bảo đảm tuân thủ quyền riêng tư (`R03`).
+
+### 3.2. Khả thi Hạ tầng tính toán, GPU/Colab, PostgreSQL & API miễn phí (`Hoàng Ngọc Tú - @Raph7626` & `Nguyễn Nho Nguyên - @nho-nguyen11` phụ trách đánh giá)
+- **Phần cứng & GPU:** Vì đề tài **không tự huấn luyện LLM (`W04`)** mà chỉ trích xuất text bằng `PyMuPDF`/`python-docx` và đối chiếu/gọi API, 6 máy tính cá nhân hiện có (`RAM >= 8 GB`) hoàn toàn đáp ứng nhu cầu phát triển mà **không cần GPU rời hay thuê máy chủ đắt tiền** (Colab Free chỉ dùng dự phòng nếu thử embedding).
+- **CSDL & Hosting:** PostgreSQL 15 chạy local hoặc sử dụng bản Free Tier (Supabase/Neon/Render); Frontend React chạy local hoặc Vercel Free Tier. Đảm bảo không phát sinh chi phí cố định bắt buộc.
+- **API AI & Rate Limit:** Sử dụng **Gemini API Free Tier** là phương án ưu tiên số 1 (`0 VNĐ`), kèm giới hạn lượt gọi (rate limit) phía Backend FastAPI và thông báo lỗi an toàn khi vượt hạn mức hoặc gián đoạn mạng (`M05` / `R04`).
+
+### 3.3. Khả thi Ngân sách (`Đinh Thị Kiều - @dinhthikieu1405-max` phụ trách đánh giá)
+- Tổng dự toán quy đổi (`16.330.000 VNĐ`, gồm `15%` dự phòng) là số liệu thực hành quản lý dự án CNTT; **chi phí tiền mặt thực tế** của nhóm chỉ dao động từ **`0` đến tối đa `460.000 VNĐ`** (`~76.000 VNĐ/sinh viên` cho cả học kỳ nếu có mua credit API dự phòng hoặc in ấn) — **hoàn toàn khả thi**.
+
+---
+
+## 4. Kế Hoạch Cân Bằng Tải Và So Sánh Trước – Sau Điều Chỉnh
+
+### 4.1. Các biện pháp điều chỉnh áp dụng (`Resource Smoothing` & `Resource Leveling`)
+1. **Điều chuyển `1.2.4` (`6.00h`, Chuẩn bị CV mẫu kiểm thử):** Chuyển từ **Tú (`@Raph7626`)** sang **Hà (`@hanguyen58`)** thực hiện chính *(phù hợp chuyên môn QA/Dữ liệu và đúng RACI `04`)*.
+2. **Điều chuyển `1.3.2` (`6.50h`, Hồ sơ & tải CV `M01`):** Chuyển từ **Tú (`@Raph7626`)** sang **Thái (`@truongquocthai-tlu`)** *(Thái phụ trách `M01` API đơn giản, giảm SPOF và giảm tải cho Tú)*.
+3. **San sẻ rà soát đặc tả `1.2.1` (`2.00h` trong `8.00h`):** **Kiều (`@dinhthikieu1405-max`)** hỗ trợ kiểm tra chéo đặc tả 6 nhóm API và tiến độ tích hợp cùng **Tú** (`Tú` giữ `6.00h`, `Kiều` nhận `2.00h`).
+4. **Phân tách công việc gói `1.4.3` (`9.50h`, `C01–C04` – chỉ mở qua CR):** Nếu kích hoạt, **Hà (`@hanguyen58`)** nhận `4.50h` cho phần thống kê xu hướng tuyển dụng trên bộ JD (`C04`), **Kiều (`@dinhthikieu1405-max`)** nhận `3.00h` đánh giá tác động CR/điều phối `C01–C04`, **Nguyên (`@nho-nguyen11`)** giữ `2.00h` phần khung kỹ thuật *(cùng `Resource Leveling`: giãn toàn bộ `1.4.x` sang cuối Tuần 5–6 sau khi `M01–M06` đạt 100%)*.
+5. **Trả gói `1.5.4` (`5.00h`, Rà soát đồng bộ & bàn giao) về đúng vai trò `PM`:** Chuyển từ **Linh (`@phuonglinn`)** sang **Kiều (`@dinhthikieu1405-max`)** (`A/R` theo `04`).
+
+### 4.2. Bảng so sánh Trước và Sau điều chỉnh
+
+| STT | Thành viên (`Username`) | `Available Hours` | **Trước ĐC (`E` / `Util%`)** | Trạng thái Trước | **Sau ĐC (`E` / `Util%`)** | Chênh lệch `E` | Trạng thái Sau |
+| :-: | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
+| 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `45.00` | `20.50h` / **`45.56%`** | Dư tải | `30.50h` / **`67.78%`** | `+10.00h` | **Tối ưu (`Optimal`)** |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `54.00` | `40.50h` / **`75.00%`** | Tối ưu | `35.50h` / **`65.74%`** | `-5.00h` | **Tối ưu (`Optimal`)** |
+| 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `54.00` | `28.50h` / **`52.78%`** | Dư tải | `39.00h` / **`72.22%`** | `+10.50h` | **Tối ưu (`Optimal`)** |
+| 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `54.00` | `57.00h` / **`105.56%`** | **QUÁ TẢI** | `42.50h` / **`78.70%`** | `-14.50h` | **Tối ưu (`Optimal`)** |
+| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `54.00` | `48.50h` / **`89.81%`** | Cận biên | `41.00h` / **`75.93%`** | `-7.50h` | **Tối ưu (`Optimal`)** |
+| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `54.00` | `35.00h` / **`64.81%`** | Tối ưu | `41.50h` / **`76.85%`** | `+6.50h` | **Tối ưu (`Optimal`)** |
+| | **TỔNG CỘNG / CHÊNH LỆCH** | **`315.00`** | **`230.00h` / `73.02%`** | **Lệch `60.00%`** | **`230.00h` / `73.02%`** | **`0.00h`** | **Lệch `12.96%` (`<= 20%`) – ĐẠT** |
+
+---
+
+## 5. Bảng Dữ Liệu Đồng Bộ Lên GitHub Project #10
+
+> **Phụ trách cập nhật Project #10:** **Đinh Thị Kiều (`@dinhthikieu1405-max`)** cập nhật trường `Estimate` (theo giá trị `E` PERT) và `Start Date` / `Target Date` theo khung 6 tuần lên 26 Issues trên https://github.com/users/dinhthikieu1405-max/projects/10 sau khi 6 thành viên xác nhận xong số liệu Task 03.
+
+| Mã WBS | Tên Issue trên Project #10 | `Estimate` (`E` giờ) | Assignee chính sau cân bằng | `Start Date` *(dự kiến)* | `Target Date` *(dự kiến)* | Ghi chú đồng bộ |
+| :---: | :--- | :---: | :--- | :---: | :---: | :--- |
+| **`1.1.1`** | `[WBS 1.1.1] Thiết lập kho GitHub, danh sách nhóm và quy chuẩn Git` | `3.00` | `@dinhthikieu1405-max` | Tuần 1 | Tuần 1 | Đã hoàn thành (`Done`) |
+| **`1.1.2`** | `[WBS 1.1.2] Xác định bối cảnh, mục tiêu SMART và stakeholders` | `4.00` | `@phuonglinn` | Tuần 1 | Tuần 1 | Đồng bộ từ Task 01 |
+| **`1.1.3`** | `[WBS 1.1.3] Xây dựng tuyên bố phạm vi, MoSCoW và tiêu chí nghiệm thu` | `5.00` | `@phuonglinn` / `@hanguyen58` | Tuần 1 | Tuần 1 | Đồng bộ từ Task 01 |
+| **`1.1.4`** | `[WBS 1.1.4] Xây dựng WBS 3 cấp và từ điển WBS` | `4.00` | `@phuonglinn` / `@Raph7626` | Tuần 1 | Tuần 1 | Đồng bộ từ Task 01 |
+| **`1.1.5`** | `[WBS 1.1.5] Xây dựng RACI và cơ chế kiểm soát phạm vi` | `4.00` | `@phuonglinn` / `@nho-nguyen11` | Tuần 1 | Tuần 1 | Đồng bộ từ Task 01 |
+| **`1.1.6`** | `[WBS 1.1.6] Xây dựng quy trình kiểm soát thay đổi và biểu mẫu CR` | `4.00` | `@phuonglinn` / `@truongquocthai-tlu` | Tuần 1 | Tuần 1 | Đồng bộ từ Task 01 |
+| **`1.1.7`** | `[WBS 1.1.7] Lập Gantt, Product Backlog, GitHub Projects và sổ rủi ro` | `7.00` | `@dinhthikieu1405-max` | Tuần 1 | Tuần 2 | Bao gồm cấu hình TH2 & Task 03 |
+| **`1.2.1`** | `[WBS 1.2.1] Thiết kế kiến trúc logic 5 tầng, PostgreSQL và REST API` | `8.00` | `@Raph7626` *(6h)*, `@dinhthikieu1405-max` *(2h)* | Tuần 2 | Tuần 2 | Phối hợp chốt đặc tả API |
+| **`1.2.2`** | `[WBS 1.2.2] Thiết kế luồng 5 bước và wireframe responsive` | `8.00` | `@hanguyen58` | Tuần 2 | Tuần 2 | Đủ trạng thái tải/lỗi |
+| **`1.2.3`** | `[WBS 1.2.3] Chuẩn hóa bộ JD minh họa` | `8.00` | `@truongquocthai-tlu` | Tuần 2 | Tuần 3 | Có nguồn & ngày cập nhật |
+| **`1.2.4`** | `[WBS 1.2.4] Chuẩn bị CV mẫu kiểm thử` | `6.00` | `@hanguyen58` | Tuần 2 | Tuần 3 | Đã chuyển từ Tú → Hà khi cân bằng tải |
+| **`1.3.1`** | `[WBS 1.3.1] Khởi tạo Backend, PostgreSQL và hạ tầng` | `7.00` | `@Raph7626` | Tuần 3 | Tuần 3 | Triển khai nếu có `D04` |
+| **`1.3.2`** | `[WBS 1.3.2] [M01] Hồ sơ và tải CV` | `6.50` | `@truongquocthai-tlu` | Tuần 3 | Tuần 4 | Đã chuyển từ Tú → Thái khi cân bằng tải |
+| **`1.3.3`** | `[WBS 1.3.3] [M02] Trích xuất nội dung CV` | `7.50` | `@Raph7626` | Tuần 3 | Tuần 4 | `PyMuPDF` / `python-docx` |
+| **`1.3.4`** | `[WBS 1.3.4] [M03] Danh sách, tìm/lọc và chi tiết JD` | `8.00` | `@nho-nguyen11` | Tuần 3 | Tuần 4 | Hiển thị nguồn & ngày JD |
+| **`1.3.5`** | `[WBS 1.3.5] [M04] Đối chiếu CV–JD và gợi ý việc làm` | `11.00` | `@Raph7626` | Tuần 4 | Tuần 5 | Có cảnh báo `[!]` `sigma = 2.00` |
+| **`1.3.6`** | `[WBS 1.3.6] [M05] AI tư vấn có căn cứ` | `11.00` | `@Raph7626` | Tuần 4 | Tuần 5 | Có cảnh báo `[!]` `sigma = 2.00` |
+| **`1.3.7`** | `[WBS 1.3.7] [M06] Bảo vệ, kiểm soát truy cập và xóa CV` | `6.50` | `@nho-nguyen11` | Tuần 4 | Tuần 5 | Kiểm soát truy cập & xóa triệt để |
+| **`1.3.8`** | `[WBS 1.3.8] Tích hợp Frontend web responsive M01–M06` | `17.00` | `@truongquocthai-tlu` | Tuần 4 | Tuần 5 | Có cảnh báo `[!]` `sigma = 2.33` |
+| **`1.4.1`** | `[WBS 1.4.1] [S01–S02] Skill Gaps và lộ trình học tập` | `8.50` | `@nho-nguyen11` | Tuần 6 | Tuần 6 | Tùy chọn – chỉ mở qua CR sau `M01–M06` |
+| **`1.4.2`** | `[WBS 1.4.2] [S03–S04] Gợi ý sửa CV và dashboard ứng tuyển` | `8.50` | `@nho-nguyen11` | Tuần 6 | Tuần 6 | Tùy chọn – chỉ mở qua CR sau `M01–M06` |
+| **`1.4.3`** | `[WBS 1.4.3] [C01–C04] Tính năng nâng cao ưu tiên thấp` | `9.50` | `@hanguyen58` *(4.5h)*, `@dinhthikieu1405-max` *(3h)*, `@nho-nguyen11` *(2h)* | Tuần 6 | Tuần 6 | Tùy chọn – giãn cuối kỳ sau MVP qua CR |
+| **`1.5.1`** | `[WBS 1.5.1] Thiết kế bộ kịch bản kiểm thử` | `6.00` | `@hanguyen58` | Tuần 5 | Tuần 5 | Bao phủ `M01–M06` và ca lỗi |
+| **`1.5.2`** | `[WBS 1.5.2] Thực thi kiểm thử và tổng hợp minh chứng` | `8.50` | `@hanguyen58` | Tuần 5 | Tuần 6 | Ghi nhận Pass/Fail & ảnh chứng minh `D05` |
+| **`1.5.3`** | `[WBS 1.5.3] Biên soạn hướng dẫn sử dụng và vận hành` | `6.00` | `@phuonglinn` | Tuần 6 | Tuần 6 | Tài liệu `D06` |
+| **`1.5.4`** | `[WBS 1.5.4] Rà soát hồ sơ và bàn giao kết quả học phần` | `5.00` | `@dinhthikieu1405-max` | Tuần 6 | Tuần 6 | Trả về đúng `A/R` của PM khi cân bằng tải |
