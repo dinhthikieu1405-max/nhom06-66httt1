@@ -17,7 +17,7 @@
 
 | STT | Họ và Tên | Username GitHub | Vai trò dự án | Số tuần | Giờ rảnh/tuần *(đã trừ học/thi)* | Focus Factor | **Available Hours (giờ)** | Trạng thái xác nhận |
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: | :-: | :--- |
-| 1 | **Đinh Thị Kiều** | `@dinhthikieu1405-max` | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | `@dinhthikieu1405-max tự xác nhận giờ rảnh đã trừ lịch học/thi` |
+| 1 | **Đinh Thị Kiều** | `@dinhthikieu1405-max` | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | `Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 2 | **Nguyễn Phương Linh** | `@phuonglinn` | `BA` *(Phân tích & Tài liệu)* | 6 | `12.0` | `0.75` | **`54.00`** | `@phuonglinn tự xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 3 | **Nguyễn Thị Hồng Hà** | `@hanguyen58` | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 tự xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** | `@Raph7626` | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 tự xác nhận giờ rảnh đã trừ lịch học/thi` |
