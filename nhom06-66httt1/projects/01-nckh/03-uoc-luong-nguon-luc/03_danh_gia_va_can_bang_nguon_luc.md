@@ -1,7 +1,7 @@
 # 03 – ĐÁNH GIÁ VÀ CÂN BẰNG NGUỒN LỰC DỰ ÁN: CAREERPATH AI
 
 > **Đề tài NCKH (STT 57):** Nghiên cứu và xây dựng AI Agent tư vấn và tìm Job thông minh cho sinh viên mới ra trường  
-> **Nguồn số liệu:** Đối chiếu trực tiếp giữa Quỹ giờ khả dụng tại [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) (`315.00 giờ`) và Tổng giờ công kỳ vọng PERT tại [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) (`230.00 giờ` chưa gồm dự phòng `15%` = `34.50 giờ`).  
+> **Nguồn số liệu:** Đối chiếu trực tiếp giữa Quỹ giờ khả dụng tại [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) (`306.00 giờ`) và Tổng giờ công kỳ vọng PERT tại [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) (`230.00 giờ` chưa gồm dự phòng `15%` = `34.50 giờ`).  
 > **Ngưỡng kiểm soát tải:** `< 60%` = Dư tải | `60%–85%` = Tối ưu | `86%–100%` = Cận biên | `> 100%` = **Quá tải (bắt buộc điều chỉnh)**. Mục tiêu sau cân bằng: không ai `> 100%` và chênh lệch Cao nhất – Thấp nhất `<= 20%`.
 
 ---
@@ -11,12 +11,12 @@
 | STT | Thành viên (`Username`) | Vai trò | `Available Hours` (h) | Các gói WBS & Công việc ẩn được giao *(Trước điều chỉnh)* | Tổng `E` được giao (h) | **`Utilization (%)`** | Phân loại trạng thái |
 | :-: | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
 | 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `PM` | `45.00` | `1.1.1 (3.00)`, `1.1.7 (7.00)`, `HT-01 (10.50)` | `20.50` | **`45.56%`** | **Dư tải** *(Under-utilized)* |
-| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` | `54.00` | `1.1.2 (4.00)`, `1.1.3 (5.00)`, `1.1.4 (4.00)`, `1.1.5 (4.00)`, `1.1.6 (4.00)`, `1.5.3 (6.00)`, `1.5.4 (5.00)`, `HT-05 (8.50)` | `40.50` | **`75.00%`** | **Tối ưu** *(Optimal)* |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` | `45.00` | `1.1.2 (4.00)`, `1.1.3 (5.00)`, `1.1.4 (4.00)`, `1.1.5 (4.00)`, `1.1.6 (4.00)`, `1.5.3 (6.00)`, `1.5.4 (5.00)`, `HT-05 (8.50)` | `40.50` | **`90.00%`** | **Cận biên** *(High Risk 86–100%)* |
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `BA / QA` | `54.00` | `1.2.2 (8.00)`, `1.5.1 (6.00)`, `1.5.2 (8.50)`, `HT-02 (6.00)` | `28.50` | **`52.78%`** | **Dư tải** *(Under-utilized)* |
 | 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `Backend / AI` | `54.00` | `1.2.1 (8.00)`, `1.2.4 (6.00)`, `1.3.1 (7.00)`, `1.3.2 (6.50)`, `1.3.3 (7.50)`, `1.3.5 (11.00)`, `1.3.6 (11.00)` | `57.00` | **`105.56%`** | **QUÁ TẢI** *(Over-allocated > 100%)* |
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` | `54.00` | `1.3.4 (8.00)`, `1.3.7 (6.50)`, `1.4.1 (8.50)`, `1.4.2 (8.50)`, `1.4.3 (9.50)`, `HT-03 (7.50)` | `48.50` | **`89.81%`** | **Cận biên** *(High Risk 86–100%)* |
 | 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` | `54.00` | `1.2.3 (8.00)`, `1.3.8 (17.00)`, `HT-04 (10.00)` | `35.00` | **`64.81%`** | **Tối ưu** *(Optimal)* |
-| | **TOÀN NHÓM** | **6 người** | **`315.00`** | **26 gói WBS (`187.50h`) + 5 Công việc ẩn (`42.50h`)** | **`230.00`** | **`73.02%`** | **Chênh lệch Max – Min: `60.00%`** *(Bắt buộc cân bằng)* |
+| | **TOÀN NHÓM** | **6 người** | **`306.00`** | **26 gói WBS (`187.50h`) + 5 Công việc ẩn (`42.50h`)** | **`230.00`** | **`75.16%`** | **Chênh lệch Max – Min: `60.00%`** *(Bắt buộc cân bằng)* |
 
 **Nhận xét trước điều chỉnh:**
 1. **Điểm quá tải nghiêm trọng:** **Hoàng Ngọc Tú (`@Raph7626`)** đạt **`105.56%`** do ôm trọn kiến trúc Backend/DB, chuẩn bị dữ liệu CV mẫu và cả 2 gói bất định cao (`1.3.5`, `1.3.6`, mỗi gói `sigma = 2.00`).
@@ -46,7 +46,7 @@
 - **Phần cứng & GPU:** Vì đề tài **không tự huấn luyện LLM (`W04`)** mà chỉ trích xuất text bằng `PyMuPDF`/`python-docx` và đối chiếu/gọi API, 6 máy tính cá nhân hiện có (`RAM >= 8 GB`) hoàn toàn đáp ứng nhu cầu phát triển mà **không cần GPU rời hay thuê máy chủ đắt tiền** (Colab Free chỉ dùng dự phòng nếu thử embedding).
 - **CSDL & Hosting:** PostgreSQL 15 chạy local hoặc sử dụng bản Free Tier (Supabase/Neon/Render); Frontend React chạy local hoặc Vercel Free Tier. Đảm bảo không phát sinh chi phí cố định bắt buộc.
 - **API AI & Rate Limit:** Sử dụng **Gemini API Free Tier** là phương án ưu tiên số 1 (`0 VNĐ`), kèm giới hạn lượt gọi (rate limit) phía Backend FastAPI và thông báo lỗi an toàn khi vượt hạn mức hoặc gián đoạn mạng (`M05` / `R04`).
-> `@Raph7626` đã xác nhận khả thi hạ tầng: không dùng GPU rời (LLM gọi qua API key); PostgreSQL 15 chạy local khi phát triển / cloud khi demo]; Backend Render Free hoặc Docker local, Frontend Vercel Free; phối hợp `@nho-nguyen11`.
+> `@Raph7626` đã xác nhận khả thi hạ tầng: không dùng GPU rời (LLM gọi qua API key); PostgreSQL 15 chạy local khi phát triển / cloud khi demo; Backend Render Free hoặc Docker local, Frontend Vercel Free; phối hợp `@nho-nguyen11`.
 
 ### 3.3. Khả thi Ngân sách (`Đinh Thị Kiều - @dinhthikieu1405-max` phụ trách đánh giá)
 - Tổng dự toán quy đổi (`16.330.000 VNĐ`, gồm `15%` dự phòng) là số liệu thực hành quản lý dự án CNTT; **chi phí tiền mặt thực tế** của nhóm chỉ dao động từ **`0` đến tối đa `460.000 VNĐ`** (`~76.000 VNĐ/sinh viên` cho cả học kỳ nếu có mua credit API dự phòng hoặc in ấn) — **hoàn toàn khả thi**.
@@ -70,12 +70,12 @@
 | STT | Thành viên (`Username`) | `Available Hours` | **Trước ĐC (`E` / `Util%`)** | Trạng thái Trước | **Sau ĐC (`E` / `Util%`)** | Chênh lệch `E` | Trạng thái Sau |
 | :-: | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
 | 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `45.00` | `20.50h` / **`45.56%`** | Dư tải | `30.50h` / **`67.78%`** | `+10.00h` | **Tối ưu (`Optimal`)** |
-| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `54.00` | `40.50h` / **`75.00%`** | Tối ưu | `35.50h` / **`65.74%`** | `-5.00h` | **Tối ưu (`Optimal`)** |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `45.00` | `40.50h` / **`90.00%`** | Tối ưu | `35.50h` / **`78.89%`** | `-5.00h` | **Cận biên (`Optimal`)** |
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `54.00` | `28.50h` / **`52.78%`** | Dư tải | `39.00h` / **`72.22%`** | `+10.50h` | **Tối ưu (`Optimal`)** |
 | 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `54.00` | `57.00h` / **`105.56%`** | **QUÁ TẢI** | `42.50h` / **`78.70%`** | `-14.50h` | **Tối ưu (`Optimal`)** |
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `54.00` | `48.50h` / **`89.81%`** | Cận biên | `41.00h` / **`75.93%`** | `-7.50h` | **Tối ưu (`Optimal`)** |
 | 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `54.00` | `35.00h` / **`64.81%`** | Tối ưu | `41.50h` / **`76.85%`** | `+6.50h` | **Tối ưu (`Optimal`)** |
-| | **TỔNG CỘNG / CHÊNH LỆCH** | **`315.00`** | **`230.00h` / `73.02%`** | **Lệch `60.00%`** | **`230.00h` / `73.02%`** | **`0.00h`** | **Lệch `12.96%` (`<= 20%`) – ĐẠT** |
+| | **TỔNG CỘNG / CHÊNH LỆCH** | **`306.00`** | **`230.00h` / `75.16%`** | **Lệch `60.00%`** | **`230.00h` / `75.16%`** | **`0.00h`** | **Lệch `11.11%` (`<= 20%`) – ĐẠT** |
 
 ---
 
