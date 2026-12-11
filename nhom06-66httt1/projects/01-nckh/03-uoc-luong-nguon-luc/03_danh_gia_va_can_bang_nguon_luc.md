@@ -79,7 +79,7 @@
 
 ## 5. Bảng Dữ Liệu Đồng Bộ Lên GitHub Project #10
 
-> **Phụ trách cập nhật Project #10:** **Đinh Thị Kiều (`@dinhthikieu1405-max`)** cập nhật trường `Estimate` (theo giá trị `E` PERT) và `Start Date` / `Target Date` theo khung 6 tuần lên 26 Issues trên https://github.com/users/dinhthikieu1405-max/projects/10 sau khi 6 thành viên xác nhận xong số liệu Task 03.
+> **Phụ trách cập nhật Project #10:** **Đinh Thị Kiều (`@dinhthikieu1405-max`)** đã cập nhật trường `Estimate` (theo giá trị `E` PERT) và `Start Date` / `Target Date` theo khung 6 tuần lên 26 Issues trên https://github.com/users/dinhthikieu1405-max/projects/10 sau khi 6 thành viên xác nhận xong số liệu Task 03.
 
 | Mã WBS | Tên Issue trên Project #10 | `Estimate` (`E` giờ) | Assignee chính sau cân bằng | `Start Date` *(dự kiến)* | `Target Date` *(dự kiến)* | Ghi chú đồng bộ |
 | :---: | :--- | :---: | :--- | :---: | :---: | :--- |
