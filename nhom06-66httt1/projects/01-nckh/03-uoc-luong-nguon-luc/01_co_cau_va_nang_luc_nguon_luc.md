@@ -18,7 +18,7 @@
 | STT | Họ và Tên | Username GitHub | Vai trò dự án | Số tuần | Giờ rảnh/tuần *(đã trừ học/thi)* | Focus Factor | **Available Hours (giờ)** | Trạng thái xác nhận |
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: | :-: | :--- |
 | 1 | **Đinh Thị Kiều** | `@dinhthikieu1405-max` | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | `Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 2 | **Nguyễn Phương Linh** | `@phuonglinn` | `BA` *(Phân tích & Tài liệu)* | 6 | `12.0` | `0.75` | **`54.00`** | `@phuonglinn tự xác nhận giờ rảnh đã trừ lịch học/thi` |
+| 2 | **Nguyễn Phương Linh** | `@phuonglinn` | `BA` *(Phân tích & Tài liệu)* | 6 | `10.0` | `0.75` | **`45.00`** | `@phuonglinn đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 3 | **Nguyễn Thị Hồng Hà** | `@hanguyen58` | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** | `@Raph7626` | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 5 | **Nguyễn Nho Nguyên** | `@nho-nguyen11` | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11  Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
@@ -78,10 +78,10 @@
 | **1. Quản lý dự án, Git/GitHub Projects & Rủi ro** | `4` | `3` | `3` | `3` | `4` | `4` |
 | **2. Phân tích nghiệp vụ (BA), Phạm vi & Viết NCKH** | `3` | `4` | `4` | `3` | `3` | `3` |
 | **3. Thiết kế kiến trúc, PostgreSQL & Đặc tả REST API** | `2` | `2` | `2` | `4` | `3` | `3` |
-| **4. Backend Python/FastAPI & Trích xuất CV (`PyMuPDF/docx`)** | `2` | `1` | `2` | `4` | `3` | `3` |
+| **4. Backend Python/FastAPI & Trích xuất CV (`PyMuPDF/docx`)** | `2` | `2` | `2` | `4` | `3` | `3` |
 | **5. Tích hợp LLM API (`Gemini/OpenAI`), Prompt & Căn cứ AI** | `2` | `2` | `2` | `4` | `3` | `3` |
-| **6. Frontend Web responsive (`React`) & UI/UX** | `2` | `3` | `3` | `3` | `3` | `4` |
+| **6. Frontend Web responsive (`React`) & UI/UX** | `2` | `2` | `3` | `3` | `3` | `4` |
 | **7. Kiểm thử (`QA`), An toàn dữ liệu & Xóa CV (`M06`)** | `3` | `3` | `4` | `3` | `3` | `4` |
-| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` tự xác nhận cột 2 | `@hanguyen58` đã xác nhận cột 3 | `@Raph7626` đã xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
+| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` đã xác nhận cột 2 | `@hanguyen58` đã xác nhận cột 3 | `@Raph7626` đã xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
 
 > **Lưu ý:** Điểm số trên là khung đề xuất ban đầu dựa trên vai trò dự án; từng thành viên kiểm tra lại cột tương ứng của mình và cập nhật điểm thực tế nếu có chênh lệch trước khi nhóm chốt ma trận chính thức.
