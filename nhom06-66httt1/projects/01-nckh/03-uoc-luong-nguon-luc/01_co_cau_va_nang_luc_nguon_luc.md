@@ -19,7 +19,7 @@
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: | :-: | :--- |
 | 1 | **Đinh Thị Kiều** | `@dinhthikieu1405-max` | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | `Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 2 | **Nguyễn Phương Linh** | `@phuonglinn` | `BA` *(Phân tích & Tài liệu)* | 6 | `12.0` | `0.75` | **`54.00`** | `@phuonglinn tự xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 3 | **Nguyễn Thị Hồng Hà** | `@hanguyen58` | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 tự xác nhận giờ rảnh đã trừ lịch học/thi` |
+| 3 | **Nguyễn Thị Hồng Hà** | `@hanguyen58` | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** | `@Raph7626` | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 5 | **Nguyễn Nho Nguyên** | `@nho-nguyen11` | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11  Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 6 | **Trương Quốc Thái** | `@truongquocthai-tlu` | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@truongquocthai-tlu tự xác nhận giờ rảnh đã trừ lịch học/thi` |
@@ -48,8 +48,8 @@
 | **Frontend & UI** | Node.js `>= 18.x`, React (`TypeScript/JavaScript`), thư viện UI responsive | Mã nguồn mở (`MIT`) | `1` repo frontend | Giao diện web 5 bước `M01–M06` (`1.3.8`) | `@nho-nguyen11` & `@truongquocthai-tlu` |
 | **Backend & Xử lý CV** | Python `>= 3.10`, FastAPI, Uvicorn, SQLAlchemy/Psycopg, `PyMuPDF`, `python-docx` | Mã nguồn mở (`MIT/AGPL-compat` kiểm tra bản `PyMuPDF`) | `1` dịch vụ REST API | Xây dựng 6 nhóm API `M01–M06`, trích xuất CV PDF/DOCX | `@nho-nguyen11` & `@Raph7626` |
 | **Dịch vụ AI bên thứ ba** | `Gemini API` (Free Tier / Pay-as-you-go) hoặc `OpenAI API` (dự phòng) | API Key lưu trong `.env` phía server | `~500K – 1M` tokens thử nghiệm *(có rate limit)* | Sinh tư vấn nghề nghiệp có căn cứ CV–JD (`M05`) | `[Nguyễn Nho Nguyên - @nho-nguyen11 rà soát]` |
-| **Bộ dữ liệu JD minh họa (`D03`)** | Tập JD mẫu tự biên soạn hoặc trích từ nguồn tuyển dụng công khai hợp lệ *(không crawl trái phép)* | Hợp pháp / Học thuật | `30 – 50` JD mẫu (`< 5 MB`, có đủ **nguồn** & **ngày cập nhật**) | Tìm kiếm, lọc JD (`M03`) và đối chiếu CV–JD (`M04`) | `[Nguyễn Thị Hồng Hà - @hanguyen58 rà soát]` |
-| **Bộ dữ liệu CV kiểm thử (`1.2.4`)** | CV giả lập / đã ẩn danh hoàn toàn (`PDF` có text, `DOCX`, ca lỗi/scan) | Nội bộ học thuật *(cấm dùng CV thật)* | `10 – 15` tệp mẫu (`< 20 MB`) | Kiểm thử trích xuất `M02`, đối chiếu `M04`, xóa dữ liệu `M06` | `[Nguyễn Thị Hồng Hà - @hanguyen58 rà soát]` |
+| **Bộ dữ liệu JD minh họa (`D03`)** | Tập JD mẫu tự biên soạn hoặc trích từ nguồn tuyển dụng công khai hợp lệ *(không crawl trái phép)* | Hợp pháp / Học thuật | `30 – 50` JD mẫu (`< 5 MB`, có đủ **nguồn** & **ngày cập nhật**) | Tìm kiếm, lọc JD (`M03`) và đối chiếu CV–JD (`M04`) | `Đã xác nhận (@hanguyen58)` — 30–50 JD có nguồn & ngày cập nhật|
+| **Bộ dữ liệu CV kiểm thử (`1.2.4`)** | CV giả lập / đã ẩn danh hoàn toàn (`PDF` có text, `DOCX`, ca lỗi/scan) | Nội bộ học thuật *(cấm dùng CV thật)* | `10 – 15` tệp mẫu (`< 20 MB`) | Kiểm thử trích xuất `M02`, đối chiếu `M04`, xóa dữ liệu `M06` | `Đã xác nhận (@hanguyen58)` — 10–15 CV ẩn danh, không dùng CV thật |
 
 ---
 
@@ -82,6 +82,6 @@
 | **5. Tích hợp LLM API (`Gemini/OpenAI`), Prompt & Căn cứ AI** | `2` | `2` | `2` | `4` | `3` | `3` |
 | **6. Frontend Web responsive (`React`) & UI/UX** | `2` | `3` | `3` | `3` | `3` | `4` |
 | **7. Kiểm thử (`QA`), An toàn dữ liệu & Xóa CV (`M06`)** | `3` | `3` | `4` | `3` | `3` | `4` |
-| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` tự xác nhận cột 2 | `@hanguyen58` tự xác nhận cột 3 | `@Raph7626` đã xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
+| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` tự xác nhận cột 2 | `@hanguyen58` đã xác nhận cột 3 | `@Raph7626` đã xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
 
 > **Lưu ý:** Điểm số trên là khung đề xuất ban đầu dựa trên vai trò dự án; từng thành viên kiểm tra lại cột tương ứng của mình và cập nhật điểm thực tế nếu có chênh lệch trước khi nhóm chốt ma trận chính thức.

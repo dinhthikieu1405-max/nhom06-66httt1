@@ -13,7 +13,7 @@
 | :---: | :---: | :--- | :--- | :--- |
 | **`C01`** | `[x]` | 100% gói công việc WBS Cấp 3 (In-Scope: `1.1.1`–`1.5.4`) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào). | **Hoàng Ngọc Tú** (`@Raph7626`) | [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) Mục 2: đủ 26/26 gói `1.1.1`–`1.5.4` khớp `03` & TH2. |
 | **`C02`** | `[x]` | Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (`Bug Fixing`), viết báo cáo NCKH và chuẩn bị slide bảo vệ. | **Nguyễn Phương Linh** (`@phuonglinn`) | [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) Mục 2: 5 dòng `HT-01`–`HT-05` (`42.50 giờ`). |
-| **`C03`** | `[x]` | Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope (`W01–W04`)** vào bảng ước lượng. | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | Không có gói `W01–W04` trong `02_bang_uoc_luong_pert_wbs.md`; ghi rõ loại trừ ở phần đầu tệp `02`. |
+| **`C03`** | `[x]` | Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope (`W01–W04`)** vào bảng ước lượng. | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | Không có gói `W01–W04` trong [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md); loại trừ ở phần đầu tệp `02`. |
 | **`C04`** | `[x]` | Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (`Human`) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng. | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) Mục 1.1–1.4 & [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) Mục 4 (giờ công, VNĐ). |
 
 ### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
