@@ -21,7 +21,7 @@
 | 2 | **Nguyễn Phương Linh** | `@phuonglinn` | `BA` *(Phân tích & Tài liệu)* | 6 | `12.0` | `0.75` | **`54.00`** | `@phuonglinn tự xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 3 | **Nguyễn Thị Hồng Hà** | `@hanguyen58` | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 tự xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** | `@Raph7626` | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 5 | **Nguyễn Nho Nguyên** | `@nho-nguyen11` | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11  giờ rảnh đã trừ lịch học/thi thành đã xác nhận` |
+| 5 | **Nguyễn Nho Nguyên** | `@nho-nguyen11` | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11  Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 6 | **Trương Quốc Thái** | `@truongquocthai-tlu` | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@truongquocthai-tlu tự xác nhận giờ rảnh đã trừ lịch học/thi` |
 | | **Tổng quỹ nhân lực Nhóm 6** | **6 thành viên** | | | **`70.0 giờ/tuần`** | | **`315.00`** | *(100% thành viên tự xác nhận trước khi chốt baseline Task 03)* |
 
