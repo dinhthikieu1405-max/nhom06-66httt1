@@ -46,6 +46,7 @@
 - **Phần cứng & GPU:** Vì đề tài **không tự huấn luyện LLM (`W04`)** mà chỉ trích xuất text bằng `PyMuPDF`/`python-docx` và đối chiếu/gọi API, 6 máy tính cá nhân hiện có (`RAM >= 8 GB`) hoàn toàn đáp ứng nhu cầu phát triển mà **không cần GPU rời hay thuê máy chủ đắt tiền** (Colab Free chỉ dùng dự phòng nếu thử embedding).
 - **CSDL & Hosting:** PostgreSQL 15 chạy local hoặc sử dụng bản Free Tier (Supabase/Neon/Render); Frontend React chạy local hoặc Vercel Free Tier. Đảm bảo không phát sinh chi phí cố định bắt buộc.
 - **API AI & Rate Limit:** Sử dụng **Gemini API Free Tier** là phương án ưu tiên số 1 (`0 VNĐ`), kèm giới hạn lượt gọi (rate limit) phía Backend FastAPI và thông báo lỗi an toàn khi vượt hạn mức hoặc gián đoạn mạng (`M05` / `R04`).
+> `@Raph7626` đã xác nhận khả thi hạ tầng: không dùng GPU rời (LLM gọi qua API key); PostgreSQL 15 chạy local khi phát triển / cloud khi demo]; Backend Render Free hoặc Docker local, Frontend Vercel Free; phối hợp `@nho-nguyen11`.
 
 ### 3.3. Khả thi Ngân sách (`Đinh Thị Kiều - @dinhthikieu1405-max` phụ trách đánh giá)
 - Tổng dự toán quy đổi (`16.330.000 VNĐ`, gồm `15%` dự phòng) là số liệu thực hành quản lý dự án CNTT; **chi phí tiền mặt thực tế** của nhóm chỉ dao động từ **`0` đến tối đa `460.000 VNĐ`** (`~76.000 VNĐ/sinh viên` cho cả học kỳ nếu có mua credit API dự phòng hoặc in ấn) — **hoàn toàn khả thi**.
@@ -55,7 +56,8 @@
 ## 4. Kế Hoạch Cân Bằng Tải Và So Sánh Trước – Sau Điều Chỉnh
 
 ### 4.1. Các biện pháp điều chỉnh áp dụng (`Resource Smoothing` & `Resource Leveling`)
-1. **Điều chuyển `1.2.4` (`6.00h`, Chuẩn bị CV mẫu kiểm thử):** Chuyển từ **Tú (`@Raph7626`)** sang **Hà (`@hanguyen58`)** thực hiện chính *(phù hợp chuyên môn QA/Dữ liệu và đúng RACI `04`)*.
+1. **Điều chuyển `1.2.4` (`6.00h`, Chuẩn bị CV mẫu kiểm thử):** Chuyển từ **Tú (`@Raph7626`)** sang **Hà (`@hanguyen58`)** thực hiện chính *(phù hợp chuyên môn QA/Dữ liệu và đúng RACI `04`)*. 
+> `@Raph7626` đã xác nhận bàn giao task 1.2.4 + hỗ trợ 1.4.3
 2. **Điều chuyển `1.3.2` (`6.50h`, Hồ sơ & tải CV `M01`):** Chuyển từ **Tú (`@Raph7626`)** sang **Thái (`@truongquocthai-tlu`)** *(Thái phụ trách `M01` API đơn giản, giảm SPOF và giảm tải cho Tú)*.
 3. **San sẻ rà soát đặc tả `1.2.1` (`2.00h` trong `8.00h`):** **Kiều (`@dinhthikieu1405-max`)** hỗ trợ kiểm tra chéo đặc tả 6 nhóm API và tiến độ tích hợp cùng **Tú** (`Tú` giữ `6.00h`, `Kiều` nhận `2.00h`).
 4. **Phân tách công việc gói `1.4.3` (`9.50h`, `C01–C04` – chỉ mở qua CR):** Nếu kích hoạt, **Hà (`@hanguyen58`)** nhận `4.50h` cho phần thống kê xu hướng tuyển dụng trên bộ JD (`C04`), **Kiều (`@dinhthikieu1405-max`)** nhận `3.00h` đánh giá tác động CR/điều phối `C01–C04`, **Nguyên (`@nho-nguyen11`)** giữ `2.00h` phần khung kỹ thuật *(cùng `Resource Leveling`: giãn toàn bộ `1.4.x` sang cuối Tuần 5–6 sau khi `M01–M06` đạt 100%)*.
