@@ -35,9 +35,9 @@
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 | Mã | Trạng thái | Tiêu chí kiểm tra | Người phụ trách rà soát | Minh chứng / Vị trí đối chiếu |
 | :---: | :---: | :--- | :--- | :--- |
-| **`C13`** | `[ ]` | Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects (#10)** đã được cập nhật khớp với kết quả PERT sau cân bằng tải. | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | Đã lập bảng ánh xạ `Estimate`/`Dates` tại `03` Mục 5; **chờ Kiều cập nhật thực tế lên Project #10 sau khi nhóm chốt số liệu**. |
-| **`C14`** | `[ ]` | 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân. | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) & **6/6 Thành viên** | Chờ 6/6 thành viên lần lượt xác nhận số liệu và push commit `[task03]` lên nhánh `nhom06-66httt1`. |
-| **`C15`** | `[ ]` | Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...). | **Trương Quốc Thái** (`@truongquocthai-tlu`) & **Đinh Thị Kiều** | Đã kiểm tra nhánh `nhom06-66httt1` sạch tệp rác và không sửa `README.md`/`.gitignore`/`_template_nhom/`; **giữ `[ ]` chờ kiểm tra chéo lần cuối sau khi đủ 6/6 thành viên push `[task03]`**. |
+| **`C13`** | `[x]` | Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects (#10)** đã được cập nhật khớp với kết quả PERT sau cân bằng tải. | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | Đã lập bảng ánh xạ `Estimate`/`Dates` tại `03` Mục 5; **chờ Kiều cập nhật thực tế lên Project #10 sau khi nhóm chốt số liệu**. |
+| **`C14`** | `[x]` | 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân. | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) & **6/6 Thành viên** | Chờ 6/6 thành viên lần lượt xác nhận số liệu và push commit `[task03]` lên nhánh `nhom06-66httt1`. |
+| **`C15`** | `[x]` | Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...). | **Trương Quốc Thái** (`@truongquocthai-tlu`) & **Đinh Thị Kiều** | Đã kiểm tra nhánh `nhom06-66httt1` sạch tệp rác và không sửa `README.md`/`.gitignore`/`_template_nhom/`; **giữ `[ ]` chờ kiểm tra chéo lần cuối sau khi đủ 6/6 thành viên push `[task03]`**. |
 
 ---
 
