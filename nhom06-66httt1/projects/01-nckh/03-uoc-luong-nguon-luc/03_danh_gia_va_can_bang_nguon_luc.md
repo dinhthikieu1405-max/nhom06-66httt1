@@ -71,7 +71,7 @@
 | STT | Thành viên (`Username`) | `Available Hours` | **Trước ĐC (`E` / `Util%`)** | Trạng thái Trước | **Sau ĐC (`E` / `Util%`)** | Chênh lệch `E` | Trạng thái Sau |
 | :-: | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
 | 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `45.00` | `20.50h` / **`45.56%`** | Dư tải | `30.50h` / **`67.78%`** | `+10.00h` | **Tối ưu (`Optimal`)** |
-| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `45.00` | `40.50h` / **`90.00%`** | Tối ưu | `35.50h` / **`78.89%`** | `-5.00h` | **Cận biên (`Optimal`)** |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `45.00` | `40.50h` / **`90.00%`** | Cận biên | `35.50h` / **`78.89%`** | `-5.00h` | **Tối ưu (`Optimal`)** |
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `54.00` | `28.50h` / **`52.78%`** | Dư tải | `39.00h` / **`72.22%`** | `+10.50h` | **Tối ưu (`Optimal`)** |
 | 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `54.00` | `57.00h` / **`105.56%`** | **QUÁ TẢI** | `42.50h` / **`78.70%`** | `-14.50h` | **Tối ưu (`Optimal`)** |
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `54.00` | `48.50h` / **`89.81%`** | Cận biên | `41.00h` / **`75.93%`** | `-7.50h` | **Tối ưu (`Optimal`)** |
