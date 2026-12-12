@@ -22,7 +22,7 @@
 | 3 | **Nguyễn Thị Hồng Hà** | `@hanguyen58` | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** | `@Raph7626` | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 5 | **Nguyễn Nho Nguyên** | `@nho-nguyen11` | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11  Đã xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 6 | **Trương Quốc Thái** | `@truongquocthai-tlu` | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@truongquocthai-tlu tự xác nhận giờ rảnh đã trừ lịch học/thi` |
+| 6 | **Trương Quốc Thái** | `@truongquocthai-tlu` | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `[Đề xuất – chờ @truongquocthai-tlu xác nhận giờ rảnh thực tế]` |
 | | **Tổng quỹ nhân lực Nhóm 6** | **6 thành viên** | | | **`68.0 giờ/tuần`** | | **`306.00`** | *(100% thành viên tự xác nhận trước khi chốt baseline Task 03)* |
 
 ---
@@ -82,6 +82,6 @@
 | **5. Tích hợp LLM API (`Gemini/OpenAI`), Prompt & Căn cứ AI** | `2` | `2` | `2` | `4` | `3` | `3` |
 | **6. Frontend Web responsive (`React`) & UI/UX** | `2` | `2` | `3` | `3` | `3` | `4` |
 | **7. Kiểm thử (`QA`), An toàn dữ liệu & Xóa CV (`M06`)** | `3` | `3` | `4` | `3` | `3` | `4` |
-| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` đã xác nhận cột 2 | `@hanguyen58` đã xác nhận cột 3 | `@Raph7626` đã xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `@truongquocthai-tlu` tự xác nhận cột 6 |
+| **Xác nhận cá nhân** | `@dinhthikieu1405-max` đã xác nhận cột 1 | `@phuonglinn` đã xác nhận cột 2 | `@hanguyen58` đã xác nhận cột 3 | `@Raph7626` đã xác nhận cột 4 | `@nho-nguyen11` tự xác nhận cột 5 | `[Đề xuất – chờ @truongquocthai-tlu xác nhận cột 6]` |
 
 > **Lưu ý:** Điểm số trên là khung đề xuất ban đầu dựa trên vai trò dự án; từng thành viên kiểm tra lại cột tương ứng của mình và cập nhật điểm thực tế nếu có chênh lệch trước khi nhóm chốt ma trận chính thức.
