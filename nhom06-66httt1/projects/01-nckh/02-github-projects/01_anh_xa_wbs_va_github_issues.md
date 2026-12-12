@@ -41,7 +41,7 @@
 | Mã WBS | Tên Issue / Đầu việc *(theo Checklist 01)* | Giai đoạn (`Phase`) | MoSCoW | `R` theo RACI | Tạo / Hoàn thiện TH2 | Đầu ra / Tiêu chí nghiệm thu | Ghi chú ánh xạ / Trạng thái mẫu |
 | :---: | :--- | :--- | :---: | :--- | :---: | :--- | :--- |
 | **`1.1.1`** | `[WBS 1.1.1] Thiết lập kho GitHub, danh sách nhóm và quy chuẩn Git` | `1.1 Khởi tạo và phạm vi` | *Quản lý chung* *(tùy chọn để trống / Must)* | Kiều | **Kiều** | Kho nhóm, danh sách thành viên, quy ước commit. | `Done` *(nếu kho, nhánh, thành viên và quy chuẩn đã kiểm tra)* |
-| **`1.1.2`** | `[WBS 1.1.2] Xác định bối cảnh, mục tiêu SMART và stakeholders` | `1.1 Khởi tạo và phạm vi` | *Quản lý chung* | Linh | **Linh** | Tài liệu `01`; mục tiêu đo được, đối tượng rõ. | `In review` *(nếu chưa chốt)* / `Done` *(nếu đã nghiệm thu)* |
+| **`1.1.2`** | `[WBS 1.1.2] Xác định bối cảnh, mục tiêu SMART và stakeholders` | `1.1 Khởi tạo và phạm vi` | *Quản lý chung* | Linh | **Linh** | Tài liệu `01`; mục tiêu đo được, đối tượng rõ. | `Done` |
 | **`1.1.3`** | `[WBS 1.1.3] Xây dựng tuyên bố phạm vi, MoSCoW và tiêu chí nghiệm thu` | `1.1 Khởi tạo và phạm vi` | *Quản lý chung* | Hà | **Hà** | Tài liệu `02`; deliverables, in/out scope, tiêu chí. | `In review` *(nếu chưa chốt)* / `Done` *(nếu đã nghiệm thu)* |
 | **`1.1.4`** | `[WBS 1.1.4] Xây dựng WBS 3 cấp và từ điển WBS` | `1.1 Khởi tạo và phạm vi` | *Quản lý chung* | Tú | **Tú** | Tài liệu `03`; đủ 26 gói, đầu ra rõ. | `In review` *(chưa chốt)* |
 | **`1.1.5`** | `[WBS 1.1.5] Xây dựng RACI và cơ chế kiểm soát phạm vi` | `1.1 Khởi tạo và phạm vi` | *Quản lý chung* | Nguyên | **Nguyên** | Tài liệu `04`; mỗi gói có một `A` và ít nhất một `R`. | `In review` *(nếu chưa chốt)* / `Done` *(nếu đã nghiệm thu)* |
@@ -51,6 +51,7 @@
 | **`1.2.2`** | `[WBS 1.2.2] Thiết kế luồng 5 bước và wireframe responsive` | `1.2 Thiết kế dữ liệu và giao diện` | `Must Have` | Linh, Hà | **Linh** | Sơ đồ luồng, wireframe có trạng thái tải/lỗi. | `Ready` / `Backlog` |
 | **`1.2.3`** | `[WBS 1.2.3] Chuẩn hóa bộ JD minh họa` | `1.2 Thiết kế dữ liệu và giao diện` | `Must Have` *(M03)* | Linh, Hà | **Linh** | JD có nguồn và ngày cập nhật. | `Ready` / `Backlog` |
 | **`1.2.4`** | `[WBS 1.2.4] Chuẩn bị CV mẫu kiểm thử` | `1.2 Thiết kế dữ liệu và giao diện` | `Must Have` *(M01–02, M06)* | Nguyên, Thái | **Thái** | CV ẩn danh PDF/DOCX và mẫu lỗi/scan. | `Ready` / `Backlog` |
+<<<<<<< HEAD
 | **`1.3.1`** | `[WBS 1.3.1] Khởi tạo Backend, PostgreSQL và hạ tầng` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Khung FastAPI, cấu hình local/hosting, biến môi trường bảo mật. **Chỉ triển khai nếu có `D04`.** | `Backlog` |
 | **`1.3.2`** | `[WBS 1.3.2] [M01] Hồ sơ và tải CV` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Tạo hồ sơ, tải CV hợp lệ; `POST /api/profiles`, `/api/cvs`. **Chỉ triển khai nếu có `D04`.** | `Backlog`  |
 | **`1.3.3`** | `[WBS 1.3.3] [M02] Trích xuất nội dung CV` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Trích xuất PDF/DOCX, cho phép rà soát; `POST /api/cvs/{id}/extract`. **Chỉ triển khai nếu có `D04`.** | `Backlog` |
@@ -59,6 +60,16 @@
 | **`1.3.6`** | `[WBS 1.3.6] [M05] AI tư vấn có căn cứ` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Tư vấn dựa trên CV–JD, rate limit, xử lý lỗi; `POST /api/advice`. **Chỉ triển khai nếu có `D04`.** | `Backlog` |
 | **`1.3.7`** | `[WBS 1.3.7] [M06] Bảo vệ, kiểm soát truy cập và xóa CV` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Chặn truy cập trái phép, xóa CV; `DELETE /api/cvs/{id}`. **Chỉ triển khai nếu có `D04`.** | `Backlog` |
 | **`1.3.8`** | `[WBS 1.3.8] Tích hợp Frontend web responsive M01–M06` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | React tích hợp đủ luồng nghiệp vụ, xử lý tải/lỗi. **Chỉ triển khai nếu có `D04`.** | `Backlog`  |
+=======
+| **`1.3.1`** | `[WBS 1.3.1] Khởi tạo Backend, PostgreSQL và hạ tầng` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Khung FastAPI, cấu hình local/hosting, biến môi trường bảo mật. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(tạo mới nếu chưa có)* |
+| **`1.3.2`** | `[WBS 1.3.2] [M01] Hồ sơ và tải CV` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Tạo hồ sơ, tải CV hợp lệ; `POST /api/profiles`, `/api/cvs`. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(hoàn thiện Issue `M01` cũ)* |
+| **`1.3.3`** | `[WBS 1.3.3] [M02] Trích xuất nội dung CV` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Trích xuất PDF/DOCX, cho phép rà soát; `POST /api/cvs/{id}/extract`. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(hoàn thiện Issue `M02` cũ)* |
+| **`1.3.4`** | `[WBS 1.3.4] [M03] Danh sách, tìm/lọc và chi tiết JD` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Tìm/lọc JD, hiển thị nguồn và ngày; `GET /api/jobs`. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(hoàn thiện Issue `M03` cũ)* |
+| **`1.3.5`** | `[WBS 1.3.5] [M04] Đối chiếu CV–JD và gợi ý việc làm` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Phân biệt phù hợp và thiếu minh chứng; `POST /api/matches`. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(hoàn thiện Issue `M04` cũ)* |
+| **`1.3.6`** | `[WBS 1.3.6] [M05] AI tư vấn có căn cứ` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Tư vấn dựa trên CV–JD, rate limit, xử lý lỗi; `POST /api/advice`. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(hoàn thiện Issue `M05` cũ)* |
+| **`1.3.7`** | `[WBS 1.3.7] [M06] Bảo vệ, kiểm soát truy cập và xóa CV` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | Chặn truy cập trái phép, xóa CV; `DELETE /api/cvss/{id}`. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(hoàn thiện Issue `M06` cũ)* |
+| **`1.3.8`** | `[WBS 1.3.8] Tích hợp Frontend web responsive M01–M06` | `1.3 Triển khai MVP` | `Must Have` | Tú, Nguyên | **Tú** | React tích hợp đủ luồng nghiệp vụ, xử lý tải/lỗi. **Chỉ triển khai nếu có `D04`.** | `Backlog` *(tạo mới nếu chưa có)* |
+>>>>>>> 2fcef49c57386da75d85217a4a55b726fc39ade9
 | **`1.4.1`** | `[WBS 1.4.1] [S01–S02] Skill Gaps và lộ trình học tập` | `1.4 Chức năng tùy chọn` | `Should Have` | Tú, Nguyên | **Nguyên** | Chức năng theo CR được duyệt. **Chỉ thực hiện sau MVP và CR được phê duyệt.** | `Backlog` *(chờ CR)* |
 | **`1.4.2`** | `[WBS 1.4.2] [S03–S04] Gợi ý sửa CV và dashboard ứng tuyển` | `1.4 Chức năng tùy chọn` | `Should Have` | Tú, Nguyên | **Nguyên** | Chức năng theo CR; không tự ứng tuyển. **Chỉ thực hiện sau MVP và CR được phê duyệt.** | `Backlog` *(chờ CR)* |
 | **`1.4.3`** | `[WBS 1.4.3] [C01–C04] Tính năng nâng cao ưu tiên thấp` | `1.4 Chức năng tùy chọn` | `Could Have` | Tú, Nguyên | **Nguyên** | Chức năng theo CR và nguồn lực. **Chỉ thực hiện sau MVP và CR được phê duyệt.** | `Backlog` *(chờ CR)* |
