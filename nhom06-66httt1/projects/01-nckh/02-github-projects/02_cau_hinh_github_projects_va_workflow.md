@@ -49,18 +49,21 @@
 ## 3. Mẫu Description Chuẩn Dùng Cho Mọi Issue
 
 ```markdown
-## Mục tiêu
-[Mô tả mục đích gói WBS]
+### 1. Mục tiêu và công việc
+[Mô tả mục tiêu, phạm vi và các công việc cần thực hiện của gói WBS tương ứng theo Từ điển WBS.]
 
-## Đầu việc
-- [ ] Thực hiện nội dung theo từ điển WBS.
-- [ ] Rà soát đầu ra theo tiêu chí nghiệm thu.
+### 2. Đầu ra (Deliverables)
+- [Liệt kê đầy đủ các sản phẩm, tài liệu hoặc kết quả cần bàn giao của gói WBS tương ứng.]
 
-## Đầu ra / tiêu chí nghiệm thu
-[Chép nội dung đầu ra gói tương ứng ở mục 1]
+### 3. Người phụ trách
+- **Responsible (R):** [Tên thành viên phụ trách theo ma trận RACI].
+- **Accountable (A):** Đinh Thị Kiều.
 
-## Trách nhiệm
-Responsible: [R theo RACI]; Accountable: Kiều.
-
-## Điều kiện / minh chứng
-[Điều kiện D04 hoặc CR nếu áp dụng; link tài liệu/commit khi có]
+### 4. Tiêu chí nghiệm thu (Acceptance Criteria)
+- [ ] Hoàn thành đầy đủ các công việc theo nội dung gói WBS.
+- [ ] Đảm bảo các đầu ra đáp ứng yêu cầu đã xác định.
+- [ ] Kiểm tra tính đầy đủ, chính xác và thống nhất của sản phẩm bàn giao.
+- [ ] Lưu trữ tài liệu và sản phẩm đúng vị trí trong Repository.
+- [ ] Cập nhật tiến độ và trạng thái Issue trên GitHub Projects.
+- [ ] Đính kèm link tài liệu, sản phẩm, commit hoặc minh chứng hoàn thành.
+- [ ] Tuân thủ điều kiện D04 hoặc quy trình CR nếu gói công việc có áp dụng.
