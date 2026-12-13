@@ -15,7 +15,7 @@
 | STT | Thành viên | Username GitHub | Danh sách mã WBS phụ trách tạo / hoàn thiện Issue TH2 | Số lượng | Ghi chú thao tác |
 | :-: | :--- | :--- | :--- | :-: | :--- |
 | 1 | **Đinh Thị Kiều** | `dinhthikieu1405-max` | `1.1.1`, `1.1.7` | **2** | Tạo mới `1.1.1`, `1.1.7`; cấu hình Project #10, quyền truy cập và rà soát tổng thể. |
-| 2 | **Nguyễn Phương Linh** | `[Username thật từ Collaborators]` | `1.1.2`, `1.2.2`, `1.2.3` | **3** | Tạo mới 3 Issue thuộc giai đoạn `1.1` và `1.2`. |
+| 2 | **Nguyễn Phương Linh** | `phuonglinn` | `1.1.2`, `1.2.2`, `1.2.3` | **3** | Tạo mới 3 Issue thuộc giai đoạn `1.1` và `1.2`. |
 | 3 | **Nguyễn Thị Hồng Hà** | `hanguyen58` | `1.1.3`, `1.5.3` | **2** | Tạo mới 2 Issue thuộc giai đoạn `1.1` và `1.5`. |
 | 4 | **Hoàng Ngọc Tú** | `Ralph6726` | `1.1.4`, `1.3.1`, `1.3.2`, `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6`, `1.3.7`, `1.3.8` | **9** | Tạo mới `1.1.4`; hoàn thiện 6 Issue cũ `M01–M06` (`1.3.2`–`1.3.7`); chỉ tạo `1.3.1` và `1.3.8` nếu chưa có. |
 | 5 | **Nguyễn Nho Nguyên** | `[Username thật từ Collaborators]` | `1.1.5`, `1.2.1`, `1.4.1`, `1.4.2`, `1.4.3` | **5** | Tạo mới 5 Issue thuộc `1.1`, `1.2` và nhóm chờ CR `1.4`. |
