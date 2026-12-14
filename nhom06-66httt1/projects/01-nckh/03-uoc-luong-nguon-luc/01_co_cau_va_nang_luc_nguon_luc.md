@@ -16,7 +16,7 @@
 | STT | Thành viên (`Username`) | Vai trò | Số tuần | Giờ rảnh/tuần *(đã trừ học/thi)* | Focus Factor | **Available Hours (giờ)** | Trạng thái xác nhận |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :--- |
 | 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | ` xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` *(Phân tích & Tài liệu)* | 6 | `10.0` | `0.75` | **`45.00`** | `@phuonglinn` xác nhận giờ rảnh đã trừ lịch học/thi` |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` *(Phân tích & Tài liệu)* | 6 | `10.0` | `0.75` | **`45.00`** | `@phuonglinn` đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 `xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
@@ -32,7 +32,7 @@
 | Thành viên (`Username`) | Python / FastAPI & Trích xuất CV | LLM API (`Gemini/OpenAI`) & AI Grounding | Hệ thống, PostgreSQL & REST API | Frontend Web (`React`) & UI/UX | BA, Tài liệu NCKH & Quản trị dự án | Quản lý Git / Projects & Rủi ro | QA / Kiểm thử & Bảo mật (`M06`) | Trạng thái xác nhận |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `2` | `2` | `2` | `2` | `3` | `4` | `3` | `@dinhthikieu1405-max` tự xác nhận |
-| **Nguyễn Phương Linh** (`@phuonglinn`) | `2` | `2` | `2` | `2` | `4` | `3` | `3` | `@phuonglinn` tự xác nhận |
+| **Nguyễn Phương Linh** (`@phuonglinn`) | `2` | `2` | `2` | `2` | `4` | `3` | `3` | `@phuonglinn` đã xác nhận |
 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `2` | `2` | `2` | `3` | `4` | `3` | `4` | `@hanguyen58` tự xác nhận |
 | **Hoàng Ngọc Tú** (`@Raph7626`) | `4` | `4` | `4` | `3` | `3` | `3` | `3` | `@Raph7626` tự xác nhận |
 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `3` | `3` | `3` | `3` | `3` | `4` | `3` | `@nho-nguyen11` tự xác nhận |
