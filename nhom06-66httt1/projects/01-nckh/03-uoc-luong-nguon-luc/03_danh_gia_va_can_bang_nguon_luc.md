@@ -19,9 +19,9 @@
 | | **TOÀN NHÓM** | **6 người** | **`306.00`** | **26 gói WBS (`187.50h`) + 5 Công việc ẩn (`42.50h`)** | **`230.00`** | **`75.16%`** | **Chênh lệch Max – Min: `60.00%`** *(Bắt buộc cân bằng)* |
 
 **Nhận xét trước điều chỉnh:**
-1. **Điểm quá tải nghiêm trọng:** **Hoàng Ngọc Tú (`@Raph7626`)** đạt **`105.56%`** do ôm trọn kiến trúc Backend/DB, chuẩn bị dữ liệu CV mẫu và cả 2 gói bất định cao (`1.3.5`, `1.3.6`, mỗi gói `sigma = 2.00`).
-2. **Điểm cận biên:** **Nguyễn Nho Nguyên (`@nho-nguyen11`)** ở mức **`89.81%`** nếu tính cả 3 gói tùy chọn `1.4.1–1.4.3` (`26.50h`).
-3. **Mất cân đối tải (`60.00% > 20%`):** **Kiều (`45.56%`)** và **Hà (`52.78%`)** đang dư tải rõ rệt, có thể tiếp nhận bớt các việc phù hợp chuyên môn PM, QA và dữ liệu để san tải cho Tú và Nguyên.
+1. **Điểm quá tải nghiêm trọng (`> 100%`):** **Hoàng Ngọc Tú (`@Raph7626`)** đạt **`105.56%`** do ôm trọn kiến trúc Backend/DB, chuẩn bị dữ liệu CV mẫu và cả 2 gói bất định cao (`1.3.5`, `1.3.6`, mỗi gói `sigma = 2.00`).
+2. **Hai điểm cận biên (`> 85% – 100%`):** **Nguyễn Phương Linh (`@phuonglinn`)** ở mức **`90.00%`** (`40.50h / 45.00h`) do giữ cả nhóm tài liệu `1.1.2–1.1.6`, `1.5.3–1.5.4` và `HT-05`; **Nguyễn Nho Nguyên (`@nho-nguyen11`)** ở mức **`89.81%`** (`48.50h / 54.00h`) nếu tính cả 3 gói tùy chọn `1.4.1–1.4.3` (`26.50h`).
+3. **Mất cân đối tải (`60.00% > 20%`):** **Kiều (`45.56%`)** và **Hà (`52.78%`)** đang dư tải rõ rệt, cần điều chuyển việc phù hợp chuyên môn PM, QA và dữ liệu để đưa tất cả thành viên về vùng tối ưu `60%–85%`.
 
 ---
 
@@ -51,32 +51,43 @@
 ### 3.3. Khả thi Ngân sách (`Đinh Thị Kiều - @dinhthikieu1405-max` phụ trách đánh giá)
 - Tổng dự toán quy đổi (`16.330.000 VNĐ`, gồm `15%` dự phòng) là số liệu thực hành quản lý dự án CNTT; **chi phí tiền mặt thực tế** của nhóm chỉ dao động từ **`0` đến tối đa `460.000 VNĐ`** (`~76.000 VNĐ/sinh viên` cho cả học kỳ nếu có mua credit API dự phòng hoặc in ấn) — **hoàn toàn khả thi**.
 
+### 3.4. Tổng hợp trả lời 5 câu hỏi đánh giá khả thi bắt buộc *(theo Mục 10.4 TH3)*
+| STT | Câu hỏi đánh giá khả thi | Kết luận & Giải trình | Minh chứng / Dẫn chiếu cụ thể |
+| :-: | :--- | :--- | :--- |
+| **1** | **Dataset có nguồn tải hợp pháp, giấy phép phù hợp không?** | **Có.** Bộ JD minh họa tự biên soạn hoặc trích từ nguồn công khai hợp lệ (ghi rõ **nguồn** & **ngày**); bộ CV kiểm thử dùng mẫu giả lập/ẩn danh, **tuyệt đối không dùng CV thật** và cấm crawl trái phép. | `01` Mục 3 (`Dữ liệu`); `02` Mục 2 (`1.2.3`, `1.2.4`) & Mục 4.1 (`Data`); file `02_tuyen_bo_pham_vi.md` (`D03`, `R01`, `R03`). |
+| **2** | **Số bản ghi đã gán nhãn có phù hợp thời gian không?** | **Phù hợp.** `30–50` JD mẫu + `10–15` CV kiểm thử nằm trọn trong `8.00h` (`1.2.3`) + `6.00h` (`1.2.4`) + `6.00h` làm sạch (`HT-02`), tổng `20.00h` (khoảng `25–30 phút/mẫu`). | `02` Mục 2 (`1.2.3`, `1.2.4`, `HT-02`); `03` Mục 3.1 (xác nhận của `@hanguyen58`). |
+| **3** | **GPU/VRAM/RAM có đủ cho huấn luyện thử nghiệm không?** | **Đủ (không cần GPU rời).** Đề tài loại trừ tự huấn luyện LLM (`W04`), chỉ trích xuất văn bản nhẹ và gọi LLM qua API nên `6/6` máy cá nhân (`RAM >= 8–16 GB`) đáp ứng tốt; có sẵn Google Colab/Kaggle Free dự phòng `10–20h`. | `01` Mục 3 (`Máy tính/GPU`, `Cloud/GPU` xác nhận bởi `@Raph7626`); `02` Mục 4.1 (`Compute`); `03` Mục 3.2. |
+| **4** | **API/Hosting có nằm trong ngân sách không?** | **Có.** Phương án chuẩn dùng `Gemini API Free Tier`, `Vercel Free`, `Render Free` / `Local Docker` tốn **`0 VNĐ`**. Ngân sách tối đa dự phòng (`460.000 VNĐ`, gồm `10 USD` API + in ấn) nằm hoàn toàn trong khả năng sinh viên. | `01` Mục 4; `02` Mục 4.1 (`API`, `Tooling`); `03` Mục 3.3. |
+| **5** | **Nếu hết hạn mức miễn phí, phương án thay thế nào đang sẵn sàng?** | **Đã có đủ cho từng nhóm:** (1) API LLM: chuyển sang `OpenAI API` trong hạn mức `10 USD` hoặc fallback **rule-based đối chiếu từ khóa CV–JD có căn cứ**; (2) Hosting: chạy Demo Local bằng Docker/Localhost (`0 VNĐ`); (3) Colab hết giờ: chuyển sang Kaggle Free/CPU cục bộ. | `01` Mục 3 (`Giới hạn & Ràng buộc`); `02` Mục 4.1 (`Phương án thay thế`); Issue `[WBS 1.3.6]` (`M05`). |
+
 ---
 
 ## 4. Kế Hoạch Cân Bằng Tải Và So Sánh Trước – Sau Điều Chỉnh
 
 ### 4.1. Các biện pháp điều chỉnh áp dụng (`Resource Smoothing` & `Resource Leveling`)
-1. **Điều chuyển `1.2.4` (`6.00h`, Chuẩn bị CV mẫu kiểm thử):** Chuyển từ **Tú (`@Raph7626`)** sang **Hà (`@hanguyen58`)** thực hiện chính *(phù hợp chuyên môn QA/Dữ liệu và đúng RACI `04`)*. 
+> **Cam kết kiểm soát phạm vi (Mục 10.2 TH3):** Toàn bộ điều chỉnh dưới đây chỉ dùng **Resource Smoothing** và **Resource Leveling** (điều chuyển nhân sự/giãn mốc gói tùy chọn `1.4.x`); **không** cắt giảm Acceptance Criteria tại `02_tuyen_bo_pham_vi.md` và **không** đưa `Out-of-Scope (W01–W04)` vào kế hoạch.
+
+1. **Điều chuyển `1.2.4` (`6.00h`, Chuẩn bị CV mẫu kiểm thử) — *Ngày thay đổi: `09/12/2026`*:** Chuyển từ **Tú (`@Raph7626`)** sang **Hà (`@hanguyen58`)** thực hiện chính *(Kỹ thuật: `Resource Smoothing`; lý do: Tú quá tải `105.56%`, Hà đúng chuyên môn QA/Dữ liệu và RACI `04`)*.
 > `@Raph7626` đã xác nhận bàn giao task 1.2.4 + hỗ trợ 1.4.3<br>
 > `@hanguyen58` xác nhận đã nhận bàn giao
-2. **Điều chuyển `1.3.2` (`6.50h`, Hồ sơ & tải CV `M01`):** Chuyển từ **Tú (`@Raph7626`)** sang **Thái (`@truongquocthai-tlu`)** *(Thái phụ trách `M01` API đơn giản, giảm SPOF cho Tú; tổng tải của Thái tăng từ `35.00h` (`64.81%`) lên `41.50h / 54.00h` = **`76.85%`**, vẫn nằm gọn trong vùng tối ưu `60%–85%`)*.
+2. **Điều chuyển `1.3.2` (`6.50h`, Hồ sơ & tải CV `M01`) — *Ngày thay đổi: `09/12/2026`*:** Chuyển từ **Tú (`@Raph7626`)** sang **Thái (`@truongquocthai-tlu`)** *(Kỹ thuật: `Resource Smoothing`; lý do: Tú quá tải, giảm SPOF Backend và tăng tải hợp lý cho Thái từ `64.81%` lên `76.85%`)*.
 > `[Đề xuất – chờ @truongquocthai-tlu xác nhận nhận bàn giao 1.3.2 và mức tải 76.85%]`
-3. **San sẻ rà soát đặc tả `1.2.1` (`2.00h` trong `8.00h`):** **Kiều (`@dinhthikieu1405-max`)** hỗ trợ kiểm tra chéo đặc tả 6 nhóm API và tiến độ tích hợp cùng **Tú** (`Tú` giữ `6.00h`, `Kiều` nhận `2.00h`).
-4. **Phân tách công việc gói `1.4.3` (`9.50h`, `C01–C04` – chỉ mở qua CR):** Nếu kích hoạt, **Hà (`@hanguyen58`)** nhận `4.50h` cho phần thống kê xu hướng tuyển dụng trên bộ JD (`C04`), **Kiều (`@dinhthikieu1405-max`)** nhận `3.00h` đánh giá tác động CR/điều phối `C01–C04`, **Nguyên (`@nho-nguyen11`)** giữ `2.00h` phần khung kỹ thuật *(cùng `Resource Leveling`: giãn toàn bộ `1.4.x` sang cuối Tuần 5–6 sau khi `M01–M06` đạt 100%)*.
+3. **San sẻ rà soát đặc tả `1.2.1` (`2.00h` trong `8.00h`) — *Ngày thay đổi: `09/12/2026`*:** **Kiều (`@dinhthikieu1405-max`)** nhận `2.00h` kiểm tra chéo đặc tả 6 nhóm API cùng **Tú** (`Tú` giữ `6.00h`) *(Kỹ thuật: `Resource Smoothing`; lý do: Tú quá tải, Kiều đang dư tải `45.56%`)*.
+4. **Phân tách và giãn tiến độ gói `1.4.3` (`9.50h`, `C01–C04` – chỉ mở qua CR) — *Ngày thay đổi: `09/12/2026`*:** Nếu kích hoạt qua CR, **Hà (`@hanguyen58`)** nhận `4.50h` thống kê xu hướng JD (`C04`), **Kiều (`@dinhthikieu1405-max`)** nhận `3.00h` đánh giá CR/điều phối `C01–C04`, **Nguyên (`@nho-nguyen11`)** giữ `2.00h` khung kỹ thuật *(Kỹ thuật: `Resource Smoothing` + `Resource Leveling`: giãn toàn bộ `1.4.x` sang cuối Tuần 5–6 sau khi `M01–M06` đạt 100%; lý do: Nguyên cận biên `89.81%`)*.
 > `@hanguyen58` đã kiểm tra và thống nhất phương án phân tách gói 1.4.3 (9.50h, chỉ mở qua CR): nhận 4.50h phụ trách phần thống kê xu hướng tuyển dụng trên bộ JD (C04) và đồng ý giãn tiến độ 1.4.x sang cuối Tuần 5–6 sau khi M01–M06 đạt 100%.
-5. **Trả gói `1.5.4` (`5.00h`, Rà soát đồng bộ & bàn giao) về đúng vai trò `PM`:** Chuyển từ **Linh (`@phuonglinn`)** sang **Kiều (`@dinhthikieu1405-max`)** (`A/R` theo `04`).
+5. **Trả gói `1.5.4` (`5.00h`, Rà soát đồng bộ & bàn giao) về đúng vai trò `PM` — *Ngày thay đổi: `09/12/2026`*:** Chuyển từ **Linh (`@phuonglinn`)** sang **Kiều (`@dinhthikieu1405-max`)** *(Kỹ thuật: `Resource Smoothing`; lý do: Linh cận biên `90.00%`, Kiều là `A/R` của `1.5.4` trong `04`)*.
 
-### 4.2. Bảng so sánh Trước và Sau điều chỉnh
+### 4.2. Bảng so sánh Trước và Sau điều chỉnh *(đầy đủ 6 thành viên, theo Mục 10.3)*
 
-| STT | Thành viên (`Username`) | `Available Hours` | **Trước ĐC (`E` / `Util%`)** | Trạng thái Trước | **Sau ĐC (`E` / `Util%`)** | Chênh lệch `E` | Trạng thái Sau |
-| :-: | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
-| 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `45.00` | `20.50h` / **`45.56%`** | Dư tải | `30.50h` / **`67.78%`** | `+10.00h` | **Tối ưu (`Optimal`)** |
-| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `45.00` | `40.50h` / **`90.00%`** | Cận biên | `35.50h` / **`78.89%`** | `-5.00h` | **Tối ưu (`Optimal`)** |
-| 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `54.00` | `28.50h` / **`52.78%`** | Dư tải | `39.00h` / **`72.22%`** | `+10.50h` | **Tối ưu (`Optimal`)** |
-| 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `54.00` | `57.00h` / **`105.56%`** | **QUÁ TẢI** | `42.50h` / **`78.70%`** | `-14.50h` | **Tối ưu (`Optimal`)** |
-| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `54.00` | `48.50h` / **`89.81%`** | Cận biên | `41.00h` / **`75.93%`** | `-7.50h` | **Tối ưu (`Optimal`)** |
-| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `54.00` | `35.00h` / **`64.81%`** | Tối ưu | `41.50h` / **`76.85%`** | `+6.50h` | **Tối ưu (`Optimal`)** |
-| | **TỔNG CỘNG / CHÊNH LỆCH** | **`306.00`** | **`230.00h` / `75.16%`** | **Lệch `60.00%`** | **`230.00h` / `75.16%`** | **`0.00h`** | **Lệch `11.11%` (`<= 20%`) – ĐẠT** |
+| STT | Thành viên (`Username`) | `Available` | **Util. Trước** (`E` / `%`) | **Util. Sau** (`E` / `%`) | **Giờ điều chuyển** | Cách xử lý & Ngày thay đổi | Trạng thái Sau |
+| :-: | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `45.00` | `20.50h` / **`45.56%`** | `30.50h` / **`67.78%`** | **`+10.00h`** | `Resource Smoothing` (`09/12/2026`): nhận `1.5.4` (`5h` từ Linh), `1.2.1` review (`2h` từ Tú), `1.4.3` CR (`3h` từ Nguyên). | **Tối ưu (`Optimal`)** |
+| 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `45.00` | `40.50h` / **`90.00%`** | `35.50h` / **`78.89%`** | **`-5.00h`** | `Resource Smoothing` (`09/12/2026`): chuyển `1.5.4` (`5h`) về đúng `A/R` Kiều. | **Tối ưu (`Optimal`)** |
+| 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `54.00` | `28.50h` / **`52.78%`** | `39.00h` / **`72.22%`** | **`+10.50h`** | `Resource Smoothing` (`09/12/2026`): nhận `1.2.4` (`6h` từ Tú) và phần `C04` của `1.4.3` (`4.5h` từ Nguyên). | **Tối ưu (`Optimal`)** |
+| 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `54.00` | `57.00h` / **`105.56%`** | `42.50h` / **`78.70%`** | **`-14.50h`** | `Resource Smoothing` (`09/12/2026`): chuyển `1.2.4` (`6h`) sang Hà, `1.3.2` (`6.5h`) sang Thái, `1.2.1` (`2h`) sang Kiều. | **Tối ưu (`Optimal`)** |
+| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `54.00` | `48.50h` / **`89.81%`** | `41.00h` / **`75.93%`** | **`-7.50h`** | `Smoothing` + `Leveling` (`09/12/2026`): tách `7.5h` của `1.4.3` sang Hà & Kiều; giãn `1.4.x` sang Tuần 6. | **Tối ưu (`Optimal`)** |
+| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `54.00` | `35.00h` / **`64.81%`** | `41.50h` / **`76.85%`** | **`+6.50h`** | `Resource Smoothing` (`09/12/2026`): nhận `1.3.2` (`M01`, `6.5h` từ Tú) kèm `Pair Work` với Tú/Nguyên. | **Tối ưu (`Optimal`)** |
+| | **TỔNG / CHÊNH LỆCH** | **`306.00`** | **`230.00h` / `75.16%`** | **`230.00h` / `75.16%`** | **`0.00h`** | **Chênh lệch trước: `60.00%` → Chênh lệch sau: `11.11%` (`<= 20%`)** | **0 người > 100% – ĐẠT** |
 
 ---
 
@@ -112,3 +123,14 @@
 | **`1.5.2`** | `[WBS 1.5.2] Thực thi kiểm thử và tổng hợp minh chứng` | `8.50` | `@hanguyen58` | Tuần 5 | Tuần 6 | Ghi nhận Pass/Fail & ảnh chứng minh `D05` |
 | **`1.5.3`** | `[WBS 1.5.3] Biên soạn hướng dẫn sử dụng và vận hành` | `6.00` | `@phuonglinn` | Tuần 6 | Tuần 6 | Tài liệu `D06` |
 | **`1.5.4`** | `[WBS 1.5.4] Rà soát hồ sơ và bàn giao kết quả học phần` | `5.00` | `@dinhthikieu1405-max` | Tuần 6 | Tuần 6 | Trả về đúng `A/R` của PM khi cân bằng tải |
+
+### 5.1. Quy trình bình luận Issue khi thay đổi kế hoạch *(theo Bước 5 – Mục 11 TH3)*
+Đối với **5 gói có điều chỉnh phân công/lịch sau cân bằng** (`1.2.1`, `1.2.4`, `1.3.2`, `1.4.3`, `1.5.4`), khi cập nhật `Assignee` / `Estimate` / `Start Date` / `Target Date` trên GitHub Project #10 (view `WBS Mapping`: https://github.com/users/dinhthikieu1405-max/projects/10), cần đăng bình luận ngắn ngay trên Issue tương ứng theo mẫu:
+```text
+[Task 03 - Cân bằng nguồn lực]
+- Lý do điều chỉnh: <VD: Giảm tải cho @Raph7626 (105.56% > 100%) bằng Resource Smoothing>
+- Effort E trước / sau: <VD: 6.50h (Tú) -> 6.50h (Thái)>
+- Người phụ trách mới: <@username>
+- Ngày cập nhật: <DD/MM/YYYY>
+```
+> **Lưu ý giao diện GitHub Projects:** Nếu trường `Estimate` / `Start Date` / `Target Date` trên Project #10 cần bổ sung custom field mới hoặc chỉnh trực tiếp trên Table view `WBS Mapping`, **Đinh Thị Kiều (`@dinhthikieu1405-max`)** ghi chú rõ thao tác đã cập nhật và kiểm tra lại đường dẫn Issue trước khi chốt `C13` trong tệp `04`.
