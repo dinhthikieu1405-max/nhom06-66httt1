@@ -18,7 +18,7 @@
 | 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | ` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` *(Phân tích & Tài liệu)* | 6 | `10.0` | `0.75` | **`45.00`** | `@phuonglinn` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 `xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
+| 4 | **Hoàng Ngọc Tú** (`@Ralph6726`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Ralph6726 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | ` @truongquocthai-tlu `xác nhận giờ rảnh thực tế |
 | | **Tổng quỹ nhân lực Nhóm 6** | **6 thành viên** | | **`68.0 giờ/tuần`** | | **`306.00`** | *(6/6 thành viên đã xác nhận)* |
@@ -34,31 +34,31 @@
 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `2` | `2` | `2` | `2` | `3` | `4` | `3` | `@dinhthikieu1405-max` tự xác nhận |
 | **Nguyễn Phương Linh** (`@phuonglinn`) | `2` | `2` | `2` | `2` | `4` | `3` | `3` | `@phuonglinn` tự xác nhận |
 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `2` | `2` | `2` | `3` | `4` | `3` | `4` | `@hanguyen58` tự xác nhận |
-| **Hoàng Ngọc Tú** (`@Raph7626`) | `4` | `4` | `4` | `3` | `3` | `3` | `3` | `@Raph7626` tự xác nhận |
+| **Hoàng Ngọc Tú** (`@Ralph6726`) | `4` | `4` | `4` | `3` | `3` | `3` | `3` | `@Ralph6726` tự xác nhận |
 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `3` | `3` | `3` | `3` | `3` | `4` | `3` | `@nho-nguyen11` tự xác nhận |
 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `3` | `3` | `3` | `4` | `3` | `4` | `4` | `@truongquocthai-tlu` tự xác nhận |
 
 ### 2.1. Tổng hợp Skill Gap, tổng số giờ dự kiến cần đào tạo và cặp ghép Pair Work
 | Khoảng trống kỹ năng / Rủi ro (`Skill Gap`) | Thành viên liên quan | Giờ đào tạo / nghiên cứu dự kiến | Cặp ghép `Pair Work` & `Backup` |
 | :--- | :--- | :---: | :--- |
-| **FastAPI & Backend cơ bản cho `M01` (`1.3.2`)** | Trương Quốc Thái (`@truongquocthai-tlu`, Backend `3/5`) | **`4.00 giờ`** *(trích từ quỹ giờ rảnh chưa phân bổ / quỹ dự phòng 15%, không cộng đè vào `230.00h`)* | **Pair Work:** `@Raph7626` + `@truongquocthai-tlu`; **Backup:** `@nho-nguyen11` |
+| **FastAPI & Backend cơ bản cho `M01` (`1.3.2`)** | Trương Quốc Thái (`@truongquocthai-tlu`, Backend `3/5`) | **`4.00 giờ`** *(trích từ quỹ giờ rảnh chưa phân bổ / quỹ dự phòng 15%, không cộng đè vào `230.00h`)* | **Pair Work:** `@Ralph6726` + `@truongquocthai-tlu`; **Backup:** `@nho-nguyen11` |
 | **Tích hợp React 5 màn hình & QA giao diện (`1.3.8`, `1.2.2`)** | Trương Quốc Thái (`@truongquocthai-tlu`, React `4/5`) & Hồng Hà (`@hanguyen58`, UI `3/5`) | **`2.00 giờ`** *(đã tính trong `O/M/P` của `1.2.2` và `1.3.8`)* | **Pair Work:** `@truongquocthai-tlu` + `@hanguyen58`; **Backup:** `@nho-nguyen11` |
-| **Thuật toán đối chiếu `M04` & Prompt AI có căn cứ `M05` (`1.3.5`, `1.3.6`)** | Hoàng Ngọc Tú (`@Raph7626`, AI `4/5`) & Nguyễn Nho Nguyên (`@nho-nguyen11`, AI `3/5`) | **`3.00 giờ`** *(đã tính trong `O/M/P` của `1.3.5`–`1.3.6`)* | **Pair Work:** `@Raph7626` + `@nho-nguyen11` |
+| **Thuật toán đối chiếu `M04` & Prompt AI có căn cứ `M05` (`1.3.5`, `1.3.6`)** | Hoàng Ngọc Tú (`@Ralph6726`, AI `4/5`) & Nguyễn Nho Nguyên (`@nho-nguyen11`, AI `3/5`) | **`3.00 giờ`** *(đã tính trong `O/M/P` của `1.3.5`–`1.3.6`)* | **Pair Work:** `@Ralph6726` + `@nho-nguyen11` |
 | **Tổng hợp giờ dự kiến cần đào tạo / nghiên cứu** | **6 thành viên** | **`9.00 giờ`** *(`4.00h` dự phòng + `5.00h` trong PERT)* | Chi tiết phân tích SPOF xem thêm tại [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) Mục 2 |
 
 ---
 
 ## 3. Bảng Hạ Tầng, Công Cụ Và Dữ Liệu *(Mục 8.3)*
 
-> **Phụ trách rà soát:** Hạ tầng/GPU: **Hoàng Ngọc Tú (`@Raph7626`)** | Dữ liệu CV/JD: **Nguyễn Thị Hồng Hà (`@hanguyen58`)** | API/Thư viện/Phần mềm: **Nguyễn Nho Nguyên (`@nho-nguyen11`)**
+> **Phụ trách rà soát:** Hạ tầng/GPU: **Hoàng Ngọc Tú (`@Ralph6726`)** | Dữ liệu CV/JD: **Nguyễn Thị Hồng Hà (`@hanguyen58`)** | API/Thư viện/Phần mềm: **Nguyễn Nho Nguyên (`@nho-nguyen11`)**
 
 | Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn & Ràng buộc | Xác nhận thực tế của nhóm |
 | :--- | :--- | :--- | :--- | :--- |
-| **Máy tính/GPU** | `6` máy tính cá nhân (`CPU >= Intel Core i5 / Ryzen 5`, `RAM >= 8–16 GB`, `SSD >= 256 GB`, Windows 10/11); không tự huấn luyện LLM (`W04`) | **Có sẵn (`6/6` máy đủ tiêu chuẩn; `0` giờ GPU chuyên dụng bắt buộc)** | Tốc độ xử lý cục bộ phụ thuộc RAM khi chạy đồng thời Docker + PostgreSQL + React | `@Raph7626 ` tự xác nhận là 6 máy đủ tiêu chuẩn` và LLM gọi qua API key |
-| **Cloud / GPU & CSDL** | Dự phòng `Google Colab / Kaggle Free` nếu cần thử embedding; `PostgreSQL 15` (Local/Cloud Free Tier); Demo hosting `Vercel Free` + `Render Free` / Docker local | **Có sẵn (`10–20` giờ Colab Free/tháng; `1` DB `<= 500 MB`; `1` môi trường demo Free)** | Colab giới hạn `~12h/phiên`; DB Free giới hạn `~500 MB`; `Render Free` tự sleep sau `15 phút` không có request | `@Raph7626` tự xác nhận PostgreSQL 15 chạy phần lớn là Cloud; hosting demo qua Vercel Free, Render Free và Demo Local qua Docker` |
+| **Máy tính/GPU** | `6` máy tính cá nhân (`CPU >= Intel Core i5 / Ryzen 5`, `RAM >= 8–16 GB`, `SSD >= 256 GB`, Windows 10/11); không tự huấn luyện LLM (`W04`) | **Có sẵn (`6/6` máy đủ tiêu chuẩn; `0` giờ GPU chuyên dụng bắt buộc)** | Tốc độ xử lý cục bộ phụ thuộc RAM khi chạy đồng thời Docker + PostgreSQL + React | `@Ralph6726 ` tự xác nhận là 6 máy đủ tiêu chuẩn` và LLM gọi qua API key |
+| **Cloud / GPU & CSDL** | Dự phòng `Google Colab / Kaggle Free` nếu cần thử embedding; `PostgreSQL 15` (Local/Cloud Free Tier); Demo hosting `Vercel Free` + `Render Free` / Docker local | **Có sẵn (`10–20` giờ Colab Free/tháng; `1` DB `<= 500 MB`; `1` môi trường demo Free)** | Colab giới hạn `~12h/phiên`; DB Free giới hạn `~500 MB`; `Render Free` tự sleep sau `15 phút` không có request | `@Ralph6726` tự xác nhận PostgreSQL 15 chạy phần lớn là Cloud; hosting demo qua Vercel Free, Render Free và Demo Local qua Docker` |
 | **API (Dịch vụ AI ngoài)** | `Gemini API` (Free Tier / Pay-as-you-go) hoặc `OpenAI API` (dự phòng), lưu API key trong `.env` phía máy chủ (`M05`) | **Có sẵn (`~500K – 1M` tokens thử nghiệm, có rate limit)** | Giới hạn RPM/TPM theo Free Tier; nếu hết hạn mức miễn phí phải chuyển sang `OpenAI` trong ngân sách `<= 10 USD` hoặc fallback đối chiếu rule-based có căn cứ CV–JD *(không tự suy đoán khả thi vô hạn)* | `[Nguyễn Nho Nguyên - @nho-nguyen11 rà soát]` |
 | **Dữ liệu (`D03` & `1.2.4`)** | (1) `30–50` JD mẫu CNTT tự biên soạn hoặc trích từ nguồn công khai hợp lệ (kèm **nguồn** & **ngày cập nhật**); (2) `10–15` CV giả lập/ẩn danh (`PDF` có text, `DOCX`, ca lỗi/scan) | **Có sẵn (`30–50` JD `< 5 MB`; `10–15` CV mẫu `< 20 MB`)** | Cấm crawl trái phép (`R01`); nếu nguồn JD không có giấy phép/nguồn hợp lệ thì hủy nguồn đó ngay. Tuyệt đối không dùng CV thật (`R03`) | `Tự xác nhận (@hanguyen58)` — `30–50` JD có nguồn & ngày cập nhật; `10–15` CV ẩn danh, không dùng CV thật |
-| **Phần mềm & Thư viện** | Git, GitHub, GitHub Projects (`Project #10`), VS Code, Draw.io, Excel/Sheets; Node.js `>= 18.x`, React (`MIT`), Python `>= 3.10`, FastAPI, `PyMuPDF`, `python-docx` | **Miễn phí (`6` tài khoản Collaborator; stack mã nguồn mở)** | Giới hạn quyền thao tác trên đúng nhánh `nhom06-66httt1`; `PyMuPDF` dùng giấy phép AGPL-3.0 (chỉ phục vụ học thuật/NCKH nội bộ; phương án thay thế `pdfplumber`/`pypdf` MIT/BSD) | `@nho-nguyen11`, `@dinhthikieu1405-max`, `@Raph7626`, `@truongquocthai-tlu` |
+| **Phần mềm & Thư viện** | Git, GitHub, GitHub Projects (`Project #10`), VS Code, Draw.io, Excel/Sheets; Node.js `>= 18.x`, React (`MIT`), Python `>= 3.10`, FastAPI, `PyMuPDF`, `python-docx` | **Miễn phí (`6` tài khoản Collaborator; stack mã nguồn mở)** | Giới hạn quyền thao tác trên đúng nhánh `nhom06-66httt1`; `PyMuPDF` dùng giấy phép AGPL-3.0 (chỉ phục vụ học thuật/NCKH nội bộ; phương án thay thế `pdfplumber`/`pypdf` MIT/BSD) | `@nho-nguyen11`, `@dinhthikieu1405-max`, `@Ralph6726`, `@truongquocthai-tlu` |
 
 ---
 
