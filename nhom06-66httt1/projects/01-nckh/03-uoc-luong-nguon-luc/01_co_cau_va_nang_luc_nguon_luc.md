@@ -18,12 +18,10 @@
 | 1 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `PM` *(Điều phối & Quản trị)* | 6 | `10.0` | `0.75` | **`45.00`** | ` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 2 | **Nguyễn Phương Linh** (`@phuonglinn`) | `BA` *(Phân tích & Tài liệu)* | 6 | `10.0` | `0.75` | **`45.00`** | `@phuonglinn` đã xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 `xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 4 | **Hoàng Ngọc Tú** (`@Ralph6726`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Ralph6726 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 4 | **Hoàng Ngọc Tú** (`@Raph7626`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Raph7626 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11 `Đã xác nhận giờ rảnh đã trừ lịch học/thi |
-| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | ` @truongquocthai-tlu `xác nhận giờ rảnh thực tế |
-| | **Tổng quỹ nhân lực Nhóm 6** | **6 thành viên** | | **`68.0 giờ/tuần`** | | **`306.00`** | *(6/6 thành viên đã xác nhận)* |
+| 4 | **Hoàng Ngọc Tú** (`@Ralph6726`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Ralph6726` xác nhận giờ rảnh đã trừ lịch học/thi |
+| 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11` xác nhận giờ rảnh đã trừ lịch học/thi |
+| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `[Đề xuất – chờ @truongquocthai-tlu xác nhận giờ rảnh thực tế]` |
+| | **Tổng quỹ nhân lực Nhóm 6** | **6 thành viên** | | **`68.0 giờ/tuần`** | | **`306.00`** | *(5/6 thành viên đã xác nhận; chờ `@truongquocthai-tlu`)* |
 
 ---
 
@@ -36,22 +34,26 @@
 | **Đinh Thị Kiều** (`@dinhthikieu1405-max`) | `2` | `2` | `2` | `2` | `3` | `4` | `3` | `@dinhthikieu1405-max` tự xác nhận |
 | **Nguyễn Phương Linh** (`@phuonglinn`) | `2` | `2` | `2` | `2` | `4` | `3` | `3` | `@phuonglinn` đã xác nhận |
 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `2` | `2` | `2` | `3` | `4` | `3` | `4` | `@hanguyen58` tự xác nhận |
-<<<<<<< HEAD
 | **Hoàng Ngọc Tú** (`@Ralph6726`) | `4` | `4` | `4` | `3` | `3` | `3` | `3` | `@Ralph6726` tự xác nhận |
 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `3` | `3` | `3` | `3` | `3` | `4` | `3` | `@nho-nguyen11` tự xác nhận |
-=======
-| **Hoàng Ngọc Tú** (`@Raph7626`) | `4` | `4` | `4` | `3` | `3` | `3` | `3` | `@Raph7626` tự xác nhận |
-| **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `3` | `3` | `3` | `3` | `3` | `4` | `3` | `@nho-nguyen11` Đã xác nhận |
->>>>>>> 372045adfe14fd0c3adb7d620808b8f3d33646c2
-| **Trương Quốc Thái** (`@truongquocthai-tlu`) | `3` | `3` | `3` | `4` | `3` | `4` | `4` | `@truongquocthai-tlu` tự xác nhận |
+| **Trương Quốc Thái** (`@truongquocthai-tlu`) | `3` | `3` | `3` | `4` | `3` | `4` | `4` | `[Đề xuất – chờ @truongquocthai-tlu xác nhận dòng cá nhân]` |
 
 ### 2.1. Tổng hợp Skill Gap, tổng số giờ dự kiến cần đào tạo và cặp ghép Pair Work
 | Khoảng trống kỹ năng / Rủi ro (`Skill Gap`) | Thành viên liên quan | Giờ đào tạo / nghiên cứu dự kiến | Cặp ghép `Pair Work` & `Backup` |
 | :--- | :--- | :---: | :--- |
-| **FastAPI & Backend cơ bản cho `M01` (`1.3.2`)** | Trương Quốc Thái (`@truongquocthai-tlu`, Backend `3/5`) | **`4.00 giờ`** *(trích từ quỹ giờ rảnh chưa phân bổ / quỹ dự phòng 15%, không cộng đè vào `230.00h`)* | **Pair Work:** `@Ralph6726` + `@truongquocthai-tlu`; **Backup:** `@nho-nguyen11` |
+| **FastAPI & Backend cơ bản cho `M01` (`1.3.2`)** | Trương Quốc Thái (`@truongquocthai-tlu`, Backend `3/5`) | **`4.00 giờ`** *(trích từ quỹ giờ rảnh chưa phân bổ `12.50h` hoặc quỹ dự phòng `15%` (`34.50h`), không cộng đè vào `230.00h`)* | **Pair Work:** `@Ralph6726` + `@truongquocthai-tlu`; **Backup:** `@nho-nguyen11` |
 | **Tích hợp React 5 màn hình & QA giao diện (`1.3.8`, `1.2.2`)** | Trương Quốc Thái (`@truongquocthai-tlu`, React `4/5`) & Hồng Hà (`@hanguyen58`, UI `3/5`) | **`2.00 giờ`** *(đã tính trong `O/M/P` của `1.2.2` và `1.3.8`)* | **Pair Work:** `@truongquocthai-tlu` + `@hanguyen58`; **Backup:** `@nho-nguyen11` |
 | **Thuật toán đối chiếu `M04` & Prompt AI có căn cứ `M05` (`1.3.5`, `1.3.6`)** | Hoàng Ngọc Tú (`@Ralph6726`, AI `4/5`) & Nguyễn Nho Nguyên (`@nho-nguyen11`, AI `3/5`) | **`3.00 giờ`** *(đã tính trong `O/M/P` của `1.3.5`–`1.3.6`)* | **Pair Work:** `@Ralph6726` + `@nho-nguyen11` |
 | **Tổng hợp giờ dự kiến cần đào tạo / nghiên cứu** | **6 thành viên** | **`9.00 giờ`** *(`4.00h` dự phòng + `5.00h` trong PERT)* | Chi tiết phân tích SPOF xem thêm tại [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) Mục 2 |
+
+### 2.2. Kế hoạch đề xuất đào tạo FastAPI `4.00 giờ` cho gói `1.3.2` (`M01`)
+> **Lưu ý:** Đây là **phương án đề xuất** (chưa phải kết quả đào tạo đã thực hiện), sử dụng từ `12.50h` quỹ giờ chưa phân bổ của Thái / quỹ dự phòng `15%` (`34.50h`), **không** cộng thêm vào `230.00h` cơ sở.
+
+| Giai đoạn | Thời lượng | Nội dung thực hiện đề xuất | Tiêu chí đánh giá sau đào tạo |
+| :---: | :---: | :--- | :--- |
+| **1** | `1.50 giờ` | Nghiên cứu cấu trúc Backend từ gói `1.3.1` (router FastAPI, mô hình SQLAlchemy/PostgreSQL, biến môi trường `.env`). | Khởi chạy thành công khung Backend `1.3.1` ở môi trường local. |
+| **2** | `1.50 giờ` | Thực hành viết và kiểm thử API `POST /api/profiles` và `POST /api/cvs` (upload CV, kiểm tra MIME/dung lượng `PDF`/`DOCX`). | Test thành công 2 endpoint `M01` qua Swagger/Postman: nhận tệp hợp lệ, trả lỗi HTTP 4xx rõ ràng khi tệp sai định dạng. |
+| **3** | `1.00 giờ` | Pair Review mã nguồn và xử lý ngoại lệ cùng `@Ralph6726` / `@nho-nguyen11`. | Được reviewer xác nhận đạt chuẩn API `M01` trước khi nối Frontend `1.3.8`. |
 
 ---
 
