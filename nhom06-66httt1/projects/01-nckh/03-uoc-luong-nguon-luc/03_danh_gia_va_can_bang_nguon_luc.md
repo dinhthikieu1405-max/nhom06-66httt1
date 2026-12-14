@@ -34,6 +34,14 @@
 | **Điều phối Project, Quản trị Git & Hồ sơ NCKH** (`1.1.x`, `1.5.3`, `1.5.4`, `HT-05`) | **Đinh Thị Kiều (`@dinhthikieu1405-max`) & Nguyễn Phương Linh (`@phuonglinn`)** | **Rủi ro lệch đồng bộ tài liệu:** Nếu một bạn phụ trách quá nhiều văn bản phạm vi/báo cáo dễ sai lệch chi tiết kỹ thuật và kiểm thử. | **Cặp `Pair Work` PM/BA:** **Kiều (`@dinhthikieu1405-max`) & Linh (`@phuonglinn`)** chia đôi phần hành chính/đồng bộ (`1.5.4` trả về Kiều làm `A/R`, Linh giữ `1.5.3` và `HT-05`), có **Thái (`QA`)** kiểm tra chéo. |
 | **Mở rộng có điều kiện `Should/Could`** (`1.4.1`–`1.4.3`) | **Nguyễn Nho Nguyên (`@nho-nguyen11`)** | **Skill Gap thời gian & Token AI:** 3 gói đều có `sigma >= 2.17`; nếu mở sớm sẽ rút cạn quỹ giờ và vượt chi phí API của `M05`. | Giữ nguyên rào **Change Request (`05`)**: không triển khai `1.4.x` trước khi `M01–M06` đạt 100% kiểm thử; nếu mở qua CR thì phân chia `C04` (thống kê JD) sang **Hà (`@hanguyen58`)**. |
 
+### 2.1. Chi tiết Skill Gap, SPOF, Pair Work & Backup cho 4 gói của Thái (`1.2.3`, `1.3.2`, `1.3.8`, `HT-04`)
+| Gói WBS | Năng lực cần thiết | Điểm Skill Matrix dự kiến *(chờ xác nhận)* | Skill Gap & SPOF | Pair Work & Backup |
+| :-: | :--- | :--- | :--- | :--- |
+| **`1.2.3`** (`8.00h`) | Phân tích JD CNTT, chuẩn hóa JSON/CSV, kiểm soát nguồn/ngày (`R01`). | BA/NCKH: `3/5`; QA/Dữ liệu: `4/5`. | Không có Skill Gap lớn; không là SPOF. | `Linh` & `Hà` (`R` theo RACI `04`) rà soát nguồn & cấu trúc kỹ năng. |
+| **`1.3.2`** (`6.50h`) | FastAPI CRUD (`/api/profiles`, `/api/cvs`), kiểm tra MIME/dung lượng PDF/DOCX. | Python/FastAPI: `3/5`; REST API: `3/5`. | **Skill Gap nhẹ:** Cần làm quen khung `1.3.1` (`4.00h` đề xuất tại `01` Mục 2.2). | **Pair Work:** `@Ralph6726` (`4/5`) + `@truongquocthai-tlu`; **Backup:** `@nho-nguyen11` (`3/5`). |
+| **`1.3.8`** (`17.00h`) | React responsive 5–6 màn hình, nối 6 nhóm API, xử lý tải/rỗng/lỗi. | React/UI: `4/5`; QA: `4/5`. | **SPOF giao diện + `sigma = 2.33`:** Chỉ Thái (`4/5`) và Nguyên (`3/5`) thạo React. | **Pair Work:** `@truongquocthai-tlu` + `@hanguyen58` (`UI 3/5`, `QA 4/5`); **Backup:** `@nho-nguyen11`. |
+| **`HT-04`** (`10.00h`) | Debug liên tầng (CORS, API, PDF, fallback AI), kiểm thử hồi quy. | React: `4/5`; FastAPI: `3/5`; QA: `4/5`. | **Rủi ro dồn tải cuối kỳ (`sigma = 2.00`):** Phụ thuộc mật độ lỗi sau `1.5.2`. | Phối hợp `@hanguyen58` khoanh vùng lỗi; `@Ralph6726`/`@nho-nguyen11` hỗ trợ lỗi Backend/AI. |
+
 ---
 
 ## 3. Đánh Giá Tính Khả Thi Hạ Tầng, Dữ Liệu Và Ngân Sách
@@ -70,7 +78,7 @@
 1. **Điều chuyển `1.2.4` (`6.00h`, Chuẩn bị CV mẫu kiểm thử) — *Ngày thay đổi: `09/12/2026`*:** Chuyển từ **Tú (`@Ralph6726`)** sang **Hà (`@hanguyen58`)** thực hiện chính *(Kỹ thuật: `Resource Smoothing`; lý do: Tú quá tải `105.56%`, Hà đúng chuyên môn QA/Dữ liệu và RACI `04`)*.
 > `@Ralph6726` đã xác nhận bàn giao task 1.2.4 + hỗ trợ 1.4.3<br>
 > `@hanguyen58` xác nhận đã nhận bàn giao
-2. **Điều chuyển `1.3.2` (`6.50h`, Hồ sơ & tải CV `M01`) — *Ngày thay đổi: `09/12/2026`*:** Chuyển từ **Tú (`@Ralph6726`)** sang **Thái (`@truongquocthai-tlu`)** *(Kỹ thuật: `Resource Smoothing`; lý do: Tú quá tải, giảm SPOF Backend và tăng tải hợp lý cho Thái từ `64.81%` lên `76.85%`)*.
+2. **Điều chuyển `1.3.2` (`6.50h`, Hồ sơ & tải CV `M01`) — *Ngày thay đổi: `09/12/2026`*:** Chuyển từ **Tú (`@Ralph6726`)** sang **Thái (`@truongquocthai-tlu`)** *(Kỹ thuật: `Resource Smoothing`; **tác động riêng của gói `1.3.2`:** giảm tải cho Tú `-6.50h` từ `105.56%` xuống `93.52%` và tăng tải cho Thái `+6.50h` từ `35.00h` [`64.81%`] lên `41.50h` [`76.85%`], hoặc `45.50h` [`84.26%`] nếu dùng thêm `4.00h` dự phòng học FastAPI; **kết hợp cùng các điều chuyển `1.2.4`, `1.2.1`, `1.4.3`, `1.5.4` của toàn nhóm** giúp Tú giảm tổng cộng `-14.50h` về `78.70%` và đưa cả 6 thành viên về vùng tối ưu `67.78%–78.89%`)*.
 > `[Đề xuất – chờ @truongquocthai-tlu xác nhận nhận bàn giao 1.3.2 và mức tải 76.85%]`
 3. **San sẻ rà soát đặc tả `1.2.1` (`2.00h` trong `8.00h`) — *Ngày thay đổi: `09/12/2026`*:** **Kiều (`@dinhthikieu1405-max`)** nhận `2.00h` kiểm tra chéo đặc tả 6 nhóm API cùng **Tú** (`Tú` giữ `6.00h`) *(Kỹ thuật: `Resource Smoothing`; lý do: Tú quá tải, Kiều đang dư tải `45.56%`)*.
 4. **Phân tách và giãn tiến độ gói `1.4.3` (`9.50h`, `C01–C04` – chỉ mở qua CR) — *Ngày thay đổi: `09/12/2026`*:** Nếu kích hoạt qua CR, **Hà (`@hanguyen58`)** nhận `4.50h` thống kê xu hướng JD (`C04`), **Kiều (`@dinhthikieu1405-max`)** nhận `3.00h` đánh giá CR/điều phối `C01–C04`, **Nguyên (`@nho-nguyen11`)** giữ `2.00h` khung kỹ thuật *(Kỹ thuật: `Resource Smoothing` + `Resource Leveling`: giãn toàn bộ `1.4.x` sang cuối Tuần 5–6 sau khi `M01–M06` đạt 100%; lý do: Nguyên cận biên `89.81%`)*.
@@ -88,6 +96,22 @@
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `54.00` | `48.50h` / **`89.81%`** | `41.00h` / **`75.93%`** | **`-7.50h`** | `Smoothing` + `Leveling` (`09/12/2026`): tách `7.5h` của `1.4.3` sang Hà & Kiều; giãn `1.4.x` sang Tuần 6. | **Tối ưu (`Optimal`)** |
 | 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `54.00` | `35.00h` / **`64.81%`** | `41.50h` / **`76.85%`** | **`+6.50h`** | `Resource Smoothing` (`09/12/2026`): nhận `1.3.2` (`M01`, `6.5h` từ Tú) kèm `Pair Work` với Tú/Nguyên. | **Tối ưu (`Optimal`)** |
 | | **TỔNG / CHÊNH LỆCH** | **`306.00`** | **`230.00h` / `75.16%`** | **`230.00h` / `75.16%`** | **`0.00h`** | **Chênh lệch trước: `60.00%` → Chênh lệch sau: `11.11%` (`<= 20%`)** | **0 người > 100% – ĐẠT** |
+
+### 4.3. Phân tích độ nhạy nguồn lực cá nhân (Kịch bản bổ trợ `8–14 giờ/tuần` cho Thái)
+> **Lưu ý:** Đây là **phân tích kịch bản bổ trợ** nhằm kiểm tra ngưỡng an toàn quỹ giờ của Thái (`6 tuần`, `Focus Factor = 0.75`), **không** thay đổi số liệu kế hoạch của nhóm (`12.0h/tuần`, `54.00h`).
+
+| Giờ rảnh/tuần | `Available Hours` (`6 × h × 0.75`) | `Util` cơ sở (`41.50h`) | Phân loại cơ sở | `Util` kèm `4.00h` đào tạo (`45.50h`) | Phân loại kèm đào tạo |
+| :-: | :---: | :---: | :--- | :---: | :--- |
+| `8h` | `36.00h` | `115.28%` | **QUÁ TẢI** (`> 100%`) | `126.39%` | **QUÁ TẢI** (`> 100%`) |
+| `9h` | `40.50h` | `102.47%` | **QUÁ TẢI** (`> 100%`) | `112.35%` | **QUÁ TẢI** (`> 100%`) |
+| `10h` | `45.00h` | `92.22%` | **Cận biên** (`> 85%–100%`) | `101.11%` | **QUÁ TẢI** (`> 100%`) |
+| `11h` | `49.50h` | `83.84%` | **Tối ưu** (`60%–85%`) | `91.92%` | **Cận biên** (`> 85%–100%`) |
+| **`12h`** *(Kế hoạch)* | **`54.00h`** | **`76.85%`** | **Tối ưu** (`60%–85%`) | **`84.26%`** | **Tối ưu** (`60%–85%`) |
+| `13h` | `58.50h` | `70.94%` | **Tối ưu** (`60%–85%`) | `77.78%` | **Tối ưu** (`60%–85%`) |
+| `14h` | `63.00h` | `65.87%` | **Tối ưu** (`60%–85%`) | `72.22%` | **Tối ưu** (`60%–85%`) |
+
+- **Ngưỡng tối thiểu không quá tải (`<= 100%`):** Demand cơ sở (`41.50h`) cần `>= 9.22h/tuần` (thực tế `>= 10h/tuần`); kèm `4.00h` đào tạo (`45.50h`) cần `>= 10.11h/tuần` (thực tế `>= 11h/tuần`).
+- **Ngưỡng tối thiểu duy trì tải tối ưu (`<= 85%`):** Demand cơ sở cần `>= 10.85h/tuần` (`>= 11h/tuần`); kèm `4.00h` đào tạo cần `>= 11.90h/tuần` (`>= 12h/tuần` — mức đề xuất `12.0h/tuần` là ngưỡng an toàn tối thiểu).
 
 ---
 
