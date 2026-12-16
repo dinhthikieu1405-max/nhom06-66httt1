@@ -20,7 +20,7 @@
 | 3 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `BA / QA` *(Dữ liệu & Kiểm thử)* | 6 | `12.0` | `0.75` | **`54.00`** | `@hanguyen58 `xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 4 | **Hoàng Ngọc Tú** (`@Ralph6726`) | `Backend / AI` *(Dev/BA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@Ralph6726 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
 | 5 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `Fullstack / AI` *(Dev/QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@nho-nguyen11 ` xác nhận giờ rảnh đã trừ lịch học/thi` |
-| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@truongquocthai-tlu` xác nhận giờ rảnh thực tế *(theo chốt nhóm tại `e9dbea1`)* |
+| 6 | **Trương Quốc Thái** (`@truongquocthai-tlu`) | `Frontend / Dev` *(QA)* | 6 | `12.0` | `0.75` | **`54.00`** | `@truongquocthai-tlu` xác nhận giờ rảnh đã trừ lịch học/thi |
 | | **Tổng quỹ nhân lực Nhóm 6** | **6 thành viên** | | **`68.0 giờ/tuần`** | | **`306.00`** | *(6/6 thành viên đã xác nhận)* |
 
 ---
@@ -36,7 +36,7 @@
 | **Nguyễn Thị Hồng Hà** (`@hanguyen58`) | `2` | `2` | `2` | `3` | `4` | `3` | `4` | `@hanguyen58` đã xác nhận |
 | **Hoàng Ngọc Tú** (`@Ralph6726`) | `4` | `4` | `4` | `3` | `3` | `3` | `3` | `@Ralph6726` đã xác nhận |
 | **Nguyễn Nho Nguyên** (`@nho-nguyen11`) | `3` | `3` | `3` | `3` | `3` | `4` | `3` | `@nho-nguyen11` đã xác nhận |
-| **Trương Quốc Thái** (`@truongquocthai-tlu`) | `3` | `3` | `3` | `4` | `3` | `4` | `4` | `@truongquocthai-tlu` đã xác nhận *(theo chốt nhóm tại `e9dbea1`)* |
+| **Trương Quốc Thái** (`@truongquocthai-tlu`) | `3` | `3` | `3` | `4` | `3` | `4` | `4` | `@truongquocthai-tlu` đã xác nhận |
 
 ### 2.1. Tổng hợp Skill Gap, tổng số giờ dự kiến cần đào tạo và cặp ghép Pair Work
 | Khoảng trống kỹ năng / Rủi ro (`Skill Gap`) | Thành viên liên quan | Giờ đào tạo / nghiên cứu dự kiến | Cặp ghép `Pair Work` & `Backup` |
