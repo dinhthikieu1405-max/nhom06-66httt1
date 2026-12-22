@@ -322,7 +322,7 @@ Tuân thủ [README.md](../../../../README.md) của kho lưu trữ:
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Mô tả ngắn gọn thay đổi | Mức độ | Hạng mục MoSCoW / WBS | Quyết định | Phiên bản sau cập nhật | Ghi chú |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| *—* | *—* | *—* | *Chưa có CR chính thức phát sinh* | *—* | *—* | *—* | *—* | *Bản nháp v0.3* |
+| **`CR-001`** | `22/12/2026` | Đinh Thị Kiều (`PM`) & Trương Quốc Thái (`Scope Lead`) | Điều chỉnh Baseline tiến độ từ `12` tuần (`84` ngày) sang **`24` tuần (`168` ngày: `05/10/2026 – 22/03/2027`)** và nâng cam kết nguồn lực từ `9.5h` lên **`12.0h/người/tuần`** (`9.00h` hữu dụng); giữ nguyên `26` WBS + `5 HT` (`417.67h`) và ngân sách chính `29.394.230 VNĐ` (`0–575.000 VNĐ` thực chi). | **Mức 2 – Trung bình** *(lịch biểu & nguồn lực, không đổi phạm vi)* | Toàn bộ `26` gói WBS (`1.1.1`–`1.5.4`), `OBJ-05` | **PM đã duyệt hướng điều chỉnh; đang chờ 6/6 thành viên xác nhận cuối & đồng bộ Project `#10`** | `v0.4` *(dự kiến)* | Đóng CR sau khi 6/6 thành viên commit và cập nhật Project `#10` |
 
 ### 7.4. Bảng Lịch sử phiên bản tài liệu (Document Version History)
 
