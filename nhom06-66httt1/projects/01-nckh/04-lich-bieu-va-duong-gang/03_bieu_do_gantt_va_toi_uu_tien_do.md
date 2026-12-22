@@ -50,7 +50,12 @@
 
 ---
 
-## 2. Dựng biểu đồ Gantt (`Mermaid`) và chốt Schedule Baseline (Bước 7)
+## 2. Dựng biểu đồ Gantt (`Mermaid`) và đối chiếu Schedule Baseline (Bước 7)
+
+> **Phân biệt rõ 3 loại lịch biểu:**
+> 1. **Lịch mạng gốc (`163` ngày, `2026-10-05` → `2027-03-17`):** Thể hiện ở Mục 2.1 và Mục 2.2 bên dưới (khớp 100% `ES`, `D`, `crit` của File `02` Mục 2.2).
+> 2. **Lịch mô phỏng sau nén (`147` ngày):** Tóm tắt ở Mục 1.4 (`-16` ngày thực tế, phát sinh đường găng mới qua `1.3.2 → 1.3.7`), chưa dùng làm Baseline vì vẫn vượt hạn `84` ngày.
+> 3. **Schedule Baseline chính thức (`84` ngày):** **Chưa có / Chờ PM phê duyệt** sau khi thống nhất ánh xạ WBS–Issues và phương án đưa lịch về `2026-12-27`.
 
 ### 2.1. Biểu đồ Mermaid Gantt chuẩn (khớp 100% `ES` & `D` của bảng CPM – Bước 7.1)
 
@@ -93,7 +98,7 @@ gantt
   1.5.4 Nghiem thu & ban giao       :crit, w154, after w153, 16d
 ```
 
-### 2.2. Bảng Schedule Baseline chốt cuối cùng (Bước 7.2)
+### 2.2. Bảng lịch biểu theo mạng CPM gốc (chờ chốt Baseline sau nén – Bước 7.2)
 
 | Mã WBS | Issue # | Milestone | Phụ trách (`R`) | `Start Date` *(Ngày / Offset)* | `Target Date` *(Ngày / Offset)* | `D` (ngày) | Đường găng? |
 | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
