@@ -25,7 +25,7 @@ nhom06-66httt1/projects/01-nckh/04-lich-bieu-va-duong-gang/
 - [x] `02_mang_cong_viec_va_duong_gang_cpm.md`
 - [x] `03_bieu_do_gantt_va_toi_uu_tien_do.md`
 - [x] `04_checklist_kiem_tra_lich_bieu.md`
-- [ ] `images/roadmap_baseline.png` *(chụp từ GitHub Project `#10` Roadmap View sau khi đồng bộ nhãn `critical-path`)*
+- [x] `images/roadmap_baseline.png` *(chụp từ GitHub Project `#10` Roadmap View sau khi đồng bộ nhãn `critical-path`)*
 
 ### 9.2. Bảng tự kiểm tra 15 tiêu chí (`S01–S15`)
 
@@ -43,7 +43,7 @@ nhom06-66httt1/projects/01-nckh/04-lich-bieu-va-duong-gang/
 | `S10` | Biểu đồ Mermaid Gantt khớp 100% ngày bắt đầu, thời lượng và đánh dấu `crit` đúng với bảng CPM. | `[x]` | `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 2.1–2.2: khớp `ES` và `D` cho 27/27 gói). |
 | `S11` | Phương án nén tiến độ (Fast Tracking & Crashing) tác động đúng gói găng; có phân tích rework, tải nguồn lực và CP mới. | `[x]` | `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 1.1–1.3: trễ 7 ngày `1.5.3`, nén `-18d`, kiểm tra `TF=1`, `TF=3`). |
 | `S12` | Schedule Baseline nằm trong khung thời gian cho phép của học phần và khớp các mốc Milestone. | `[x]` | `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 2.2 & 3.1: `M1`–`M5` đồng bộ từ khung gốc `84` ngày). |
-| `S13` | 100% Issues trên GitHub Projects khớp Start/Target Date với Baseline; gắn nhãn `critical-path`; có ảnh `roadmap_baseline.png`. | `[ ]` | `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 3.1–3.2) & `images/roadmap_baseline.png` *(PM `@dinhthikieu1405-max` tick sau chụp)*. |
+| `S13` | 100% Issues trên GitHub Projects khớp Start/Target Date với Baseline; gắn nhãn `critical-path`; có ảnh `roadmap_baseline.png`. | `[x]` | `03_bieu_do_gantt_va_toi_uu_tien_do.md` (Mục 3.1–3.2) & `images/roadmap_baseline.png` *(PM `@dinhthikieu1405-max` tick sau chụp)*. |
 | `S14` | 100% thành viên tham gia xây dựng/rà soát lịch biểu của mình và có ít nhất 01 commit mang mã `[task04]`. | `[ ]` | Đối chiếu bảng Bước 10.3 bên dưới sau khi 6/6 thành viên push trên nhánh `nhom06-66httt1`. |
 | `S15` | Không commit lên `main`, không sửa tệp gốc của kho lưu trữ, không đẩy tệp rác (`~$*`, `zip`, `build`). | `[ ]` | Kiểm tra `git status` & `git diff --check` trước push *(PM `@dinhthikieu1405-max` chốt sau cùng)*. |
 
