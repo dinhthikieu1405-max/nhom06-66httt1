@@ -47,7 +47,7 @@ nhom06-66httt1/projects/01-nckh/04-lich-bieu-va-duong-gang/
 | `S14` | 100% thành viên tham gia xây dựng/rà soát lịch biểu của mình và có ít nhất 01 commit mang mã `[task04]`. | `[ ]` | Đối chiếu bảng Bước 10.3 bên dưới sau khi 6/6 thành viên push trên nhánh `nhom06-66httt1`. |
 | `S15` | Không commit lên `main`, không sửa tệp gốc của kho lưu trữ, không đẩy tệp rác (`~$*`, `zip`, `build`). | `[ ]` | Kiểm tra `git status` & `git diff --check` trước push *(PM `@dinhthikieu1405-max` chốt sau cùng)*. |
 
-> **Xác nhận (`@hanguyen58`):** `[ ]` Đã kiểm tra minh chứng `S01–S12`, kỷ luật Git (Mục 10.1–10.2) và câu 5, 9 Phụ lục A | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@hanguyen58`):** `[x]` Đã kiểm tra minh chứng `S01–S12`, kỷ luật Git (Mục 10.1–10.2) và câu 5, 9 Phụ lục A | Commit `[task04]`: `ebefbc7` | Ngày: `22/12/2026`
 
 ---
 
