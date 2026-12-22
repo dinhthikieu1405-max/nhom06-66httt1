@@ -140,21 +140,23 @@ gantt
 - [ ] Cập nhật `Due Date` của từng Milestone (`M1`–`M5`) khớp với ngày kết thúc (`EF`) của gói công việc cuối cùng thuộc Milestone đó (`M1`: `2026-11-01`, `M2`: `2026-12-19`, `M3`: `2027-02-08`, `M4`: `2027-01-30`, `M5`: `2027-03-17`).
 - [ ] Tạo nhãn (`Label`) `critical-path` với mã màu đỏ `#B91C1C` / `#B60205` và gắn cho 100% GitHub Issues thuộc Đường găng (`TF = 0`: `14` gói).
 - [ ] Mở chế độ xem `Roadmap View` trên GitHub Project `#10`, kiểm tra thanh tiến độ hiển thị đầy đủ, chụp ảnh màn hình rõ nét.
-- [ ] Lưu ảnh vào `04-lich-bieu-va-duong-gang/images/roadmap_baseline.png` và kiểm tra hiển thị ảnh ngay bên dưới:
+- [ ] Chụp/kiểm tra lại ảnh `04-lich-bieu-va-duong-gang/images/roadmap_baseline.png` sau khi nhóm trưởng chốt phương án nén `84` ngày và đồng bộ lại ánh xạ Issue `#1`–`#27` *(hiện đã có ảnh chụp Roadmap mạng gốc ngày 22/12/2026 tại commit `918f22e`)*:
 
-> **Ảnh minh họa GitHub Projects `#10` Roadmap View (`@dinhthikieu1405-max` chèn sau khi chụp):**
+> **Ảnh minh họa GitHub Projects `#10` Roadmap View (đã chèn tại `918f22e`, đang hiển thị lịch tới tháng 03/2027):**
 > `![Roadmap Baseline trên GitHub Projects #10](./images/roadmap_baseline.png)`
 
 ### 3.2. Nhật ký đối chiếu cập nhật GitHub Issues (Bước 8.2)
 
-| Issue `#` | Mã WBS | `Start Date` mới | `Target Date` mới | Gắn `critical-path`? | Link Issue / Ghi chú đối chiếu |
+> **Cảnh báo sai lệch ánh xạ Issue `#` (phát hiện khi đối chiếu GitHub API ngày `22/12/2026`):** Bộ tài liệu TH4 (`01`, `02`, `03`) đang đánh số tuần tự `1.1.1 → #1` đến `1.5.4 → #27`, dẫn tới các mã Issue Frontend `#16`, `#17`, `#23` trong bảng dưới **không khớp** với Issue thực tế trên repo (`#16` là `1.3.2 [M01] Hồ sơ và tải CV`, `#17` là `1.3.3 [M02] Trích xuất nội dung CV`, `#23` là `1.4.2 [S03–S04]`, còn Issue Frontend thực tế là `#4` – `1.3.8 Tích hợp Frontend web responsive M01–M06`). Chưa cập nhật ngày trên Issues/Project `#10` cho tới khi PM thống nhất bảng ánh xạ và Baseline hợp lệ; trường `Start Date` / `Target Date` trên GitHub Projects `#10` chưa kiểm chứng được qua API công khai.
+
+| Issue `#` | Mã WBS *(theo TH4)* | `Start Date` mạng gốc | `Target Date` mạng gốc | Gắn `critical-path`? | Link Issue / Ghi chú đối chiếu thực tế |
 | :---: | :---: | :---: | :---: | :---: | :--- |
-| `#1`, `#4`, `#5` | `1.1.1`, `1.1.4`, `1.1.5` | `2026-10-05` – `2026-10-22` | `2026-10-13` – `2026-11-01` | `[x]` Có `[ ]` Không | Chuỗi găng `M1` (`CP1`) |
+| `#1`, `#4`, `#5` | `1.1.1`, `1.1.4`, `1.1.5` | `2026-10-05` – `2026-10-22` | `2026-10-13` – `2026-11-01` | `[x]` Có `[ ]` Không | Chuỗi găng `M1` (`CP1`) *(lưu ý trên GitHub `#1` là `[S01]`, `#4` là `1.3.8 Frontend`, `#5` là `1.2.2`)* |
 | `#6`, `#8`, `#10` | `1.2.1`, `1.2.3`, `1.2.5` | `2026-11-01` – `2026-12-06` | `2026-11-20` – `2026-12-19` | `[x]` Có `[ ]` Không | Chuỗi găng `M2` (`CP1`, giãn tuần thi T5–6) |
 | `#11`, `#14`, `#15`, `#18`, `#19` | `1.3.1`, `1.3.4`, `1.3.5`, `1.3.8`, `1.3.9` | `2026-12-19` – `2027-01-26` | `2026-12-28` – `2027-02-08` | `[x]` Có `[ ]` Không | Chuỗi găng `M3` lõi AI & bảo mật `M06` (`CP1`) |
-| **`#16`** | `1.3.6` *(Frontend)* | `2026-12-07` | `2026-12-17` | `[ ]` Có `[x]` Không | Giao diện React 7 màn hình (`TF = 26`); `@truongquocthai-tlu` đồng bộ |
-| **`#17`** | `1.3.7` *(Frontend)* | `2027-01-03` | `2027-01-17` | `[ ]` Có `[x]` Không | Tích hợp API FE–BE (`TF = 9`, nối nhánh `1.3.2` `TF = 3`); `@truongquocthai-tlu` đồng bộ |
-| **`#23`** | `1.4.4` *(Frontend CR)* | `2026-12-17` | `2026-12-29` | `[ ]` Có `[x]` Không | Tinh chỉnh giao diện tối (`TF = 41`, chỉ mở qua CR); `@truongquocthai-tlu` đồng bộ |
+| **`#16`** | `1.3.6` *(TH4 ghi Frontend)* | `2026-12-07` | `2026-12-17` | `[ ]` Có `[x]` Không | **Chờ PM chốt ánh xạ:** Trên GitHub `#16` thực tế là `[WBS 1.3.2] [M01] Hồ sơ và tải CV` (`backend`), chưa cập nhật ngày |
+| **`#17`** | `1.3.7` *(TH4 ghi Frontend)* | `2027-01-03` | `2027-01-17` | `[ ]` Có `[x]` Không | **Chờ PM chốt ánh xạ:** Trên GitHub `#17` thực tế là `[WBS 1.3.3] [M02] Trích xuất nội dung CV` (`backend`), chưa cập nhật ngày |
+| **`#23`** | `1.4.4` *(TH4 ghi Frontend CR)* | `2026-12-17` | `2026-12-29` | `[ ]` Có `[x]` Không | **Chờ PM chốt ánh xạ:** Trên GitHub `#23` thực tế là `[WBS 1.4.2] [S03–S04] Gợi ý sửa CV & dashboard` (`backend`), chưa cập nhật ngày |
 | `#24`, `#26`, `#27` | `1.5.1`, `1.5.3`, `1.5.4` | `2027-02-08` – `2027-03-01` | `2027-02-19` – `2027-03-17` | `[x]` Có `[ ]` Không | Chuỗi găng `M5` kiểm thử, báo cáo & bàn giao (`CP1`) |
 
-> **Xác nhận (`@truongquocthai-tlu`):** `[ ]` Đã kiểm tra Mục 1.1–1.3 (nén tiến độ), Mục 2.1–2.2 (Mermaid Gantt & Baseline) và đồng bộ Issues `#16`, `#17`, `#23` ở Mục 3.1–3.2 | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@truongquocthai-tlu`):** `[ ]` **Phần đã rà soát:** kiểm chứng nén tiến độ Mục `1.2–1.4`, đối chiếu Mermaid Gantt & mạng gốc `163` ngày ở Mục `2`, và ghi nhận sai lệch ánh xạ Issues `#16`, `#17`, `#23` vs `#4` ở Mục `3.2`. **Phần chờ PM (`@dinhthikieu1405-max`) xử lý:** chốt ánh xạ WBS–Issues ở File `01–02`, phê duyệt Baseline `84` ngày và kiểm chứng trường Date trên Project `#10` *(chờ Thái trực tiếp kiểm tra & tự xác nhận)* | Commit `[task04]`: `______` | Ngày: `__/__/2026`
