@@ -228,7 +228,7 @@ Công thức quy đổi: $\sigma_{D,i} = \left(\frac{\sigma_{E,i}}{\text{Quỹ g
 | **Nhánh cận găng 2** | `1.2.5 → 1.3.2 → 1.3.5` | `37` ngày | **`3` ngày** | Dễ biến thành đường găng mới nếu nén `1.3.1/1.3.4` hoặc `1.3.2` (`FastAPI core`) trễ `> 3` ngày |
 | **Nhánh cận găng 3** | `1.1.1 → 1.1.2 → 1.2.1` và `1.2.3 → 1.3.3 → 1.3.4` | `38–39` ngày | **`8` ngày** | Có đệm vừa phải (`TF = 8`), cần giữ tiến độ thiết lập Repo (`1.1.2`) & kho JD (`1.3.3`) |
 
-> **Xác nhận (`@nho-nguyen11`):** `[ ]` Đã rà soát sơ đồ Mermaid `flowchart LR` (Mục 3.1), bảng Đường găng & nhánh cận găng `TF=3`, `TF=8` (Mục 3.2) và Phụ lục B | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@nho-nguyen11`):** `[x]` Đã rà soát sơ đồ Mermaid `flowchart LR` (Mục 3.1), bảng Đường găng & nhánh cận găng `TF=3`, `TF=8` (Mục 3.2) và Phụ lục B | Commit `[task04]`: `02_mang_cong_viec_va_duong_gang_cpm.md` | Ngày: `22/12/2026`
 
 ---
 
