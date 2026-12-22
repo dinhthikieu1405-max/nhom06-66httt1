@@ -6,164 +6,126 @@
 | :--- | :--- |
 | **Tên nhóm / lớp** | Nhóm 6 (`nhom06-66httt1`) – Lớp `66HTTT1` (`CSE392`) |
 | **Tên đề tài NCKH** | CareerPath AI – Trợ lý nghề nghiệp thông minh (STT 57) |
-| **Kho Fork (URL)** | `https://github.com/dinhthikieu1405-max/Nhom6-66HTTT1` |
+| **Kho Fork (URL)** | `https://github.com/dinhthikieu1405-max/nhom06-66httt1` |
 | **Nhánh làm bài** | `nhom06-66httt1` *(100% thao tác trên nhánh nhóm; không sửa `main` hoặc `README.md` gốc)* |
 | **GitHub Project (URL)** | `https://github.com/users/dinhthikieu1405-max/projects/10` (Project `#10`) |
-| **Ngày bắt đầu dự án (Ngày 0)** | `05/10/2026` |
-| **Hạn chót mục tiêu (`T_mục tiêu`)** | `27/12/2026` *(Tổng số ngày lịch: `84` ngày — khung `12 tuần` / 6 Sprint × 2 tuần)* |
+| **Ngày bắt đầu (`Ngày 0`)** | `05/10/2026` |
+| **Baseline đề xuất (`T_Baseline`)** | **`22/03/2027`** *(Khung **`24 tuần` / `168` ngày lịch**: `141` ngày 26 WBS + `HT` hoàn tất tuần `22` (`154d`) + **`14` ngày dự phòng tiến độ**)* |
+| **Năng lực áp dụng** | **`12.0h` cam kết/người/tuần** × `Focus Factor 0.75` = **`9.00h` hữu dụng/tuần** (`4.50 h/w` tuần thi; `0.00 h/w` nghỉ Tết `01/02–14/02/2027`) |
+| **Lịch sử điều chỉnh** | Chuyển từ mốc cũ `12 tuần` (`84d`, `9.5h/w`) sang **`24 tuần` (`168d`, `12.0h/w`)** theo góp ý giảng viên và kiểm chứng tải từng tuần |
 
-> **Lưu ý bắt buộc trước khi thực hiện:**
-> - Thực hiện 100% thao tác trên nhánh nhóm (`nhom06-66httt1`); không làm việc hoặc commit lên nhánh `main`; không sửa `README.md` gốc.
-> - Giữ nguyên 100% gói công việc WBS Cấp 3 In-Scope đã chốt ở TH1–TH3 (`1.1.1`–`1.5.4`); không tự ý xóa gói việc hay đưa hạng mục Out-of-Scope (`W01–W04`) vào lịch biểu (mọi thay đổi phạm vi phải đi qua Change Request).
-> - Quy đổi thời lượng dùng quỹ giờ khả dụng thực tế của sinh viên (`7.13 h/tuần`, tuần thi `4.50 h/tuần`, ghép cặp `14.25 h/tuần`), **không** lấy Effort `E` chia cho `8 giờ/ngày` như nhân sự toàn thời gian.
+> **Lưu ý đồng bộ WBS & Công việc ẩn:** Giữ nguyên **26 gói WBS (`1.1.1`–`1.5.4`, `330.67h`)** khớp TH1–TH3 (`#2`–`#27`; `#1` `[S01]` nằm ngoài 26 gói) và **5 công việc ẩn `HT-01`–`HT-05` (`87.00h`)** = **`417.67h`**. `Pair Work` chỉ ghép đúng chuyên môn theo `Skill Matrix`/`RACI`, phần chi phí giao tiếp ~10% được hấp thụ bởi `HT-01`/`HT-03` và `14` ngày đệm cuối kỳ.
 
 ---
 
 ## Bước 0 — Chuẩn bị nhánh làm việc và đối chiếu đầu vào
 
-### 0.1. Đồng bộ kho làm việc
-
-```powershell
-git checkout nhom06-66httt1
-git pull origin nhom06-66httt1
-git status
-```
-
-- [x] Đã xác nhận đang đứng đúng trên nhánh `nhom06-66httt1`, không có thay đổi chưa commit từ Task 03.
-- [x] GitHub Project `#10` của nhóm đang ở trạng thái Public và bật sẵn chế độ xem `Roadmap`.
-
-### 0.2. Bảng kiểm tra đầu vào bắt buộc từ TH1–TH3
-
-| Tài liệu đầu vào | Vị trí đối chiếu trong kho Fork | Đã có? (`x`) | Ghi chú / Đối chiếu thực tế |
-| :--- | :--- | :---: | :--- |
-| Cây WBS 3 cấp (100% In-Scope) | `01-pham-vi-du-an/` (TH1) | `[x]` | 100% gói WBS Cấp 3 In-Scope (`1.1.1`–`1.5.4`), loại trừ `W01–W04` |
-| GitHub Issues khớp 1–1 WBS Cấp 3 | `02-github-projects/` + Project `#10` (TH2) | `[x]` | Đồng bộ 27 Issues (`#1`–`#27`), mã WBS & phụ trách `R` |
-| Bảng Available Hours & lịch tuần thi | `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` | `[x]` | 6 TV × `85.50h` = `513.00h` (`7.13 h/w/TV` sau `Focus Factor 0.75`) |
-| Bảng PERT đầy đủ `E`, `σ`, `V = σ²` | `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` | `[x]` | Cơ sở `417.67h` (gồm `HT-01`–`HT-05`), dự phòng `15%` (`62.65h`) |
-| Bảng phân công sau cân bằng tải | `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` | `[x]` | Có `Pair Work` (`14.25 h/w`) & Backup chéo 6/6 thành viên |
-
-### 0.3. Khởi tạo thư mục nộp bài
-
-```text
-nhom06-66httt1/projects/01-nckh/04-lich-bieu-va-duong-gang/
-├── 01_quan_he_phu_thuoc_va_thoi_luong.md
-├── 02_mang_cong_viec_va_duong_gang_cpm.md
-├── 03_bieu_do_gantt_va_toi_uu_tien_do.md
-├── 04_checklist_kiem_tra_lich_bieu.md
-└── images/
-    └── roadmap_baseline.png
-```
+- [x] Đã xác nhận nhánh `nhom06-66httt1` và đối chiếu đủ đầu vào TH1 (`03_wbs_phan_ra_cong_viec.md`: 26 gói), TH2 (`#2`–`#27` trên Project `#10`), TH3 (`1.080.00h` / `24` tuần, `417.67h` PERT).
+- **Quy ước ngày lịch:** Thống nhất quy ước **kết thúc mở (`exclusive end`)**: `Target Date = Start Date + D` (khớp `EF = ES + D`, ví dụ `D = 4` ngày từ `2026-10-05` có `Target Date = 2026-10-09`; trên Mermaid Gantt thanh `4d` phủ trọn `05–08/10`).
 
 ---
 
-## Bước 1 — Thiết lập quy ước lịch và quy đổi Effort → Duration
+## Bước 1 — Quy ước lịch `24` tuần và quy đổi Effort → Duration
 
-### 1.1. Khai báo khung lịch dự án và các tuần thi / tuần bận
+### 1.1. Khung lịch `05/10/2026 – 22/03/2027` (`24` tuần)
 
-- **Công thức quy đổi chuẩn:**
-  $$D_{\text{tuần}} = \frac{E_i}{\sum(\text{Giờ khả dụng/tuần của các thành viên trực tiếp làm gói})}, \qquad D_i = \lceil D_{\text{tuần}} \times 7 \rceil \text{ (ngày lịch)}$$
-- **Quỹ giờ chuẩn:** `7.13 h/tuần/TV` (`9.50h thô/tuần × Focus Factor 0.75`); khi ghép cặp `Pair Work` 2 thành viên trực tiếp trên gói dùng `14.25 h/tuần`; giai đoạn tuần thi/bảo vệ giảm còn `4.50 h/tuần/TV` (`9.00 h/tuần` nếu `Pair Work` trong tuần thi).
+| Giai đoạn / Tuần | Khoảng thời gian | Trạng thái | Quỹ giờ hữu dụng/tuần/TV | Ghi chú tác động |
+| :--- | :--- | :--- | :---: | :--- |
+| **Tuần 1 – Tuần 4** | `05/10/2026 – 01/11/2026` | Bình thường | `9.00 h/tuần` | Khởi tạo (`1.1.x`), kiến trúc, wireframe & CV mẫu (`1.2.1`, `1.2.2`, `1.2.4`) |
+| **Tuần 5 – Tuần 6** | `02/11/2026 – 15/11/2026` | Tuần thi giữa kỳ | `4.50 h/tuần` | Giảm công suất trong 2 tuần thi (`1.2.3`, bắt đầu `1.3.1`) |
+| **Tuần 7 – Tuần 10** | `16/11/2026 – 13/12/2026` | Bình thường | `9.00 h/tuần` | Triển khai `M01–M04` (`1.3.1`–`1.3.5`) & thiết kế test (`1.5.1`) |
+| **Tuần 11 – Tuần 12** | `14/12/2026 – 27/12/2026` | Tuần thi cuối kỳ | `4.50 h/tuần` | Chuyển `1.3.6` (`M05`) & `1.3.8` sang sau thi để không quá tải |
+| **Tuần 13 – Tuần 17** | `28/12/2026 – 31/01/2027` | Bình thường | `9.00 h/tuần` | Hoàn tất `M05–M06`, `1.4.1–1.4.3`, `1.5.2` (`28/01`), `1.5.3` (`01/02`) |
+| **Tuần 18 – Tuần 19** | `01/02/2027 – 14/02/2027` | **Nghỉ Tết Đinh Mùi** | `0.00 h/tuần` | Mùng 1 Tết (`06/02/2027`); dừng toàn bộ tác vụ trong 2 tuần |
+| **Tuần 20 – Tuần 22** | `15/02/2027 – 08/03/2027` | Bình thường | `9.00 h/tuần` | Hoàn tất `1.5.4` (`23/02/2027`, `N141`) và toàn bộ `HT-01`–`HT-05` (`N154`) |
+| **Tuần 23 – Tuần 24** | `09/03/2027 – 22/03/2027` | **Dự phòng tiến độ** | `9.00 h/tuần` | **`14` ngày đệm** sau khi hoàn tất toàn bộ phạm vi (không tính trùng 15% Effort) |
 
-| Giai đoạn / Tuần | Khoảng thời gian | Trạng thái | Quỹ giờ khả dụng TB/tuần/TV | Hệ số giãn `D` | Ghi chú tác động |
-| :--- | :--- | :--- | :---: | :---: | :--- |
-| **Tuần 1 – Tuần 4** | `05/10/2026 – 01/11/2026` | Bình thường | `7.13 h/tuần` | `1.00x` | Khởi tạo, WBS/RACI, khảo sát & pháp lý (`1.1.x`) |
-| **Tuần 5 – Tuần 6** | `02/11/2026 – 15/11/2026` | Tuần thi giữa kỳ | `4.50 h/tuần` | `1.58x` *(tính theo quỹ `4.50 h/w`)* | Giảm công suất, giãn `D` ở nhóm thiết kế & chuẩn bị dữ liệu (`1.2.x`) |
-| **Tuần 7 – Tuần 10** | `16/11/2026 – 13/12/2026` | Bình thường | `7.13 h/tuần` | `1.00x` | Xây dựng MVP `M01–M06`, tích hợp & các gói `CR` (`1.3.x`–`1.4.x`) |
-| **Tuần 11 – Tuần 12** | `14/12/2026 – 27/12/2026` | Tuần thi / Bảo vệ | `4.50 h/tuần` | `1.58x` *(tính theo quỹ `4.50 h/w`)* | Kiểm thử E2E, triển khai demo, báo cáo & nghiệm thu (`1.5.x`) |
+### 1.2. Phiếu quy đổi Effort (`E`) → Duration (`D`) cho 100% 26 gói WBS Cấp 3 (`9.00 h/w`)
 
-### 1.2. Ví dụ mẫu quy đổi chuẩn (gói `1.2.1` và gói kỹ thuật `1.3.4`)
-
-| Thông số gói WBS | Giá trị mẫu (`1.2.1` – Tuần thi) | Giá trị mẫu (`1.3.4` – Pair Work) | Cách tính đúng *(theo năng lực sinh viên)* |
-| :--- | :---: | :---: | :--- |
-| **Effort kỳ vọng (`E`) từ TH3** | `12.00` giờ công | `18.00` giờ công | Kế thừa trực tiếp từ bảng PERT ở TH3 |
-| **Quỹ giờ khả dụng TV phụ trách** | `4.50` giờ/tuần | `14.25` giờ/tuần | `1.2.1` rơi vào Tuần thi giữa kỳ (`4.50 h/w`); `1.3.4` chạy `Pair Work` 2 TV (`7.13 × 2 = 14.25 h/w`) |
-| **Thời lượng theo tuần (`D_tuần`)** | `2.67` tuần | `1.26` tuần | `12.00 / 4.50 = 2.67` tuần; `18.00 / 14.25 = 1.26` tuần |
-| **Thời lượng ngày lịch (`D`)** | **`19` ngày lịch** | **`9` ngày lịch** | `⌈2.67 × 7⌉ = ⌈18.67⌉ = 19` ngày; `⌈1.26 × 7⌉ = ⌈8.84⌉ = 9` ngày (**KHÔNG** chia cho `8h/ngày`) |
-
-### 1.3. Phiếu quy đổi Effort (`E`) → Duration (`D`) cho 100% gói WBS Cấp 3
-
-| Mã WBS | Issue # | Tên gói công việc | Phụ trách (`R`) | Effort `E` (h) | Quỹ giờ/tuần (`h/w`) | Trùng thi? | `D_tuần` | `D` (ngày) |
+| Mã WBS | Issue # | Tên gói công việc *(khớp TH1–TH3)* | Phụ trách (`R` / `Pair Work`) | Effort `E` (h) | Quỹ giờ/tuần | Trùng thi? | `D_tuần` | `D` (ngày) |
 | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| `1.1.1` | `#1` | Chốt đề cương & Scope Baseline | `@dinhthikieu1405-max` | `8.00` | `7.13` | Không | `1.12` | `8` |
-| `1.1.2` | `#2` | Thiết lập Repo, GitHub Projects & CI/CD cơ bản | `@nho-nguyen11` | `10.50` | `7.13` | Không | `1.47` | `11` |
-| `1.1.3` | `#3` | Phân công RACI, RBS & chuẩn hóa quy trình | `@dinhthikieu1405-max` | `7.50` | `7.13` | Không | `1.05` | `8` |
-| `1.1.4` | `#4` | Khảo sát nhu cầu sinh viên & tiêu chí đánh giá | `@phuonglinn` | `9.00` | `7.13` | Không | `1.26` | `9` |
-| `1.1.5` | `#5` | Rà soát pháp lý dữ liệu & bảo mật (`R01`, `R03`) | `@hanguyen58` | `9.33` | `7.13` | Không | `1.31` | `10` |
-| `1.2.1` | `#6` | Đặc tả SRS & kiến trúc hệ thống CareerPath AI | `@phuonglinn` | `12.00` | `4.50` | Có (T5–6) | `2.67` | `19` |
-| `1.2.2` | `#7` | Thiết kế UI/UX & wireframe 7 màn hình | `@hanguyen58` | `11.50` | `4.50` | Có (T5–6) | `2.56` | `18` |
-| `1.2.3` | `#8` | Thiết kế ERD & script khởi tạo PostgreSQL 15 | `@Ralph6726` | `10.00` | `4.50` | Có (T5–6) | `2.22` | `16` |
-| `1.2.4` | `#9` | Chuẩn bị bộ mẫu JD (70) & CV ẩn danh (22 + lỗi) | `@hanguyen58` | `12.00` | `4.50` | Có (T5–6) | `2.67` | `19` |
-| `1.2.5` | `#10` | Đặc tả API Contract & prompt grounding schema | `@Ralph6726` | `7.83` | `4.50` | Có (T5–6) | `1.74` | `13` |
-| `1.3.1` | `#11` | Module trích xuất & chuẩn hóa CV (`M01`) | `@Ralph6726` | `16.50` | `14.25` *(pair)* | Không | `1.16` | `9` |
-| `1.3.2` | `#12` | Xây dựng FastAPI core & Auth/Session (`M02`) | `@Ralph6726` | `15.00` | `7.13` | Không | `2.10` | `15` |
-| `1.3.3` | `#13` | Quản lý hồ sơ & kho JD chuẩn hóa (`M03`) | `@nho-nguyen11` | `13.50` | `7.13` | Không | `1.89` | `14` |
-| `1.3.4` | `#14` | Thuật toán đối chiếu CV–JD & Skill Gap (`M04`) | `@Ralph6726` | `18.00` | `14.25` *(pair)* | Không | `1.26` | `9` |
-| `1.3.5` | `#15` | Tích hợp LLM API & tư vấn có căn cứ (`M05`) | `@nho-nguyen11` | `17.50` | `14.25` *(pair)* | Không | `1.23` | `9` |
-| `1.3.6` | `#16` | Xây dựng Frontend React 7 màn hình | `@truongquocthai-tlu` | `20.00` | `14.25` *(pair)* | Không | `1.40` | `10` |
-| `1.3.7` | `#17` | Tích hợp API Frontend–Backend & state | `@truongquocthai-tlu` | `14.00` | `7.13` | Không | `1.96` | `14` |
-| `1.3.8` | `#18` | Cơ chế fallback (rule-based / local demo) | `@nho-nguyen11` | `10.50` | `7.13` | Không | `1.47` | `11` |
-| `1.3.9` | `#19` | Rà soát bảo mật cơ bản & xử lý lỗi (`M06`) | `@hanguyen58` | `12.33` | `7.13` | Không | `1.73` | `13` |
-| `1.4.1` | `#20` | Tùy chọn CR-01: Gợi ý lộ trình học tập | `@phuonglinn` | `14.00` | `7.13` | Không | `1.96` | `14` |
-| `1.4.2` | `#21` | Tùy chọn CR-02: Xuất báo cáo PDF/DOCX | `@nho-nguyen11` | `13.00` | `7.13` | Không | `1.82` | `13` |
-| `1.4.3` | `#22` | Tùy chọn CR-03: So sánh đa JD | `@dinhthikieu1405-max` | `11.50` | `7.13` | Không | `1.61` | `12` |
-| `1.4.4` | `#23` | Tùy chọn CR-04: Tinh chỉnh giao diện tối | `@truongquocthai-tlu` | `11.50` | `7.13` | Không | `1.61` | `12` |
-| `1.5.1` | `#24` | Kiểm thử tích hợp & E2E toàn luồng | `@hanguyen58` | `13.50` | `9.00` *(pair/thi)* | Có (T11–12) | `1.50` | `11` |
-| `1.5.2` | `#25` | Triển khai demo (Vercel/Render + Docker) | `@Ralph6726` | `10.50` | `4.50` | Có (T11–12) | `2.33` | `17` |
-| `1.5.3` | `#26` | Hoàn thiện báo cáo NCKH, slide & video | `@dinhthikieu1405-max` | `12.00` | `4.50` | Có (T11–12) | `2.67` | `19` |
-| `1.5.4` | `#27` | Nghiệm thu nội bộ & bàn giao kho mã | `@phuonglinn` | `9.67` | `4.50` | Có (T11–12) | `2.15` | `16` |
+| `1.1.1` | `#7` | Thiết lập kho GitHub, danh sách nhóm và quy chuẩn Git | `@dinhthikieu1405-max` | `4.00` | `9.00` | Không | `0.44` | `4` |
+| `1.1.2` | `#8` | Xác định bối cảnh, mục tiêu SMART và stakeholders | `@phuonglinn` | `5.00` | `9.00` | Không | `0.56` | `4` |
+| `1.1.3` | `#9` | Xây dựng tuyên bố phạm vi, MoSCoW và tiêu chí nghiệm thu | `@phuonglinn`, `@hanguyen58` *(pair)* | `7.00` | `18.00` | Không | `0.39` | `3` |
+| `1.1.4` | `#3` | Xây dựng WBS 3 cấp và từ điển WBS | `@phuonglinn`, `@Ralph6726` *(pair)* | `6.00` | `18.00` | Không | `0.33` | `3` |
+| `1.1.5` | `#10` | Xây dựng RACI và cơ chế kiểm soát phạm vi | `@phuonglinn`, `@nho-nguyen11` *(pair)* | `6.00` | `18.00` | Không | `0.33` | `3` |
+| `1.1.6` | `#11` | Xây dựng quy trình kiểm soát thay đổi và biểu mẫu CR | `@phuonglinn`, `@truongquocthai-tlu` *(pair)* | `6.00` | `18.00` | Không | `0.33` | `3` |
+| `1.1.7` | `#12` | Lập Gantt, Product Backlog, GitHub Projects và sổ rủi ro | `@dinhthikieu1405-max` | `10.33` | `9.00` | Không | `1.15` | `9` |
+| `1.2.1` | `#6` | Thiết kế kiến trúc logic 5 tầng, PostgreSQL và REST API | `@Ralph6726`, `@dinhthikieu1405-max` *(pair)* | `14.33` | `18.00` | Không | `0.80` | `6` |
+| `1.2.2` | `#5` | Thiết kế luồng 5 bước và wireframe responsive | `@hanguyen58`, `@phuonglinn` *(pair)* | `14.33` | `18.00` | Không | `0.80` | `6` |
+| `1.2.3` | `#13` | Chuẩn hóa bộ JD minh họa (kèm nguồn và ngày cập nhật) | `@hanguyen58`, `@phuonglinn` *(pair)* | `14.33` | `9.00` | Có (T5–6) | `1.59` | `12` |
+| `1.2.4` | `#14` | Chuẩn bị bộ dữ liệu CV mẫu kiểm thử | `@hanguyen58`, `@truongquocthai-tlu` *(pair)* | `10.33` | `9.00` | Có (T5–6) | `1.15` | `9` |
+| `1.3.1` | `#15` | Khởi tạo Backend FastAPI, PostgreSQL, .env và hạ tầng | `@dinhthikieu1405-max`, `@Ralph6726` *(pair)* | `12.33` | `18.00` | Không | `0.69` | `5` |
+| `1.3.2` | `#16` | [M01] Hồ sơ và tải CV | `@truongquocthai-tlu` | `11.33` | `9.00` | Không | `1.26` | `9` |
+| `1.3.3` | `#17` | [M02] Trích xuất nội dung CV | `@Ralph6726`, `@nho-nguyen11` *(pair)* | `15.00` | `18.00` | Không | `0.83` | `6` |
+| `1.3.4` | `#18` | [M03] Danh sách, tìm/lọc và chi tiết JD | `@nho-nguyen11` | `13.33` | `9.00` | Không | `1.48` | `11` |
+| `1.3.5` | `#19` | [M04] Đối chiếu CV–JD và gợi ý việc làm | `@Ralph6726`, `@nho-nguyen11` *(pair)* | `21.33` | `18.00` | Không | `1.18` | `9` |
+| `1.3.6` | `#20` | [M05] AI tư vấn có căn cứ, rate limit & fallback | `@Ralph6726`, `@nho-nguyen11` *(pair)* | `21.33` | `18.00` | Không | `1.18` | `9` |
+| `1.3.7` | `#21` | [M06] Bảo vệ, kiểm soát truy cập và xóa CV | `@nho-nguyen11` | `11.33` | `9.00` | Không | `1.26` | `9` |
+| `1.3.8` | `#4` | Tích hợp Frontend Web responsive (React) luồng M01–M06 | `@truongquocthai-tlu`, `@hanguyen58` *(pair)* | `31.33` | `18.00` | Không | `1.74` | `13` |
+| `1.4.1` | `#22` | [Tùy chọn - Should] Skill Gaps (S01) & Lộ trình học tập (S02) | `@nho-nguyen11`, `@Ralph6726` *(pair)* | `16.33` | `18.00` | Không | `0.91` | `7` |
+| `1.4.2` | `#23` | [Tùy chọn - Should] Gợi ý sửa CV (S03) & Dashboard (S04) | `@truongquocthai-tlu`, `@phuonglinn` *(pair)* | `16.33` | `18.00` | Không | `0.91` | `7` |
+| `1.4.3` | `#24` | [Tùy chọn - Could] Tính năng nâng cao ưu tiên thấp (C01–C04) | `@hanguyen58`, `@dinhthikieu1405-max` *(pair)* | `17.33` | `18.00` | Không | `0.96` | `7` |
+| `1.5.1` | `#25` | Thiết kế bộ kịch bản kiểm thử (M01–M06, ca biên & lỗi) | `@hanguyen58` | `11.33` | `9.00` | Không | `1.26` | `9` |
+| `1.5.2` | `#26` | Thực thi kiểm thử, ghi nhận Pass/Fail và minh chứng (D05) | `@hanguyen58`, `@truongquocthai-tlu` *(pair)* | `15.67` | `18.00` | Không | `0.87` | `7` |
+| `1.5.3` | `#2` | Biên soạn tài liệu hướng dẫn sử dụng và vận hành (D06) | `@phuonglinn` | `10.33` | `9.00` | Không | `1.15` | `9` |
+| `1.5.4` | `#27` | Rà soát đồng bộ hồ sơ, checklist GitHub và bàn giao | `@dinhthikieu1405-max` | `8.33` | `9.00` | Không | `0.93` | `7` |
 
-> **Điểm kiểm tra Bước 1:** Kiểm tra ngẫu nhiên 3 gói kỹ thuật lõi `1.3.1` (`E = 16.50h → D = 9` ngày), `1.3.4` (`E = 18.00h → D = 9` ngày) và `1.3.6` (`E = 20.00h → D = 10` ngày) đều quy đổi đúng theo quỹ giờ khả dụng `14.25 h/tuần` (`Pair Work`), không mắc lỗi chia `8h/ngày`; nhóm `1.5.1`–`1.5.4` đã tính đúng theo quỹ tuần thi (`4.50 h/w` và `9.00 h/w` pair/thi).
+### 1.3. Phân bổ 5 công việc ẩn (`HT-01`–`HT-05`, `87.00h`) đến Tuần `22` (`154` ngày)
+
+| Mã | Tên công việc ẩn (TH3) | Phụ trách | `E` (h) | Giai đoạn thực hiện | Nguyên tắc chống tính trùng |
+| :---: | :--- | :--- | :---: | :--- | :--- |
+| `HT-01` | Họp định kỳ & điều phối, kiểm soát CR | `@dinhthikieu1405-max` | `20.67` | Tuần `1–22` (trừ `W18–19` Tết: `1.03h/tuần`) | Hoạt động quản trị định kỳ, tính vào trần tuần của Kiều |
+| `HT-02` | Làm sạch, gắn nhãn kỹ năng & nguồn JD/CV | `@hanguyen58` | `12.33` | Rải vào khoảng trống Tuần `3–10` | Nằm dưới trần `9.00h`/`4.50h` của Hà |
+| `HT-03` | Tích hợp liên tầng & xử lý Git | `@nho-nguyen11` | `15.67` | Rải vào khoảng trống Tuần `5–16` | Nằm dưới trần `9.00h`/`4.50h` của Nguyên |
+| `HT-04` | Kiểm thử hồi quy & sửa lỗi (`Bug Fixing`) | `@truongquocthai-tlu` | `21.33` | Rải vào Tuần `8–17` song hành test cuốn chiếu | Không dồn cuối kỳ, tổng tải tuần `<= 9.00h` |
+| `HT-05` | Biên soạn báo cáo NCKH, slide & tập dượt | `@phuonglinn` | `17.00` | Rải vào Tuần `10–17` & hoàn thiện sau `1.5.3` | Không cộng đè vào `D` của `1.5.3` |
 
 ---
 
-## Bước 2 — Thiết lập quan hệ phụ thuộc PDM và kiểm tra DAG
+## Bước 2 — Quan hệ phụ thuộc PDM (`26` gói) và kiểm tra DAG
 
 ### 2.1. Tham chiếu nhanh 4 loại quan hệ PDM và Lead/Lag
 
-| Ký hiệu | Tên gọi | Ý nghĩa logic | Ví dụ thực tế trong dự án CareerPath AI |
-| :---: | :--- | :--- | :--- |
-| **`FS`** | Finish-to-Start | Gói B chỉ bắt đầu sau khi gói A kết thúc | Chốt ERD `1.2.3` (`A`) → Xây dựng FastAPI/Auth `1.3.2` (`B`) |
-| **`SS`** | Start-to-Start | Gói B bắt đầu sau khi gói A đã bắt đầu | Khảo sát `1.1.4` (`A`) chạy 2 ngày → Bắt đầu Wireframe `1.2.2` (`B`) |
-| **`FF`** | Finish-to-Finish | Gói B kết thúc sau hoặc cùng lúc gói A kết thúc | Kiểm thử E2E `1.5.1` (`A`) ↔ Hoàn tất triển khai demo `1.5.2` (`B`) |
-| **`SF`** | Start-to-Finish | Gói B kết thúc khi gói A bắt đầu *(hiếm dùng)* | Dừng hệ thống cũ (`B`) khi hệ thống mới vận hành (`A`) |
-| **`Lead / Lag`** | Sớm (`-`) / Trễ (`+`) | Chồng lấn hoặc chờ trễ giữa 2 gói phụ thuộc | `SS +2d`: `1.5.3` viết báo cáo/slide sau khi `1.5.1` chạy kiểm thử `2` ngày |
+| Ký hiệu | Ý nghĩa logic | Ví dụ thực tế trong dự án CareerPath AI |
+| :---: | :--- | :--- |
+| **`FS`** | Gói B bắt đầu sau khi gói A kết thúc | `1.3.1` → `1.3.2` (`M01` cần khung FastAPI) |
+| **`SS`** | Gói B bắt đầu sau khi gói A đã bắt đầu | `1.3.5 SS +7d` → `1.3.6` (AI grounding gối đầu đối chiếu `M04`) |
+| **`FF`** | Gói B kết thúc sau hoặc cùng lúc gói A kết thúc | `1.3.6 FF +2d` → `1.3.8` (React hoàn tất đồng bộ sau `M05`) |
+| **`SF`** | Gói B kết thúc khi gói A bắt đầu *(hiếm dùng)* | Dừng hệ thống cũ khi hệ thống mới vận hành |
 
-### 2.2. Phiếu lập bảng phụ thuộc kỹ thuật PDM
+### 2.2. Bảng quan hệ phụ thuộc kỹ thuật PDM (26 gói)
 
-| Mã WBS | Tên gói công việc | Tiền nhiệm (`Predecessors`) | Loại (`FS/SS/FF/SF`) | Lead / Lag | Lý do phụ thuộc kỹ thuật |
+| Mã WBS | Tên gói công việc | Tiền nhiệm (`Predecessors`) | Loại | Lead / Lag | Lý do phụ thuộc kỹ thuật |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| `1.1.1` | Chốt đề cương & Scope Baseline | — *(Khởi đầu)* | — | `0` | Gói mở đầu dự án |
-| `1.1.2` | Thiết lập Repo, GitHub Projects & CI/CD cơ bản | `1.1.1` | `FS` | `0` | Có phạm vi mới dựng repo, Project `#10` & chuẩn nhánh |
-| `1.1.3` | Phân công RACI, RBS & chuẩn hóa quy trình | `1.1.1` | `FS` | `0` | Chốt vai trò sau khi chốt phạm vi |
-| `1.1.4` | Khảo sát nhu cầu sinh viên & tiêu chí đánh giá | `1.1.1` | `FS` | `0` | Khảo sát bám theo khung đề tài đã duyệt |
-| `1.1.5` | Rà soát pháp lý dữ liệu & bảo mật (`R01`, `R03`) | `1.1.3`, `1.1.4` | `FS` | `0` | Rà soát pháp lý & phân quyền trước khi thu thập mẫu |
-| `1.2.1` | Đặc tả SRS & kiến trúc hệ thống CareerPath AI | `1.1.2`, `1.1.5` | `FS` | `0` | Đặc tả SRS dựa trên hạ tầng repo, phạm vi & ràng buộc pháp lý |
-| `1.2.2` | Thiết kế UI/UX & wireframe 7 màn hình | `1.1.4` | `SS` | `+2d` | Wireframe chạy song song sau khi có kết quả khảo sát bước đầu `2` ngày |
-| `1.2.3` | Thiết kế ERD & script khởi tạo PostgreSQL 15 | `1.2.1` | `FS` | `0` | ERD phụ thuộc mô hình thực thể trong SRS |
-| `1.2.4` | Chuẩn bị bộ mẫu JD (70) & CV ẩn danh (22 + lỗi) | `1.1.5` | `FS` | `0` | Thu thập & chuẩn hóa JD/CV sau khi duyệt điều kiện pháp lý (`R01`, `R03`) |
-| `1.2.5` | Đặc tả API Contract & prompt grounding schema | `1.2.1`, `1.2.3` | `FS` | `0` | Chốt API Contract & schema JSON sau khi có SRS & ERD |
-| `1.3.1` | Module trích xuất & chuẩn hóa CV (`M01`) | `1.2.4`, `1.2.5` | `FS` | `0` | Cần bộ mẫu CV và schema trích xuất JSON |
-| `1.3.2` | Xây dựng FastAPI core & Auth/Session (`M02`) | `1.2.3`, `1.2.5` | `FS` | `0` | Backend cần CSDL PostgreSQL & API Contract |
-| `1.3.3` | Quản lý hồ sơ & kho JD chuẩn hóa (`M03`) | `1.2.3`, `1.2.4` | `FS` | `0` | Kho JD cần bảng DB và bộ `70` JD chuẩn hóa |
-| `1.3.4` | Thuật toán đối chiếu CV–JD & Skill Gap (`M04`) | `1.3.1`, `1.3.3` | `FS` | `0` | Đối chiếu cần đầu ra text CV chuẩn hóa (`M01`) & kho JD (`M03`) |
-| `1.3.5` | Tích hợp LLM API & tư vấn có căn cứ (`M05`) | `1.3.2`, `1.3.4` | `FS` | `0` | AI grounding cần FastAPI core & kết quả đối chiếu CV–JD |
-| `1.3.6` | Xây dựng Frontend React 7 màn hình | `1.2.2`, `1.2.5` | `SS` | `+1d` | Dựng giao diện React song song sau khi chốt UI/UX & API Contract `1` ngày |
-| `1.3.7` | Tích hợp API Frontend–Backend & state | `1.3.2`, `1.3.6` | `FS` | `0` | Nối API cần cả FastAPI core và 7 màn hình React sẵn sàng |
-| `1.3.8` | Cơ chế fallback (rule-based / local demo) | `1.3.5` | `FS` | `0` | Fallback xử lý lỗi hạn mức làm sau luồng LLM chính (`M05`) |
-| `1.3.9` | Rà soát bảo mật cơ bản & xử lý lỗi (`M06`) | `1.3.7`, `1.3.8` | `FS` | `0` | Rà soát bảo mật, quyền xóa CV & lỗi sau khi nối đủ luồng |
-| `1.4.1` | Tùy chọn CR-01: Gợi ý lộ trình học tập | `1.3.5` | `FS` | `0` | `CR-01` mở rộng từ lõi tư vấn AI (`M05`) khi có CR duyệt |
-| `1.4.2` | Tùy chọn CR-02: Xuất báo cáo PDF/DOCX | `1.3.7` | `FS` | `0` | `CR-02` xuất dữ liệu sau khi luồng API FE–BE ổn định |
-| `1.4.3` | Tùy chọn CR-03: So sánh đa JD | `1.3.4` | `FS` | `0` | `CR-03` mở rộng từ thuật toán đối chiếu (`M04`) |
-| `1.4.4` | Tùy chọn CR-04: Tinh chỉnh giao diện tối | `1.3.6` | `FS` | `0` | `CR-04` tinh chỉnh theme sau khi hoàn tất 7 màn hình React |
-| `1.5.1` | Kiểm thử tích hợp & E2E toàn luồng | `1.3.9`, `1.4.1`, `1.4.2`, `1.4.3`, `1.4.4` | `FS` | `0` | Kiểm thử E2E sau khi khóa MVP (`M01–M06`) & các CR được duyệt |
-| `1.5.2` | Triển khai demo (Vercel/Render + Docker) | `1.5.1` | `FF` | `0` | Hoàn tất cấu hình môi trường demo đồng thời với chốt kiểm thử E2E |
-| `1.5.3` | Hoàn thiện báo cáo NCKH, slide & video | `1.5.1` | `SS` | `+2d` | Cập nhật số liệu thực nghiệm, slide & video demo sau khi chạy E2E `2` ngày |
-| `1.5.4` | Nghiệm thu nội bộ & bàn giao kho mã | `1.5.2`, `1.5.3` | `FS` | `0` | Nghiệm thu tổng thể và chốt hồ sơ bàn giao cuối cùng |
+| `1.1.1` | Thiết lập kho GitHub, danh sách nhóm và quy chuẩn Git | — *(Khởi đầu)* | `—` | `0` | Gói mở đầu dự án |
+| `1.1.2` | Xác định bối cảnh, mục tiêu SMART và stakeholders | `1.1.1` | `FS` | `FS 0d` | Bắt đầu sau khi chốt kho GitHub & quy chuẩn |
+| `1.1.3` | Xây dựng tuyên bố phạm vi, MoSCoW và tiêu chí nghiệm thu | `1.1.2` | `SS` | `SS+2d` | Song song hóa tuyên bố phạm vi sau khi khởi tạo bối cảnh 2 ngày |
+| `1.1.4` | Xây dựng WBS 3 cấp và từ điển WBS | `1.1.3` | `SS` | `SS+2d` | Phân rã WBS song song khi đã có khung MoSCoW bước đầu |
+| `1.1.5` | Xây dựng RACI và cơ chế kiểm soát phạm vi | `1.1.4` | `SS` | `SS+1d` | Lập RACI ngay sau khi có khung WBS 1 ngày |
+| `1.1.6` | Xây dựng quy trình kiểm soát thay đổi và biểu mẫu CR | `1.1.5` | `SS` | `SS+1d` | Xây dựng quy trình CR song song theo ma trận RACI |
+| `1.1.7` | Lập Gantt, Product Backlog, GitHub Projects và sổ rủi ro | `1.1.4`, `1.1.6` | `FF, SS` | `SS+2d`, `FF 0d` | Lập Gantt/Projects từ WBS & chốt cùng lúc hoàn tất CR |
+| `1.2.1` | Thiết kế kiến trúc logic 5 tầng, PostgreSQL và REST API | `1.1.4` | `FS` | `FS 0d` | Đặc tả kiến trúc & API dựa trên cây WBS 3 cấp |
+| `1.2.2` | Thiết kế luồng 5 bước và wireframe responsive | `1.1.3` | `FS` | `FS 0d` | Thiết kế wireframe dựa trên tuyên bố phạm vi & luồng MoSCoW |
+| `1.2.3` | Chuẩn hóa bộ JD minh họa (kèm nguồn và ngày cập nhật) | `1.1.5` | `FS` | `FS 0d` | Chuẩn hóa 70 JD theo ma trận vai trò & phạm vi dữ liệu |
+| `1.2.4` | Chuẩn bị bộ dữ liệu CV mẫu kiểm thử | `1.2.2` | `SS` | `SS+3d` | Chuẩn bị CV mẫu song song sau khi có luồng 5 bước 3 ngày |
+| `1.3.1` | Khởi tạo Backend FastAPI, PostgreSQL, .env và hạ tầng | `1.2.1` | `SS` | `SS+4d` | Dựng khung Backend song song sau khi chốt kiến trúc lõi 4 ngày |
+| `1.3.2` | [M01] Hồ sơ và tải CV | `1.3.1` | `FS` | `FS 0d` | Module M01 cần khung FastAPI & PostgreSQL |
+| `1.3.3` | [M02] Trích xuất nội dung CV | `1.2.4`, `1.3.1` | `FS` | `FS 0d` | Trích xuất CV cần bộ CV mẫu kiểm thử & hạ tầng Backend |
+| `1.3.4` | [M03] Danh sách, tìm/lọc và chi tiết JD | `1.2.3`, `1.3.1` | `FS` | `FS 0d` | Kho JD cần bộ 70 JD chuẩn hóa & hạ tầng Backend |
+| `1.3.5` | [M04] Đối chiếu CV–JD và gợi ý việc làm | `1.3.3`, `1.3.4` | `SS` | `SS+5d` | Đối chiếu CV–JD chạy gối đầu sau M02/M03 5 ngày |
+| `1.3.6` | [M05] AI tư vấn có căn cứ, rate limit & fallback | `1.3.5` | `SS` | `SS+7d` | AI grounding chạy gối đầu sau thuật toán đối chiếu 7 ngày |
+| `1.3.7` | [M06] Bảo vệ, kiểm soát truy cập và xóa CV | `1.3.2`, `1.3.4` | `FS` | `FS 0d` | Kiểm soát truy cập/xóa CV cần M01 & M03 |
+| `1.3.8` | Tích hợp Frontend Web responsive (React) luồng M01–M06 | `1.2.2`, `1.3.2`, `1.3.6` | `FF, FS, SS` | `FS 0d`, `SS+3d`, `FF+2d` | Frontend React nối luồng từ wireframe, M01 & hoàn tất cùng M05 (+2d) |
+| `1.4.1` | [Tùy chọn - Should] Skill Gaps (S01) & Lộ trình học tập (S02) | `1.3.6` | `FS` | `FS 0d` | Mở rộng S01–S02 qua CR sau khi lõi AI M05 ổn định |
+| `1.4.2` | [Tùy chọn - Should] Gợi ý sửa CV (S03) & Dashboard (S04) | `1.3.8` | `SS` | `SS+5d` | Mở rộng S03–S04 song song sau khi tích hợp FE–BE 5 ngày |
+| `1.4.3` | [Tùy chọn - Could] Tính năng nâng cao ưu tiên thấp (C01–C04) | `1.3.8` | `SS` | `SS+5d` | Mở rộng C01–C04 song song khi còn đệm nguồn lực |
+| `1.5.1` | Thiết kế bộ kịch bản kiểm thử (M01–M06, ca biên & lỗi) | `1.2.1`, `1.2.2` | `FS` | `FS 0d` | Thiết kế 48 test cases ngay sau khi chốt API & wireframe |
+| `1.5.2` | Thực thi kiểm thử, ghi nhận Pass/Fail và minh chứng (D05) | `1.3.8`, `1.4.1`, `1.4.2`, `1.4.3`, `1.5.1` | `FS` | `FS 0d` | Thực thi kiểm thử sau khi khóa MVP & các CR được duyệt |
+| `1.5.3` | Biên soạn tài liệu hướng dẫn sử dụng và vận hành (D06) | `1.3.8`, `1.5.2` | `SS` | `SS+7d`, `SS+2d` | Cập nhật hướng dẫn D06 song song sau khi chạy kiểm thử 2 ngày |
+| `1.5.4` | Rà soát đồng bộ hồ sơ, checklist GitHub và bàn giao | `1.5.2`, `1.5.3` | `FS` | `FS 0d` | Nghiệm thu tổng thể và chốt hồ sơ bàn giao cuối cùng |
 
 ### 2.3. Kiểm tra tính hợp lệ của mạng công việc (`DAG`)
+- [x] Đủ `26/26` gói WBS (`1.1.1`–`1.5.4`), `0` vòng lặp, `0` nút mồ côi (kiểm chứng topo sort Python).
 
-- [x] **Không tồn tại vòng lặp (`Cycle`):** Mạng đi một chiều từ `1.1.x` → `1.2.x` → `1.3.x` → `1.4.x` → `1.5.x`, không có chuỗi phụ thuộc khép kín.
-- [x] **Không tồn tại nút mồ côi:** Mọi gói (trừ gói khởi đầu `1.1.1`) đều có ít nhất 1 `Predecessor`; mọi gói (trừ gói kết thúc `1.5.4`) đều có ít nhất 1 `Successor`.
-- [x] **Giải trình đầy đủ `SS/FF` & `Lead/Lag`:** Đã nêu rõ căn cứ kỹ thuật cho `1.2.2` (`SS +2d`), `1.3.6` (`SS +1d`), `1.5.2` (`FF 0d`) và `1.5.3` (`SS +2d`).
-
-> **Xác nhận (`@phuonglinn`):** `[ ]` Đã rà soát Mục 1.1, PDM các gói `1.1.4`, `1.2.1`, `1.4.1`, `1.5.4` và tính hợp lệ DAG | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@phuonglinn`):** `[ ]` Đã rà soát bảng 26 gói WBS (`12h/w`), `HT-05` và PDM/DAG 24 tuần | Commit `[task04]`: `______` | Ngày: `__/__/2026`
