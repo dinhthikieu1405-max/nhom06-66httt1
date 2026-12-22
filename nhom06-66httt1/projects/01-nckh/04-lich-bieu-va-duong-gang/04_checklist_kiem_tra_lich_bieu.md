@@ -37,6 +37,7 @@
 | `S14` | 100% thành viên tham gia xây dựng/rà soát lịch biểu của mình và có ít nhất 01 commit mang mã `[task04]`. | [ ] | Đối chiếu bảng Mục 4 bên dưới sau khi 6/6 thành viên push |
 | `S15` | Không commit lên `main`, không sửa tệp gốc của kho lưu trữ, không đẩy tệp rác (`~$*`, `zip`, `build`). | [x] | Chỉ thao tác trên nhánh `nhom06-66httt1`, kiểm tra `git status` trước push |
 
+> **Xác nhận đối chiếu S01–S12 (`@hanguyen58`):** [ ] Đã điền minh chứng & kiểm tra chéo `01–03` | Commit `[task04]`: `________` | Ngày: `____/____/2026`
 ---
 
 ## 3. Nhật ký đối chiếu & kỷ luật Git (Bước 10.1–10.2)

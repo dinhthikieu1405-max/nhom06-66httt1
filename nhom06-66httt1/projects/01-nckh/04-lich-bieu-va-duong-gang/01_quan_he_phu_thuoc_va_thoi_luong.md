@@ -113,3 +113,5 @@
 - [x] **Không tồn tại vòng lặp (Cycle):** Mạng đi một chiều từ `1.1.x` → `1.2.x` → `1.3.x` → `1.4.x` → `1.5.x`.
 - [x] **Không tồn tại nút mồ côi:** `1.1.1` là nút khởi đầu, `1.5.4` là nút kết thúc; các gói trung gian đều có đủ tiền nhiệm và kế tiếp.
 - [x] **Giải trình SS/FF & Lead/Lag:** Đã ghi rõ cơ sở kỹ thuật cho `1.2.2` (`SS +2d`), `1.3.6` (`SS +1d`), `1.5.2` (`FF 0d`) và `1.5.3` (`SS +2d`).
+
+> **Xác nhận phần BA & PDM (`@phuonglinn`):** [ ] Đã rà soát `1.1.4`, `1.2.1`, `1.4.1`, `1.5.4` & DAG | Commit `[task04]`: `________` | Ngày: `____/____/2026`

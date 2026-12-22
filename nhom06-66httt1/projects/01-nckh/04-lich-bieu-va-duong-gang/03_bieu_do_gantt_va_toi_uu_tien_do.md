@@ -72,3 +72,36 @@ gantt
   1.5.2 Trien khai demo             :w152, 2026-12-10, 17d
   1.5.3 Bao cao, slide & video      :crit, w153, 2026-12-18, 19d
   1.5.4 Nghiem thu & ban giao       :crit, w154, after w153, 16d
+
+  ### 2.2. Bảng Schedule Baseline chốt cuối cùng (Bước 7.2)
+| Mã WBS | Issue # | Milestone | Phụ trách (R) | Start Date (offset) | Target Date (offset) | D (ngày) | Đường găng? |
+| :--- | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
+| `1.1.1` | `#1` | M1 | `@dinhthikieu1405-max` | Ngày `0` | Ngày `8` | `8` | Có |
+| `1.1.2` | `#2` | M1 | `@nho-nguyen11` | Ngày `8` | Ngày `19` | `11` | Không |
+| `1.1.3` | `#3` | M1 | `@dinhthikieu1405-max` | Ngày `8` | Ngày `16` | `8` | Không |
+| `1.1.4` | `#4` | M1 | `@phuonglinn` | Ngày `8` | Ngày `17` | `9` | Có |
+| `1.1.5` | `#5` | M1 | `@hanguyen58` | Ngày `17` | Ngày `27` | `10` | Có |
+| `1.2.1` | `#6` | M2 | `@phuonglinn` | Ngày `27` | Ngày `46` | `19` | Có |
+| `1.2.2` | `#7` | M2 | `@hanguyen58` | Ngày `10` | Ngày `28` | `18` | Không |
+| `1.2.3` | `#8` | M2 | `@Ralph6726` | Ngày `46` | Ngày `62` | `16` | Có |
+| `1.2.4` | `#9` | M2 | `@hanguyen58` | Ngày `27` | Ngày `46` | `19` | Không |
+| `1.2.5` | `#10` | M2 | `@Ralph6726` | Ngày `62` | Ngày `75` | `13` | Có |
+| `1.3.1` | `#11` | M3 | `@Ralph6726` | Ngày `75` | Ngày `84` | `9` | Có |
+| `1.3.2` | `#12` | M3 | `@Ralph6726` | Ngày `75` | Ngày `90` | `15` | Không |
+| `1.3.3` | `#13` | M3 | `@nho-nguyen11` | Ngày `62` | Ngày `76` | `14` | Không |
+| `1.3.4` | `#14` | M3 | `@Ralph6726` | Ngày `84` | Ngày `93` | `9` | Có |
+| `1.3.5` | `#15` | M3 | `@nho-nguyen11` | Ngày `93` | Ngày `102` | `9` | Có |
+| `1.3.6` | `#16` | M3 | `@truongquocthai-tlu` | Ngày `63` | Ngày `73` | `10` | Không |
+| `1.3.7` | `#17` | M3 | `@truongquocthai-tlu` | Ngày `90` | Ngày `104` | `14` | Không |
+| `1.3.8` | `#18` | M3 | `@nho-nguyen11` | Ngày `102` | Ngày `113` | `11` | Có |
+| `1.3.9` | `#19` | M3 | `@hanguyen58` | Ngày `113` | Ngày `126` | `13` | Có |
+| `1.4.1` | `#20` | M4 | `@phuonglinn` | Ngày `102` | Ngày `116` | `14` | Không |
+| `1.4.2` | `#21` | M4 | `@nho-nguyen11` | Ngày `104` | Ngày `117` | `13` | Không |
+| `1.4.3` | `#22` | M4 | `@dinhthikieu1405-max` | Ngày `93` | Ngày `105` | `12` | Không |
+| `1.4.4` | `#23` | M4 | `@truongquocthai-tlu` | Ngày `73` | Ngày `85` | `12` | Không |
+| `1.5.1` | `#24` | M5 | `@hanguyen58` | Ngày `126` | Ngày `137` | `11` | Có |
+| `1.5.2` | `#25` | M5 | `@Ralph6726` | Ngày `120` | Ngày `137` | `17` | Không |
+| `1.5.3` | `#26` | M5 | `@dinhthikieu1405-max` | Ngày `128` | Ngày `147` | `19` | Có |
+| `1.5.4` | `#27` | M5 | `@phuonglinn` | Ngày `147` | Ngày `163` | `16` | Có |
+
+> **Xác nhận Gantt & Frontend (`@truongquocthai-tlu`):** [ ] Đã đối chiếu Gantt & Issue `#16`, `#17`, `#23` | Commit `[task04]`: `________` | Ngày: `____/____/2026`
