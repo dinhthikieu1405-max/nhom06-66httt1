@@ -30,7 +30,7 @@
 | `S14` | 100% thành viên rà soát lại bản đồng bộ `12h/w` – `24` tuần và có commit `[task04]`. | `[ ]` | Bảng theo dõi bên dưới chờ 6/6 thành viên xác nhận. |
 | `S15` | Không commit lên `main`, không sửa tệp gốc, không đẩy tệp rác. | `[ ]` | Kiểm tra `git status` & `git diff --check` trước push *(PM chốt sau cùng)*. |
 
-> **Xác nhận (`@hanguyen58`):** `[x]` Đã rà soát lại `S01–S15` theo phương án `12h/w` – `24` tuần (`168` ngày) | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@hanguyen58`):** `[x]` Đã rà soát lại `S01–S15` theo phương án `12h/w` – `24` tuần (`168` ngày) | Commit `[task04]`: `1f56534` | Ngày: `23/12/2026`
 
 ---
 
