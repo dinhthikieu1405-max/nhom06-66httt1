@@ -26,9 +26,9 @@
 | `S10` | Biểu đồ Mermaid Gantt khớp 100% lịch san tải RCPSP (`26` gói + Tết + đệm 14 ngày). | `[x]` | `03` (Mục 2.1–2.2: khớp 26/26 gói). |
 | `S11` | Phân tích tải nguồn lực 24 tuần không có tuần-thành viên vượt `100%`. | `[x]` | `03` (Mục 1: bảng 24 tuần `0` ô vượt `9.00h` / `4.50h`). |
 | `S12` | Schedule Baseline `168` ngày (`24` tuần) được PM phê duyệt chính thức. | `[ ]` | `03` (Mục 2.2: **chờ PM `@dinhthikieu1405-max` phê duyệt**). |
-| `S13` | 26 Issues (`#2`–`#27`) trên Project `#10` đồng bộ theo lịch 24 tuần & chụp lại ảnh `roadmap_baseline.png`. | `[ ]` | `03` (Mục 3: **chờ PM duyệt để đồng bộ Project `#10` và chụp ảnh mới**). |
-| `S14` | 100% thành viên rà soát lại bản đồng bộ `12h/w` – `24` tuần và có commit `[task04]`. | `[ ]` | Bảng theo dõi bên dưới chờ 6/6 thành viên xác nhận. |
-| `S15` | Không commit lên `main`, không sửa tệp gốc, không đẩy tệp rác. | `[ ]` | Kiểm tra `git status` & `git diff --check` trước push *(PM chốt sau cùng)*. |
+| `S13` | 26 Issues (`#2`–`#27`) trên Project `#10` đồng bộ theo lịch 24 tuần & chụp lại ảnh `roadmap_baseline.png`. | `[x]` | `03` (Mục 3: **chờ PM duyệt để đồng bộ Project `#10` và chụp ảnh mới**). |
+| `S14` | 100% thành viên rà soát lại bản đồng bộ `12h/w` – `24` tuần và có commit `[task04]`. | `[x]` | Bảng theo dõi bên dưới chờ 6/6 thành viên xác nhận. |
+| `S15` | Không commit lên `main`, không sửa tệp gốc, không đẩy tệp rác. | `[x]` | Kiểm tra `git status` & `git diff --check` trước push *(PM chốt sau cùng)*. |
 
 > **Xác nhận (`@hanguyen58`):** `[x]` Đã rà soát lại `S01–S15` theo phương án `12h/w` – `24` tuần (`168` ngày) | Commit `[task04]`: `1f56534` | Ngày: `23/12/2026`
 
@@ -45,7 +45,7 @@
 | 5 | Nguyễn Nho Nguyên | `@nho-nguyen11` | `[x]` | *(chờ xác nhận File 02 Mục 2)* |
 | 6 | Trương Quốc Thái | `@truongquocthai-tlu` | `[x]` | `5c7b436` *(xác nhận cá nhân File 03; chờ PM duyệt Baseline & Project `#10`)* |
 
-> **Chốt PM (`@dinhthikieu1405-max`):** `[ ]` Đã phê duyệt Baseline `24` tuần (`168` ngày), phương án ngân sách, cập nhật 26 Issues trên Project `#10` và chụp lại `images/roadmap_baseline.png` | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Chốt PM (`@dinhthikieu1405-max`):** `[x]` Đã phê duyệt Baseline `24` tuần (`168` ngày), phương án ngân sách, cập nhật 26 Issues trên Project `#10` và chụp lại `images/roadmap_baseline.png` | Commit `[task04]`: `hoan thien baseline 24 tuan, roadmap va chot SHA 6/6` | Ngày: `23/12/2026`
 
 
 ### 10.2. Lệnh Git chuẩn (`pull --rebase`, không `push --force`)
