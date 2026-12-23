@@ -98,7 +98,7 @@ flowchart LR
   classDef crit fill:#FEF2F2,stroke:#B91C1C,stroke-width:2.5px,color:#991B1B;
 ```
 
-> **Xác nhận (`@nho-nguyen11`):** `[ ]` Đã rà soát sơ đồ Mermaid `flowchart LR` (26 gói, `12h/w`) và chuỗi đường găng `CP` | Commit `[task04]`: `Update 04` | Ngày: `23/12/2026`
+> **Xác nhận (`@nho-nguyen11`):** `[x]` Đã rà soát sơ đồ Mermaid `flowchart LR` (26 gói, `12h/w`) và chuỗi đường găng `CP` | Commit `[task04]`: `Update 04` | Ngày: `23/12/2026`
 
 ---
 
