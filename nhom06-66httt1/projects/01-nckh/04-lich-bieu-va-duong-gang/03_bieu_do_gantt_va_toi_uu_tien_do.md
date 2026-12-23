@@ -164,4 +164,4 @@ gantt
 > **Ảnh minh họa GitHub Projects `#10` Roadmap View (`@dinhthikieu1405-max` chụp lại sau khi đồng bộ 24 tuần):**
 > `![Roadmap Baseline 24 tuần trên GitHub Projects #10](./images/roadmap_baseline.png)`
 
-> **Xác nhận (`@truongquocthai-tlu`):** `[ ]` Đã đồng bộ phương án `12h/w` – `24 tuần` (`168` ngày), kiểm chứng tải `0` tuần vượt trần, Monte Carlo RCPSP `2.000` lần lặp và lập bảng ánh xạ 26 Issues (`#2`–`#27`) *(chờ Thái kiểm tra & PM phê duyệt trước khi commit)* | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@truongquocthai-tlu`):** `[x]` Đã đồng bộ phương án `12h/w` – `24 tuần` (`168` ngày), kiểm chứng tải `0` tuần vượt trần, Monte Carlo RCPSP `2.000` lần lặp và lập bảng ánh xạ 26 Issues (`#2`–`#27`) | Commit `[task04]`: `5c7b436` | Ngày: `23/12/2026`

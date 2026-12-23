@@ -43,7 +43,7 @@
 | 3 | Nguyễn Thị Hồng Hà | `@hanguyen58` | `[ ]` | *(chờ xác nhận File 04 & `Pair Work`)* |
 | 4 | Hoàng Ngọc Tú | `@Ralph6726` | `[ ]` | *(chờ xác nhận File 02 Mục 3)* |
 | 5 | Nguyễn Nho Nguyên | `@nho-nguyen11` | `[ ]` | *(chờ xác nhận File 02 Mục 2)* |
-| 6 | Trương Quốc Thái | `@truongquocthai-tlu` | `[ ]` | *(chờ kiểm tra & commit File 03)* |
+| 6 | Trương Quốc Thái | `@truongquocthai-tlu` | `[x]` | `5c7b436` *(xác nhận cá nhân File 03; chờ PM duyệt Baseline & Project `#10`)* |
 
 > **Chốt PM (`@dinhthikieu1405-max`):** `[ ]` Đã phê duyệt Baseline `24` tuần (`168` ngày), phương án ngân sách, cập nhật 26 Issues trên Project `#10` và chụp lại `images/roadmap_baseline.png` | Commit `[task04]`: `______` | Ngày: `__/__/2026`
 
