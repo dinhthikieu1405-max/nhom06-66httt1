@@ -38,11 +38,11 @@
 
 | STT | Họ và tên thành viên | GitHub username | Xác nhận bản `24` tuần? | Commit SHA / Link |
 | :-: | :--- | :--- | :---: | :--- |
-| 1 | Đinh Thị Kiều | `@dinhthikieu1405-max` | `[ ]` | *(PM duyệt Baseline 168d & Project #10)* |
+| 1 | Đinh Thị Kiều | `@dinhthikieu1405-max` | `[x]` | *(PM duyệt Baseline 168d & Project #10)* |
 | 2 | Nguyễn Phương Linh | `@phuonglinn` | `[x]` | *(chờ xác nhận File 01)* |
 | 3 | Nguyễn Thị Hồng Hà | `@hanguyen58` | `[x]` | *(xác nhận File 04 & `Pair Work`)* |
 | 4 | Hoàng Ngọc Tú | `@Ralph6726` | `[x]` | `835680f `*(xác nhận cá nhân File 02 Mục 3; chờ PM duyệt Baseline & Project `#10`)* |
-| 5 | Nguyễn Nho Nguyên | `@nho-nguyen11` | `[ ]` | *(chờ xác nhận File 02 Mục 2)* |
+| 5 | Nguyễn Nho Nguyên | `@nho-nguyen11` | `[x]` | *(chờ xác nhận File 02 Mục 2)* |
 | 6 | Trương Quốc Thái | `@truongquocthai-tlu` | `[x]` | `5c7b436` *(xác nhận cá nhân File 03; chờ PM duyệt Baseline & Project `#10`)* |
 
 > **Chốt PM (`@dinhthikieu1405-max`):** `[ ]` Đã phê duyệt Baseline `24` tuần (`168` ngày), phương án ngân sách, cập nhật 26 Issues trên Project `#10` và chụp lại `images/roadmap_baseline.png` | Commit `[task04]`: `______` | Ngày: `__/__/2026`
