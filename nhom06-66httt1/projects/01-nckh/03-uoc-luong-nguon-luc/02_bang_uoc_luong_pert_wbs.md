@@ -29,7 +29,7 @@
   - Mức tin cậy `99.73%`: $[E_{\text{tổng}} - 3\sigma_{\text{tổng}},\; E_{\text{tổng}} + 3\sigma_{\text{tổng}}] = [383.29,\; 452.05]\text{ giờ}$
 - **Quỹ dự phòng rủi ro (Contingency Reserve):** Tách riêng dòng dự phòng trong khoảng `10%–20%` của $E_{\text{tổng}}$; Nhóm 6 chọn tỷ lệ **`15%`** (`62.65 giờ`, tương đương `5.47 × sigma_tổng`), nên tổng nỗ lực kế hoạch là:
   $$E_{\text{kế hoạch}} = E_{\text{tổng}} + \text{Contingency Reserve} = 417.67 + 62.65 = 480.32\text{ giờ}$$
-  Mức này chiếm **`93.63%`** quỹ giờ khả dụng `513.00 giờ` của 6 thành viên trong 12 tuần (còn dư đệm an toàn **`32.68 giờ`**).
+  Mức này chiếm **`88.95%`** quỹ giờ khả dụng định mức `540.00 giờ` của 6 thành viên trong 12 tuần (`90.00h/người`, còn dư đệm an toàn **`59.68 giờ`**). *(Trong kịch bản giảm tải 4 tuần thi xuống `5.50h/tuần` ở Task 04, quỹ vận hành là `492.00 giờ`, vẫn dư **`11.68 giờ`**).*
 - **Quy tắc làm tròn & đồng bộ sang GitHub Project #10:**
   - Bảng PERT giữ **2 chữ số thập phân** cho $E_i$, $\sigma_i$ và $V_i$. Khi tổng hợp $\sum V_i$ theo Milestone và toàn dự án dùng giá trị chính xác chưa làm tròn ($\sum V_i = 131.22 \implies \sigma_{\text{tổng}} = 11.46\text{ giờ}$).
   - Khi cập nhật trường `Estimate` lên GitHub Project #10 (khớp bảng tải tại [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) Mục 5), dùng đúng giá trị `E` (2 chữ số thập phân); nếu trường giao diện chỉ nhận số nguyên thì quy tròn nửa lên (`round half up`) và giữ nguyên giá trị 2 chữ số thập phân trong tài liệu này.
@@ -98,8 +98,8 @@
 | **`1.5`** | Kiểm thử và bàn giao (`1.5.1`–`1.5.4`) | 4 | `32` | `44` | `66` | **`45.67`** | `9.22` | **`3.04`** | `10.93%` | Rủi ro trung bình; tập trung tại `1.5.2` (`2.33h`); bắt buộc (`D05`, `D06`, nghiệm thu) |
 | **`HT`** | 6 nhóm công việc ẩn bắt buộc (`HT-01`–`HT-05`) | 5 | `60` | `83` | `130` | **`87.00`** | `28.78` | **`5.36`** | `20.83%` | Rủi ro tập trung tại `HT-04` (`Bug Fixing`, $\sigma = 3.33\text{h}$, $V = 11.11$) |
 | **Tổng cơ sở** | **Baseline Effort (`100% In-Scope`)** | **31** | **`286`** | **`400`** | **`620`** | **`417.67`** | **`131.22`** | **`11.46`** | **`100.00%`** | *(Nỗ lực cốt lõi không tính `1.4.x`: `367.67 giờ`; nằm đúng dải `280–550h` đồ án Web+AI Agent)* |
-| **Dự phòng** | **Contingency Reserve (`15%`)** | — | — | — | — | **`62.65`** | — | — | *+15.00%* | **Căn cứ chọn `15%`:** Nằm giữa chuẩn `10%–20%`; mức `62.65h` tương đương `5.47 × sigma_tổng` (`11.46h`), đủ hấp thụ biến động nhóm `1.3`, `1.4`, `HT-04` mà vẫn giữ tổng kế hoạch dưới trần `513.00h` |
-| **Tổng kế hoạch** | **Baseline + Dự phòng (`15%`)** | **31** | — | — | — | **`480.32`** | — | — | — | **Đạt / Khả thi** so với quỹ `513.00 giờ` của Nhóm 6 trong 12 tuần (`93.63%`, còn dư `32.68h`) |
+| **Dự phòng** | **Contingency Reserve (`15%`)** | — | — | — | — | **`62.65`** | — | — | *+15.00%* | **Căn cứ chọn `15%`:** Nằm giữa chuẩn `10%–20%`; mức `62.65h` tương đương `5.47 × sigma_tổng` (`11.46h`), đủ hấp thụ biến động nhóm `1.3`, `1.4`, `HT-04` mà vẫn giữ tổng kế hoạch dưới trần `540.00h` |
+| **Tổng kế hoạch** | **Baseline + Dự phòng (`15%`)** | **31** | — | — | — | **`480.32`** | — | — | — | **Đạt / Khả thi** so với quỹ `540.00 giờ` của Nhóm 6 trong 12 tuần (`88.95%`, còn dư `59.68h`) |
 
 ### 3.1. Đối chiếu tỷ trọng giai đoạn với khung tham chiếu ISBSG & thực tế thị trường IT Việt Nam
 - **Phân tích & Thiết kế (`1.2` + `HT-02`):** `65.67h / 417.67h = 15.72%` $\rightarrow$ Nằm gọn trong khung chuẩn ISBSG (`15%–25%`).
@@ -112,17 +112,17 @@
 
 ## 4. Phân Tích Khoảng Tin Cậy Và Xác Suất Hoàn Thành 
 
-### 4.1. Khoảng tin cậy tổng nỗ lực dự án đối chiếu quỹ giờ khả dụng 12 tuần (`Available Hours = 513.00h`)
+### 4.1. Khoảng tin cậy tổng nỗ lực dự án đối chiếu quỹ giờ khả dụng 12 tuần (`Available Hours = 540.00h`)
 
-| Mức tin cậy | Công thức | Khoảng nỗ lực cơ sở (giờ) | Khoảng nỗ lực kèm dự phòng `15%` (`+62.65h`) | Đối chiếu quỹ giờ khả dụng (`513.00h`) | Kết luận khả thi |
+| Mức tin cậy | Công thức | Khoảng nỗ lực cơ sở (giờ) | Khoảng nỗ lực kèm dự phòng `15%` (`+62.65h`) | Đối chiếu quỹ giờ khả dụng (`540.00h`) | Kết luận khả thi |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| **`68.26%`** | $E_{\text{tổng}} \pm 1\sigma_{\text{tổng}}$ | **`[406.21, 429.13]`** | `[468.86, 491.78]` | Cận trên cơ sở thấp hơn `513.00h` là `83.87h` *(kèm dự phòng thấp hơn `21.22h`)* | **Đạt** |
-| **`95.45%`** | $E_{\text{tổng}} \pm 2\sigma_{\text{tổng}}$ | **`[394.75, 440.59]`** | `[457.40, 503.24]` | Cận trên cơ sở thấp hơn `513.00h` là `72.41h` *(kèm dự phòng thấp hơn `9.76h`)* | **Đạt** |
-| **`99.73%`** | $E_{\text{tổng}} \pm 3\sigma_{\text{tổng}}$ | **`[383.29, 452.05]`** | `[445.94, 514.70]` | Cận trên cơ sở thấp hơn `513.00h` là `60.95h` *(kèm dự phòng chạm ngưỡng `+1.70h` $\rightarrow$ khóa CR `1.4.x` nếu biến động cực đoan)* | **Đạt (có kiểm soát CR)** |
+| **`68.26%`** | $E_{\text{tổng}} \pm 1\sigma_{\text{tổng}}$ | **`[406.21, 429.13]`** | `[468.86, 491.78]` | Cận trên cơ sở thấp hơn `540.00h` là `110.87h` *(kèm dự phòng thấp hơn `48.22h`)* | **Đạt** |
+| **`95.45%`** | $E_{\text{tổng}} \pm 2\sigma_{\text{tổng}}$ | **`[394.75, 440.59]`** | `[457.40, 503.24]` | Cận trên cơ sở thấp hơn `540.00h` là `99.41h` *(kèm dự phòng thấp hơn `36.76h`)* | **Đạt** |
+| **`99.73%`** | $E_{\text{tổng}} \pm 3\sigma_{\text{tổng}}$ | **`[383.29, 452.05]`** | `[445.94, 514.70]` | Cận trên cơ sở thấp hơn `540.00h` là `87.95h` *(kèm dự phòng thấp hơn `25.30h`)* | **Đạt (an toàn)** |
 
-- **Chỉ số $Z$ theo năng lực quỹ giờ khả dụng (`513.00h`):**
-  - Không tính dự phòng ($E_{\text{tổng}} = 417.67\text{ h}$): $Z = \frac{513.00 - 417.67}{11.46} = +8.32 \implies P(X \le 513.00) > 99.99\%$.
-  - Tính cả dự phòng `15%` ($E_{\text{kế hoạch}} = 480.32\text{ h}$): $Z = \frac{513.00 - 480.32}{11.46} = +2.85 \implies P(X \le 513.00) = \mathbf{99.78\%}$ *(rất thực tế, phản ánh đúng vùng an toàn khi vẫn còn rào CR cho `1.4.x`)*.
+- **Chỉ số $Z$ theo năng lực quỹ giờ khả dụng (`540.00h` — `90.00h/người`):**
+  - Không tính dự phòng ($E_{\text{tổng}} = 417.67\text{ h}$): $Z = \frac{540.00 - 417.67}{11.46} = +10.67 \implies P(X \le 540.00) > 99.99\%$.
+  - Tính cả dự phòng `15%` ($E_{\text{kế hoạch}} = 480.32\text{ h}$): $Z = \frac{540.00 - 480.32}{11.46} = +5.21 \implies P(X \le 540.00) > 99.99\%$ *(lưu ý: đây là xác suất tổng nỗ lực so với quỹ định mức `540.00h`, chưa bao gồm ràng buộc phụ thuộc tuần và giảm tải tuần thi — xem mô phỏng Monte Carlo RCPSP tại Task 04)*.
 
 ### 4.2. Phân tích xác suất $Z$-score trên chuỗi phụ thuộc đường găng (PERT/CPM mở rộng)
 
@@ -152,11 +152,11 @@ Toàn bộ **12 mục** vượt ngưỡng cảnh báo rủi ro (`sigma >= 2.00` 
 | **`1.3.5`** | `[WBS 1.3.5]` *(Issue `M04` cũ)* | `20` | **`3.33`** | `11.11` | Độ chính xác thuật toán đối chiếu tách rõ yêu cầu phù hợp & thiếu minh chứng (`R02`) trên `22` CV × `70` JD. | Chuẩn hóa từ điển kỹ năng ở `1.2.3` (`D03`) & `HT-02`; Pair Work `Tú + Nguyên`; fallback đối chiếu rule-based làm baseline. |
 | **`1.3.6`** | `[WBS 1.3.6]` *(Issue `M05` cũ)* | `20` | **`3.33`** | `11.11` | Tinh chỉnh prompt grounding bám căn cứ CV–JD (`R02`), ẩn danh PII (`R03`), rate limit & xử lý lỗi timeout API AI (`R04`). | Viết prompt ràng buộc trích dẫn trực tiếp CV–JD; dựng mock lỗi API sớm; dự phòng `OpenAI API` (`<= 14 USD`) hoặc fallback theo `M04`. |
 | **`1.3.8`** | `[WBS 1.3.8]` | `24` | **`4.00`** | `16.00` | Dựng `7` màn hình React responsive, nối đủ 6 nhóm API `M01–M06`, hiển thị căn cứ, xác nhận xóa CV & 3 trạng thái tải/rỗng/lỗi (`SPOF` giao diện). | Tích hợp cuốn chiếu từng màn hình (`M01–M03` trước); Pair Work `Thái + Hà` rà UI/UX; kích hoạt `Backup` `@nho-nguyen11` (`React 3/5`) ở Tuần 7–8. |
-| **`1.4.1`** | `[WBS 1.4.1]` | `18` | **`3.00`** | `9.00` | Gói tùy chọn `S01–S02`: bất định ở logic phân tích kỹ năng thiếu và sinh lộ trình học tập trong giới hạn token API. | Giữ rào **Change Request (`05`)**: chỉ kích hoạt sau Tuần 9 khi `M01–M06` đạt 100% kiểm thử; hoãn (`Deferred`) nếu chạm trần `513.00h`. |
-| **`1.4.2`** | `[WBS 1.4.2]` | `18` | **`3.00`** | `9.00` | Gói tùy chọn `S03–S04`: kiểm soát gợi ý sửa CV không bịa đặt/không ghi đè bản gốc và thêm màn hình dashboard theo dõi. | Tách dữ liệu bản gốc và bản gợi ý; giữ rào CR (`05`); chỉ mở trong Tuần 10–11 nếu toàn đội nằm trong vùng tải `<= 85%`. |
-| **`1.4.3`** | `[WBS 1.4.3]` | `20` | **`3.33`** | `11.11` | Gói tùy chọn `C01–C04`: phạm vi mở rộng rộng nhất, dễ phân tán nhân lực cuối kỳ và tiêu tốn token AI. | Phân tách tải sau cân bằng (`Hà 7.33h`, `Kiều 5.00h`, `Nguyên 5.00h`) ở Tuần 10–11; chỉ mở `C04` (thống kê JD không tốn AI) hoặc hoãn qua CR. |
+| **`1.4.1`** | `[WBS 1.4.1]` | `18` | **`3.00`** | `9.00` | Gói tùy chọn `S01–S02`: bất định ở logic phân tích kỹ năng thiếu và sinh lộ trình học tập trong giới hạn token API. | Giữ rào **Change Request (`05`)**: chỉ kích hoạt khi `M01–M06` đạt 100% kiểm thử; hoãn (`Deferred`) nếu chạm trần `540.00h` / trễ hạn Tuần 12. |
+| **`1.4.2`** | `[WBS 1.4.2]` | `18` | **`3.00`** | `9.00` | Gói tùy chọn `S03–S04`: kiểm soát gợi ý sửa CV không bịa đặt/không ghi đè bản gốc và thêm màn hình dashboard theo dõi. | Tách dữ liệu bản gốc và bản gợi ý; giữ rào CR (`05`); chỉ mở trong Tuần 8–10 nếu toàn đội nằm trong vùng tải `<= 85%`. |
+| **`1.4.3`** | `[WBS 1.4.3]` | `20` | **`3.33`** | `11.11` | Gói tùy chọn `C01–C04`: phạm vi mở rộng rộng nhất, dễ phân tán nhân lực cuối kỳ và tiêu tốn token AI. | `Pair Work` `Tú + Kiều` trong Tuần 8–10; chỉ mở `C04` (thống kê JD không tốn AI) hoặc hoãn qua CR nếu có nguy cơ trễ `84` ngày. |
 | **`1.5.2`** | `[WBS 1.5.2]` | `14` | **`2.33`** | `5.44` | Khối lượng chạy `48` test cases trên `22` CV × `70` JD và đánh giá chất lượng câu trả lời tư vấn AI. | Kiểm thử cuốn chiếu cuối mỗi Sprint; tự động hóa test API bằng `pytest` để dồn thời gian kiểm tra tư vấn AI. |
-| **`HT-01`** | *Không tách Issue* | `12` | **`2.00`** | `4.00` | Điều phối liên tục 12 tuần (6 Sprint), kiểm soát rào CR trên quỹ `513.00h` và cập nhật tiến độ 6 thành viên. | Duy trì họp cố định `1.25h/tuần` và cập nhật bảng Kanban GitHub Project #10 theo từng Sprint 2 tuần. |
+| **`HT-01`** | *Không tách Issue* | `12` | **`2.00`** | `4.00` | Điều phối liên tục 12 tuần (6 Sprint), kiểm soát rào CR trên quỹ `540.00h` và cập nhật tiến độ 6 thành viên. | Duy trì họp cố định `1.25h/tuần` và cập nhật bảng Kanban GitHub Project #10 theo từng Sprint 2 tuần. |
 | **`HT-03`** | *Gắn `1.3.x`* | `14` | **`2.33`** | `5.44` | Ghép nối liên tầng React–FastAPI–PostgreSQL–AI API và xử lý xung đột Git trên nhánh `nhom06-66httt1`. | Áp dụng quy chuẩn nhánh/PR chặt chẽ từ `1.1.1`; tích hợp liên tục cuối mỗi Sprint thay vì dồn cuối kỳ. |
 | **`HT-04`** | *Gắn `1.5.2`* | `20` | **`3.33`** | `11.11` | Phụ thuộc số lỗi thực tế phát sinh sau `48` test cases `1.5.2` (CORS, PDF scan/hỏng `M02`, timeout/fallback AI `M05`) và sửa tài liệu sau test. | Trích quỹ dự phòng `15%` (`62.65h`) nếu vượt `21.33h`; chia đôi bug Backend (`Tú/Nguyên`) và UI (`Thái`). |
 | **`HT-05`** | *Gắn `1.5.4`* | `14` | **`2.33`** | `5.44` | Tổng hợp báo cáo NCKH đầy đủ (~35–40 trang), làm slide, quay video demo và tập dượt bảo vệ cuối kỳ. | Cuốn chiếu viết báo cáo từng chương ngay sau mỗi Sprint; chốt bản nháp báo cáo ở Tuần 10. |
@@ -180,7 +180,7 @@ Toàn bộ **12 mục** vượt ngưỡng cảnh báo rủi ro (`sigma >= 2.00` 
 | **Dự phòng (`15%`)** | Contingency Reserve (`62.65` giờ + chi phí trực tiếp) | `15%` | Tỷ lệ | `15% × Baseline` | **`3.834.030`** | **`0 – 75.000`** | |
 | **TỔNG DỰ TOÁN** | | | | | **`29.394.230`** | **`0 – 575.000`** | |
 
-> **Phương án dự phòng chi phí khi hết Free Tier / Quota (24 tuần):** Tách riêng trong Kịch bản chính `2C`: API AI = **`402.500 VNĐ`** (`350.000` + `52.500` dự phòng) và In ấn = **`172.500 VNĐ`** (`150.000` + `22.500` dự phòng), tổng **`575.000 VNĐ`**. Chi tiết bảng 9 cột và các kịch bản `1`, `2A–2C`, `3–5` xem tại [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) Mục `4.1`–`4.2`.
+> **Phương án dự phòng chi phí khi hết Free Tier / Quota (12 tuần):** Tách riêng trong Kịch bản chính `2C`: API AI = **`402.500 VNĐ`** (`350.000` + `52.500` dự phòng) và In ấn = **`172.500 VNĐ`** (`150.000` + `22.500` dự phòng), tổng **`575.000 VNĐ`**. Chi tiết bảng 9 cột và các kịch bản `1`, `2A–2C`, `3–5` (khung `12` tuần) xem tại [01_co_cau_va_nang_luc_nguon_luc.md](./01_co_cau_va_nang_luc_nguon_luc.md) Mục `4.1`–`4.2`.
 
 ---
 
@@ -195,6 +195,6 @@ Toàn bộ **12 mục** vượt ngưỡng cảnh báo rủi ro (`sigma >= 2.00` 
 | **`P05`** | `[x]` | 100% dòng có `Basis of Estimates` định lượng, kiểm chứng được. | Mục 2: cột cuối mọi dòng ghi rõ số màn hình, endpoint, bảng ERD, số lượng `70` JD / `22` CV, `48` test case, 12 buổi họp & xác nhận `@username`. |
 | **`P06`** | `[x]` | Có bảng tổng hợp Bottom-Up theo từng Milestone (WBS Cấp 2) và cấp toàn dự án khớp số học. | Mục 3: tổng hợp 5 giai đoạn `1.1`–`1.5` + `HT` (`SUM O = 286`, `SUM M = 400`, `SUM P = 620`, `SUM E = 417.67h`) và đối chiếu ISBSG tại Mục 3.1. |
 | **`P07`** | `[x]` | Tính đúng độ lệch chuẩn hợp nhất $\sigma_{\text{tổng}} = \sqrt{\sum V_i}$ (không cộng tuyến tính $\sigma_i$). | Mục 3: có cột `Tổng phương sai ∑Vᵢ` (`131.22`) và `σ_nhóm = √(∑Vᵢ)` cho từng Milestone (`1.73`–`7.20`) và toàn dự án (`11.46h`). |
-| **`P08`** | `[x]` | Tách riêng dòng `Contingency Reserve` trong khoảng `10%–20%` và giải thích căn cứ chọn tỷ lệ. | Mục 3 & Mục 6.1: tách riêng dòng `15% = 62.65h` (`3.834.030 VNĐ`), giải thích căn cứ `~5.47 × σ_tổng` và giữ tổng kế hoạch dưới trần `513.00h`. |
+| **`P08`** | `[x]` | Tách riêng dòng `Contingency Reserve` trong khoảng `10%–20%` và giải thích căn cứ chọn tỷ lệ. | Mục 3 & Mục 6.1: tách riêng dòng `15% = 62.65h` (`3.834.030 VNĐ`), giải thích căn cứ `~5.47 × σ_tổng` và giữ tổng kế hoạch dưới trần `540.00h`. |
 | **`P09`** | `[x]` | Đánh dấu cảnh báo và đề xuất biện pháp giảm thiểu cho các gói có $\sigma$ lớn. | Mục 2 & Mục 5: gắn cờ `[!] Cao` và bảng phân tích/giảm thiểu chi tiết cho đủ 12 mục có $\sigma \ge 2.00\text{h}$ (`P - O >= 12h`). |
-| **`P10`** | `[x]` | Giá trị `E` sau quy tròn khớp với trường `Estimate` trên GitHub Projects và bảng tải tại `03_danh_gia_va_can_bang_nguon_luc.md`. | Mục 1 & Mục 3: `417.67h` (`330.67h` WBS + `87.00h` HT) khớp 100% với bảng tải 12 tuần (`513.00h`) và bảng đồng bộ Project #10 tại `03_danh_gia_va_can_bang_nguon_luc.md`. |
+| **`P10`** | `[x]` | Giá trị `E` sau quy tròn khớp với trường `Estimate` trên GitHub Projects và bảng tải tại `03_danh_gia_va_can_bang_nguon_luc.md`. | Mục 1 & Mục 3: `417.67h` (`330.67h` WBS + `87.00h` HT) khớp 100% với bảng tải 12 tuần (`540.00h`) và bảng đồng bộ Project #10 tại `03_danh_gia_va_can_bang_nguon_luc.md`. |

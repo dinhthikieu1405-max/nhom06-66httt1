@@ -17,7 +17,7 @@
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
 - **Định hướng sản phẩm MVP:** Hệ thống web responsive hỗ trợ sinh viên năm cuối và mới ra trường theo luồng `Hồ sơ/CV (M01–M02) → Tìm và lọc JD (M03) → Đối chiếu CV–JD (M04) → AI tư vấn có căn cứ (M05) → Kiểm soát truy cập và xóa CV (M06)`.
 - **Mục tiêu TH2:** Ánh xạ phạm vi và quản trị công việc từ hồ sơ Task 01 lên GitHub Projects #10 và repository `nhom06-66httt1` *(không yêu cầu triển khai toàn bộ MVP trước hạn TH2)*.
-- **Đồng bộ lịch biểu 24 tuần (`22/12/2026`):** Giữ nguyên ánh xạ **26 gói WBS (`#2`–`#27`)**; Issue `#1` (`[S01]`) là Issue cũ trước khi chốt 26 WBS nên nằm ngoài danh sách 26 gói. Khung thời gian trên Project `#10` sẽ đồng bộ sang **24 tuần (`05/10/2026 – 22/03/2027`)** sau khi Nhóm trưởng phê duyệt Baseline tại Task 04.
+- **Đồng bộ lịch biểu 12 tuần (`6` Sprint × `2` tuần):** Giữ nguyên ánh xạ **26 gói WBS (`#2`–`#27`)**; Issue `#1` (`[S01]`) là Issue cũ trước khi chốt 26 WBS nên nằm ngoài danh sách 26 gói. Khung thời gian trên Project `#10` đồng bộ theo **12 tuần (`84` ngày: `05/10/2026 – 28/12/2026`, `6` Sprint)** sau khi Nhóm trưởng phê duyệt Baseline tại Task 04.
 
 ### 1.2. Tài liệu nguồn Baseline (Task 01)
 - **Tổng quan & Mục tiêu SMART (`OBJ-01`–`OBJ-05`):** [01_tong_quan_va_muc_tieu.md](../01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md)

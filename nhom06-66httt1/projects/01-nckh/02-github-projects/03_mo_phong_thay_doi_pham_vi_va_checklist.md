@@ -24,6 +24,8 @@
 
 *(Quy tắc gán `Assignees`: chọn đúng username của người `R` đã xác nhận từ tài khoản thật/danh sách cộng tác viên, không tự đoán username; có thể gán nhiều `R`; Kiều là `A` điều phối nên không cần gán vào mọi Issue).*
 
+*(Ghi chú kiểm soát trung thực: các ô `[...]` dưới đây được giữ trống theo quy tắc không điền số giả. Danh sách 4 nhóm ô trống thực tế nhóm phải tự điền trước khi nộp: (1) Thời điểm chụp minh chứng `[DD/MM/YYYY – HH:MM]`; (2) Quyết định triển khai `D04`; (3) Bảng đếm `Status` 5 cột (`Backlog`, `Ready`, `In progress`, `In review`, `Done`, tổng `.../26`); (4) Ảnh/ghi chú vị trí thực tế 6 Issue cũ `M01–M06` tại Minh chứng 02 và mục 1.1 tệp `02`.)*
+
 ### 1.2. Thống kê tiến độ thực tế tại thời điểm chụp minh chứng
 - **Thời điểm ghi nhận số liệu:** `[DD/MM/YYYY – HH:MM]`
 - **Quyết định đối với `D04` (Giai đoạn `1.3`):** `[Ghi rõ: Thực hiện có điều kiện D04 / Chưa kích hoạt D04 — nếu không làm D04, giữ 1.3.x ở dạng kế hoạch có điều kiện và chuyển 1.5.1–1.5.2 sang rà soát tài liệu thiết kế]`

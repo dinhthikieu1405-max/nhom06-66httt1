@@ -322,7 +322,7 @@ Tuân thủ [README.md](../../../../README.md) của kho lưu trữ:
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Mô tả ngắn gọn thay đổi | Mức độ | Hạng mục MoSCoW / WBS | Quyết định | Phiên bản sau cập nhật | Ghi chú |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **`CR-001`** | `22/12/2026` | Đinh Thị Kiều (`PM`) & Trương Quốc Thái (`Scope Lead`) | Điều chỉnh Baseline tiến độ từ `12` tuần (`84` ngày) sang **`24` tuần (`168` ngày: `05/10/2026 – 22/03/2027`)** và nâng cam kết nguồn lực từ `9.5h` lên **`12.0h/người/tuần`** (`9.00h` hữu dụng); giữ nguyên `26` WBS + `5 HT` (`417.67h`) và ngân sách chính `29.394.230 VNĐ` (`0–575.000 VNĐ` thực chi). | **Mức 2 – Trung bình** *(lịch biểu & nguồn lực, không đổi phạm vi)* | Toàn bộ `26` gói WBS (`1.1.1`–`1.5.4`), `OBJ-05` | **PM đã duyệt hướng điều chỉnh; đang chờ 6/6 thành viên xác nhận cuối & đồng bộ Project `#10`** | `v0.4` *(dự kiến)* | Đóng CR sau khi 6/6 thành viên commit và cập nhật Project `#10` |
+| **`CR-001`** | `22/12/2026` | Đinh Thị Kiều (`PM`) & Trương Quốc Thái (`Scope Lead`) | Ghi nhận rà soát khung lịch biểu: **giữ nguyên Baseline 12 tuần (`84` ngày: `05/10/2026 – 28/12/2026`, `6` Sprint × `2` tuần)**, chuẩn hóa quỹ giờ định mức **`90.00h/người` (tổng `540.00h`)** kèm giảm tải tuần thi (`W5–W6`, `W11–W12`: `5.50h/tuần`); giữ nguyên `26` WBS + `5 HT` (`417.67h`) và ngân sách chính `29.394.230 VNĐ` (`0–575.000 VNĐ` thực chi). | **Mức 2 – Trung bình** *(chuẩn hóa lịch biểu & nguồn lực 12 tuần, không đổi phạm vi)* | Toàn bộ `26` gói WBS (`1.1.1`–`1.5.4`), `OBJ-05` | **Đã đồng bộ tài liệu 12 tuần; chờ PM duyệt cuối, 6/6 thành viên xác nhận & cập nhật Project `#10`** | `v0.4` *(dự kiến)* | Đóng CR sau khi 6/6 thành viên xác nhận và cập nhật Project `#10` |
 
 ### 7.4. Bảng Lịch sử phiên bản tài liệu (Document Version History)
 
@@ -362,6 +362,6 @@ Bộ tài liệu TH1 nằm tại thư mục thực hành cục bộ `2 TH1 - Ant
 
 - [x] Rà soát và thống nhất ranh giới phân công giữa `04_raci_va_kiem_soat_pham_vi.md` (Nguyên) và `05_kiem_soat_thay_doi_pham_vi.md` (Thái) ở mức bản nháp.
 - [x] Điền đồng bộ mã **Mục tiêu SMART (`OBJ-01`–`OBJ-05`)**, **Sản phẩm bàn giao (`D01`–`D06`)**, **Mã gói công việc WBS (`1.1.1`–`1.5.4`)** và đồng bộ **RACI 6 bước CR** từ `01`–`04`.
-- [ ] Các thành viên xử lý các điểm rà soát liên tài liệu còn lại (sửa liên kết `danhsachnhom.md` ở `02`, bỏ ghi chú `[CẦN ĐỐI CHIẾU]` ở `03`, cập nhật tham chiếu dòng/bảng sau `v0.3` ở `04`, bổ sung `05` và bỏ `MySQL/MongoDB` ở `danhsachnhom.md` và `01`).
+- [ ] Các thành viên xử lý các điểm rà soát liên tài liệu còn lại *(đã hoàn tất: dọn thẻ `[CẦN ĐỐI CHIẾU]` ở `03` và làm rõ stack mặc định `React + FastAPI + PostgreSQL` ở `01`; còn lại: cập nhật tham chiếu dòng/bảng sau `v0.3` ở `04`, bổ sung `05` và bỏ `MySQL/MongoDB` ở `danhsachnhom.md`)*.
 - [ ] Nhóm 6 biểu quyết chốt các mục đang gắn nhãn `[Đề xuất – cần nhóm xác nhận]`: phân cấp thẩm quyền CCB (`4/6`), khung thời gian xử lý CR (`24h / 48h / 72h`), kênh gửi/duyệt CR chính thức và quy ước phiên bản `vX.Y`.
 - [ ] Kiều (`PM`) & Thái (`QA`) kiểm tra chéo lần cuối và xác nhận thời điểm chốt **Scope Baseline `v1.0`** của Task 01.

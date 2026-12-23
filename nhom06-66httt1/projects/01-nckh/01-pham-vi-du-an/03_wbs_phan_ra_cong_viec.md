@@ -146,21 +146,26 @@ Tài liệu này phân rã toàn bộ phạm vi đã thống nhất thành các 
 | **Must** | `M04` | Đối chiếu CV–JD, gợi ý việc làm có minh chứng | `1.3.5`, `1.5.1`–`1.5.2` |
 | **Must** | `M05` | AI tư vấn có căn cứ | `1.3.6`, `1.5.1`–`1.5.2` |
 | **Must** | `M06` | Bảo vệ, kiểm soát truy cập, xóa CV | `1.2.4`, `1.3.7`, `1.5.1`–`1.5.2` |
-| **Should** | `S01`–`S02` | Khoảng trống kỹ năng; lộ trình học tập | `1.4.1` `[Tùy chọn có điều kiện]` |
-| **Should** | `S03`–`S04` | Chỉnh sửa CV có duyệt; theo dõi ứng tuyển/Dashboard | `1.4.2` `[Tùy chọn có điều kiện]` |
-| **Could** | `C01`–`C04` | Tính năng nâng cao ưu tiên thấp | `1.4.3` `[Tùy chọn có điều kiện]` |
-| **Won't** | `W01`–`W04` | Tự động gửi CV; sàn tuyển dụng hoàn chỉnh; app di động riêng; tự huấn luyện LLM | *Không có gói WBS (ngoài phạm vi)* |
+| **Should** | `S01`–`S02` | Phân tích khoảng trống kỹ năng chi tiết (`S01`); Lộ trình học tập (`S02`) | `1.4.1` `[Tùy chọn có điều kiện]` |
+| **Should** | `S03`–`S04` | Gợi ý chỉnh sửa CV (`S03`); Theo dõi ứng tuyển và dashboard (`S04`) | `1.4.2` `[Tùy chọn có điều kiện]` |
+| **Could** | `C01` | Phỏng vấn thử bằng AI | `1.4.3` `[Tùy chọn có điều kiện]` |
+| **Could** | `C02` | Gợi ý thư ứng tuyển | `1.4.3` `[Tùy chọn có điều kiện]` |
+| **Could** | `C03` | Thông báo việc làm | `1.4.3` `[Tùy chọn có điều kiện]` |
+| **Could** | `C04` | Thống kê xu hướng tuyển dụng | `1.4.3` `[Tùy chọn có điều kiện]` |
+| **Won't** | `W01`–`W04` | Tự động gửi CV; Sàn tuyển dụng hoàn chỉnh; App di động riêng; Huấn luyện LLM từ đầu | *Không có gói WBS (ngoài phạm vi)* |
 
-> `[CẦN ĐỐI CHIẾU TH1-02]` Tên chi tiết `C01–C04` và việc `S01`–`S04` gom theo cặp ở `1.4.1`–`1.4.2` cần khớp bảng 18 mã của tab 02 TH1 và file `02`.
+> **Đã đối chiếu khớp với [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md):** Toàn bộ **18 mã MoSCoW** (`M01–M06`, `S01–S04`, `C01–C04`, `W01–W04`) khớp tên gọi 1-1 với tệp `02`; việc gom cặp `S01–S02` (`1.4.1`), `S03–S04` (`1.4.2`) và nhóm `C01–C04` (`1.4.3`) là cấu trúc quản lý gọn cho nhóm gói tùy chọn có điều kiện kích hoạt qua Change Request.
 
 ### 4.2. Đối chiếu deliverable
 
-| Deliverable | Gói WBS | Ghi chú |
-| :---: | :--- | :--- |
-| `D01`–`D03` | `1.1.1`–`1.1.7`, `1.2.1`–`1.2.4` | `[CẦN ĐỐI CHIẾU file 02]` Tên và mã từng deliverable theo bảng deliverables của Hà |
-| `D04` | `1.3.1`–`1.3.8` | Sản phẩm MVP; chỉ làm nếu được yêu cầu |
-| `D05` | `1.5.1`–`1.5.2` | Kịch bản kiểm thử và minh chứng quan sát được |
-| `D06` | `1.5.3` | Hướng dẫn sử dụng và cấu hình |
+| Deliverable | Tên sản phẩm bàn giao *(khớp 1-1 tệp `02`)* | Gói WBS | Ghi chú |
+| :---: | :--- | :--- | :--- |
+| **`D01`** | Bộ tài liệu khởi tạo, mục tiêu & tuyên bố phạm vi | `1.1.2`, `1.1.3` | Tài liệu `01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md` (baseline). |
+| **`D02`** | Danh mục hồ sơ quản lý dự án | `1.1.1`, `1.1.4`–`1.1.7`, `1.5.4` | Gồm `danhsachnhom.md`, `03`–`05`, Gantt, Risk Register `R01–R04`, Product Backlog/GitHub Projects. |
+| **`D03`** | Bộ dữ liệu JD minh họa | `1.2.3` *(phối hợp nền `1.2.1`, `1.2.2`, `1.2.4`)* | Kèm nguồn dữ liệu & ngày cập nhật (`R01`); `1.2.4` là bộ CV mẫu ẩn danh phục vụ kiểm thử (`R03`). |
+| **`D04`** | Nguyên mẫu Web / MVP CareerPath AI | `1.3.1`–`1.3.8` | Chỉ triển khai nếu được yêu cầu trong học phần. |
+| **`D05`** | Kịch bản và báo cáo kiểm thử | `1.5.1`–`1.5.2` | Test cases và minh chứng quan sát được (Pass/Fail) cho `M01–M06` và ca biên/lỗi. |
+| **`D06`** | Tài liệu hướng dẫn sử dụng | `1.5.3` | Hướng dẫn thao tác người dùng và cấu hình vận hành (khi có `D04`). |
 
 ### 4.3. Đối chiếu rủi ro chính
 
@@ -178,7 +183,7 @@ Tài liệu này phân rã toàn bộ phạm vi đã thống nhất thành các 
 - [ ] Có tối thiểu 3 cấp; mọi gói cấp cuối (26 gói) đều có dòng trong Từ điển WBS.
 - [ ] Phạm vi WBS khớp file `02`: không có gói ngoài `M01–M06` và `Should/Could` được duyệt; `W01–W04` không xuất hiện thành gói.
 - [ ] Gói tùy chọn được ghi rõ (`1.3.x` nếu làm `D04`; `1.4.x` qua CR).
-- [ ] **Đối chiếu với Hà (`02`):** Khớp 18 mã MoSCoW, tên `C01–C04` và mã `D01–D06`.
+- [x] **Đối chiếu với Hà (`02`):** Đã khớp 18 mã MoSCoW, tên chi tiết `C01–C04` và bảng `D01–D06` (đã dọn sạch thẻ `[CẦN ĐỐI CHIẾU ...]`).
 - [ ] **Đối chiếu với Linh (`01`):** Gói `1.1.2` khớp mục tiêu SMART và chỉ số.
 - [ ] **Thống nhất với Nguyên (`04`):** Khóa chính thức bộ 26 mã `1.1.1`–`1.5.4` trước khi chốt RACI.
 - [ ] **Thống nhất với Thái (`05`):** Mã WBS trong biểu mẫu CR và Change Log khớp file này.

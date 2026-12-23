@@ -41,7 +41,7 @@ Dự án tập trung hoàn thành phiên bản **MVP web** đáp ứng 6 hạng 
 | **OBJ-04** | Tích hợp AI tư vấn nghề nghiệp có căn cứ và kiểm soát bảo mật dữ liệu CV (`M05`, `M06`). | Phản hồi tư vấn AI bám sát căn cứ CV–JD, có xử lý lỗi API và không tự động gửi CV; cho phép kiểm soát truy cập và xóa CV cùng dữ liệu liên quan. | Kiểm thử phản hồi mẫu, giả lập lỗi dịch vụ AI API và chạy ca kiểm thử phân quyền/xóa dữ liệu CV. | Hoàn thành trong giai đoạn 1.3 trước kiểm thử tổng thể (1.5) nếu triển khai D04 |
 | **OBJ-05** | Hoàn thiện nguyên mẫu/MVP và tài liệu nghiệm thu phục vụ báo cáo học phần. | Hoàn tất `6/6` hạng mục `Must have` (`M01`–`M06`), kèm bộ JD minh họa, kịch bản kiểm thử và tài liệu hướng dẫn sử dụng. | Demo vận hành luồng nghiệp vụ đầy đủ (`CV -> Lọc JD -> Đối chiếu -> Tư vấn -> Xóa CV`) và nghiệm thu với giảng viên. | Hoàn thành trong giai đoạn 1.5, trước buổi nghiệm thu cuối kỳ học phần CSE392 |
 
-> **Ghi chú cập nhật khung thời gian (`22/12/2026`):** Theo góp ý của giảng viên và thống nhất của Nhóm trưởng (`@dinhthikieu1405-max`), khung lịch biểu dự án được điều chỉnh từ **12 tuần** (`84` ngày) sang **24 tuần** (`168` ngày: `05/10/2026 – 22/03/2027`, tính đủ `2` tuần nghỉ Tết Đinh Mùi `01/02–14/02/2027` và `2` kỳ thi). Toàn bộ mục tiêu `OBJ-01`–`OBJ-05`, `18` mã MoSCoW và `26` gói WBS giữ nguyên không thay đổi phạm vi.
+> **Ghi chú khung thời gian:** Toàn bộ mục tiêu `OBJ-01`–`OBJ-05`, `18` mã MoSCoW và `26` gói WBS được lập kế hoạch đồng bộ trên khung **12 tuần (`84` ngày: `05/10/2026 – 28/12/2026`, `6` Sprint × `2` tuần)** để khớp với bộ hồ sơ ước lượng nguồn lực (`03`) và lịch biểu CPM/RCPSP (`04`).
 
 ---
 
@@ -58,7 +58,7 @@ Hệ thống web responsive **CAREERPATH AI** vận hành theo luồng nghiệp 
   4. `M04` – Đối chiếu CV–JD và gợi ý việc làm phù hợp kèm minh chứng.
   5. `M05` – AI tư vấn nghề nghiệp dựa trên căn cứ CV–JD (có giới hạn lượt gọi/chi phí API, không tự ứng tuyển).
   6. `M06` – Bảo vệ quyền truy cập và xóa dữ liệu CV theo chính sách.
-- **Định hướng công nghệ dự kiến:** Frontend `React` (hoặc `Flutter Web` nếu có yêu cầu bắt buộc), Backend `Python / FastAPI`, CSDL `PostgreSQL`, trích xuất CV bằng `PyMuPDF` & `python-docx`, tích hợp AI qua `Gemini API` hoặc `OpenAI API`.
+- **Định hướng công nghệ dự kiến (mặc định):** Frontend **`React`** (web responsive — **không** mặc định sử dụng `Flutter Web`; chỉ khảo sát `Flutter Web` nếu có yêu cầu bắt buộc từ giảng viên thông qua quy trình Change Request), Backend **`Python / FastAPI`**, Cơ sở dữ liệu **`PostgreSQL`**, trích xuất CV bằng **`PyMuPDF` & `python-docx`**, tích hợp AI qua **`Gemini API`** *(dự phòng `OpenAI API`)*.
 
 ### 4.2. Sản phẩm tài liệu & dữ liệu bàn giao
 - Tài liệu xác định yêu cầu và phạm vi dự án (`01`–`04`).

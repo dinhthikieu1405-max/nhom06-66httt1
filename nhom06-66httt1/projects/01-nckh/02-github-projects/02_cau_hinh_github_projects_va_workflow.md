@@ -15,7 +15,7 @@
 - **Xử lý 6 Issue cũ (`M01`–`M06`) bên `CareerPath-AI`:**
   - Ánh xạ 1-1: `M01 = 1.3.2`, `M02 = 1.3.3`, `M03 = 1.3.4`, `M04 = 1.3.5`, `M05 = 1.3.6`, `M06 = 1.3.7`.
   - Kiều kiểm tra `Transfer issue` sang `nhom06-66httt1` nếu đủ quyền và xác minh liên kết Project sau khi chuyển; nếu giữ bên `CareerPath-AI` thì ghi rõ repository chứa Issue tại bảng báo cáo và bảo đảm quyền truy cập của 6 thành viên. **Không xóa hoặc tạo bản trùng.**
-  - *Trạng thái thực tế sau kiểm tra của Kiều:* `[Ghi rõ: Đã chuyển sang nhom06-66httt1 / Giữ bên CareerPath-AI]`
+  - *Trạng thái thực tế sau kiểm tra của Kiều (ô trống cần điền — không điền giả):* `[Ghi rõ: Đã chuyển sang nhom06-66httt1 / Giữ bên CareerPath-AI]`
 
 ### 1.2. Phân quyền thành viên
 - Project Settings → `Manage access`: mời 5 thành viên bằng username với quyền **`Write`**.
