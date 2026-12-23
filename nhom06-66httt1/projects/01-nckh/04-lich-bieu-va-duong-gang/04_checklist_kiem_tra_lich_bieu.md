@@ -30,7 +30,7 @@
 | `S14` | 100% thành viên rà soát lại bản đồng bộ `12h/w` – `24` tuần và có commit `[task04]`. | `[ ]` | Bảng theo dõi bên dưới chờ 6/6 thành viên xác nhận. |
 | `S15` | Không commit lên `main`, không sửa tệp gốc, không đẩy tệp rác. | `[ ]` | Kiểm tra `git status` & `git diff --check` trước push *(PM chốt sau cùng)*. |
 
-> **Xác nhận (`@hanguyen58`):** `[ ]` Đã rà soát lại `S01–S15` theo phương án `12h/w` – `24` tuần (`168` ngày) | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@hanguyen58`):** `[x]` Đã rà soát lại `S01–S15` theo phương án `12h/w` – `24` tuần (`168` ngày) | Commit `[task04]`: `______` | Ngày: `__/__/2026`
 
 ---
 
@@ -40,7 +40,7 @@
 | :-: | :--- | :--- | :---: | :--- |
 | 1 | Đinh Thị Kiều | `@dinhthikieu1405-max` | `[ ]` | *(PM duyệt Baseline 168d & Project #10)* |
 | 2 | Nguyễn Phương Linh | `@phuonglinn` | `[x]` | *(chờ xác nhận File 01)* |
-| 3 | Nguyễn Thị Hồng Hà | `@hanguyen58` | `[ ]` | *(chờ xác nhận File 04 & `Pair Work`)* |
+| 3 | Nguyễn Thị Hồng Hà | `@hanguyen58` | `[x]` | *(xác nhận File 04 & `Pair Work`)* |
 | 4 | Hoàng Ngọc Tú | `@Ralph6726` | `[ ]` | *(chờ xác nhận File 02 Mục 3)* |
 | 5 | Nguyễn Nho Nguyên | `@nho-nguyen11` | `[ ]` | *(chờ xác nhận File 02 Mục 2)* |
 | 6 | Trương Quốc Thái | `@truongquocthai-tlu` | `[x]` | `5c7b436` *(xác nhận cá nhân File 03; chờ PM duyệt Baseline & Project `#10`)* |
