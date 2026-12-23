@@ -128,4 +128,4 @@
 ### 2.3. Kiểm tra tính hợp lệ của mạng công việc (`DAG`)
 - [x] Đủ `26/26` gói WBS (`1.1.1`–`1.5.4`), `0` vòng lặp, `0` nút mồ côi (kiểm chứng topo sort Python).
 
-> **Xác nhận (`@phuonglinn`):** `[ ]` Đã rà soát bảng 26 gói WBS (`12h/w`), `HT-05` và PDM/DAG 24 tuần | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@phuonglinn`):** `[x]` Đã rà soát bảng 26 gói WBS (`12h/w`), `HT-05` và PDM/DAG 24 tuần | Commit `[task04]`: `Update 01` | Ngày: `23/12/2026`
