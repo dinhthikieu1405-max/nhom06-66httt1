@@ -134,7 +134,7 @@ flowchart LR
 | **Tỷ lệ đạt `<= 154` ngày (`22` tuần)** | `98.4%` | `98.4%` | Khả thi cao nhưng `0` ngày đệm sau `HT` |
 | **Tỷ lệ đạt `<= 168` ngày (`24` tuần)** | `100.0%` *(trong tập mẫu)* | `100.0%` *(trong tập mẫu)* | Có **`14` ngày đệm**; *lưu ý `100%` trong mô phỏng không đồng nghĩa bảo đảm tuyệt đối ngoài thực tế* |
 
-> **Xác nhận (`@Ralph6726`):** `[ ]` Đã kiểm tra `σ_CP_CPM` và kết quả mô phỏng Monte Carlo RCPSP (`seed = 42`, `N = 2.000`) | Commit `[task04]`: `______` | Ngày: `__/__/2026`
+> **Xác nhận (`@Ralph6726`):** `[X]` Đã kiểm tra `σ_CP_CPM` và kết quả mô phỏng Monte Carlo RCPSP (`seed = 42`, `N = 2.000`) | Commit `[task04]`: `______` | Ngày: `__/__/2026`
 
 
 ---
